@@ -237,7 +237,7 @@
                   "concepts/certify",
                   "concepts/pay-fairly",
                   "concepts/engage",
-                  "concepts/synchronize"
+                  "concepts/ritualize"
                 ]
               }
             ]
@@ -304,6 +304,11 @@
     {
       "source": "/account/operating-countries-and-currencies",
       "destination": "/concepts/modules"
+    },
+    {
+      "source": "/concepts/synchronize",
+      "destination": "/concepts/ritualize",
+      "permanent": true
     }
   ]
 }
