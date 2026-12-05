@@ -146,7 +146,7 @@ Not just ready. Ready on time.
 
 export const TtrDiagram = () => {
   const cases = [
-    { key: "ahead", label: "Ahead", text: "Actual readiness is above the expected path. You can see the new hire is ahead.", pts: [[40,150],[80,128],[120,108],[160,92],[200,76],[230,64]], today: true },
+    { key: "ahead", label: "Ahead", text: "Actual readiness is above the expected path. The employee is ahead.", pts: [[40,150],[80,128],[120,108],[160,92],[200,76],[230,64]], today: true },
     { key: "track", label: "On track", text: "Actual readiness follows the expected path.", pts: [[40,150],[80,140],[120,125],[160,112],[200,98],[230,89]], today: true },
     { key: "behind", label: "Behind", text: "Actual readiness is below the expected path. You see it early, while there is still time to act.", pts: [[40,150],[80,146],[120,138],[160,134],[200,128],[230,124]], today: true },
     { key: "done", label: "Target reached", text: "Readiness reaches the target. The time from the start day to that day is the Time to Readiness.", pts: [[40,150],[100,120],[160,86],[220,56],[262,40]], today: false },
@@ -173,7 +173,7 @@ export const TtrDiagram = () => {
         {c.today && <text x="234" y="30" fontSize="10" fill="currentColor">Today</text>}
         {!c.today && <circle cx={last[0]} cy={last[1]} r="5" fill="#7c5cdb" />}
         {!c.today && <text x={last[0] - 6} y={last[1] - 10} textAnchor="end" fontSize="10" fill="currentColor">Time to Readiness</text>}
-        <text x="4" y="14" fontSize="10" fill="currentColor">Readiness</text>
+        <text x="4" y="8" fontSize="10" fill="currentColor">Readiness</text>
         <text x="384" y="34" textAnchor="end" fontSize="10" fill="#22a559">Target readiness</text>
         <text x="40" y="166" fontSize="10" fill="currentColor">Start day</text>
         <text x="380" y="166" textAnchor="end" fontSize="10" fill="currentColor">Target day</text>
