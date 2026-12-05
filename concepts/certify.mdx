@@ -124,6 +124,62 @@ Time to Readiness measures how fast people become ready. It doesn't change anyon
 
 Not just ready. Ready on time.
 
+## Agile Readiness
+
+Organizations change. A regulation changes, a tool is replaced, or a better way to do the work appears. **Agile Readiness** means readiness keeps up with that change.
+
+You don't retrain everyone from scratch. An Architect updates the standard once, and exIQtive.com carries the change to every employee who holds the responsibility. It works like continuous improvement:
+
+<Steps>
+  <Step title="Spot the change">
+    The Architect identifies what needs to change in the procedure.
+  </Step>
+  <Step title="Update the standard">
+    The Architect provides new learning content, quizzes, and checkpoints in the Inspection Protocol.
+  </Step>
+  <Step title="Prepare and prove">
+    Employees study the new material, pass the quizzes, and pass the checkpoints in an inspection.
+  </Step>
+  <Step title="Readiness rises again">
+    As employees pass, their badges return to good standing, and readiness reflects the new standard.
+  </Step>
+</Steps>
+
+### Four kinds of change
+
+| Change | What happens to readiness |
+| --- | --- |
+| You add a responsibility | Employees who hold it start at Novice (0%). They prove it with the knowledge and checkpoints the Architect provides. |
+| You retire a responsibility | Its badges expire overnight, and employees lose its contribution to their readiness. History is kept. |
+| You add a checkpoint | Badge holders at or below the checkpoint's level now have a checkpoint they haven't passed. Overnight, their badge becomes Obsolete. |
+| You change a checkpoint | The Architect decides whether earlier passes still count. See below. |
+
+### How a change invalidates earlier passes
+
+When an Architect publishes a change to an active checkpoint, exIQtive.com asks for a short note on what changed. It also asks whether existing employee inspections should be marked obsolete.
+
+- **No:** earlier passes stay valid. Use this for minor fixes, such as clearer wording.
+- **Yes:** earlier passes of that checkpoint are marked obsolete. The checkpoint is outstanding again for every employee who passed it.
+
+The Architect decides per change. A small fix doesn't force everyone to re-prove readiness. A real change to the standard does.
+
+### How a badge becomes Obsolete
+
+Every night, exIQtive.com checks each badge that an employee earned through an inspection. If an active checkpoint at or below the badge's level has no valid pass for that employee, the badge becomes **Obsolete**.
+
+- The badge still counts toward readiness, and a grace period starts. Each responsibility sets its own grace period.
+- The employee gets an email that names the outstanding checkpoints. They also appear in **Your Stuff**.
+- If the employee passes the checkpoints before the grace period ends, the badge returns to In Good Standing overnight. They don't need a new inspection from scratch.
+- If the grace period ends first, the badge expires. Readiness for that responsibility drops to 0%, and the employee needs a full inspection to recertify.
+
+<BadgeLifeDiagram />
+
+<Note>
+  The diagram is an illustration with sample data, not a screen from exIQtive.com.
+</Note>
+
+The grace period is what makes change manageable. Readiness doesn't collapse overnight. Employees get time to catch up, and you can see who is still outstanding. See [The badge ladder](/user-guide/readiness/badge-ladder) for badge standings and [Editing a checkpoint](/checkpoints/editing-a-checkpoint) for how Architects publish changes.
+
 ## Related
 
 <CardGroup cols={2}>
@@ -143,6 +199,41 @@ Not just ready. Ready on time.
     Turn strategy into clear responsibilities.
   </Card>
 </CardGroup>
+
+export const BadgeLifeDiagram = () => {
+  const [done, setDone] = useState(true);
+  const green = "rgba(34,165,89,.2)";
+  const amber = "rgba(239,159,39,.25)";
+  const red = "rgba(226,75,74,.22)";
+  const seg = (flex, bg, title, note, border) => (
+    <div style={{ flex, background: bg, padding: "10px 8px", fontSize: 13, lineHeight: 1.4, minWidth: 0, borderLeft: border ? "1px solid rgba(127,127,127,.35)" : "none" }}>
+      <div style={{ fontWeight: 600, fontSize: 14 }}>{title}</div>
+      <div>{note}</div>
+    </div>
+  );
+  const btn = (on) => ({ padding: "6px 12px", borderRadius: 8, font: "inherit", color: "inherit", cursor: "pointer", border: on ? "2px solid #7c5cdb" : "1px solid rgba(127,127,127,.35)", background: on ? "rgba(124,92,219,.12)" : "transparent" });
+  return (
+    <div className="not-prose" style={{ border: "1px solid rgba(127,127,127,.25)", borderRadius: 12, padding: 16 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 14 }}>
+        <button type="button" style={btn(done)} aria-pressed={done} onClick={() => setDone(true)}>Checkpoints passed in time</button>
+        <button type="button" style={btn(!done)} aria-pressed={!done} onClick={() => setDone(false)}>Grace period ends first</button>
+      </div>
+      <div style={{ display: "flex", borderRadius: 8, overflow: "hidden", border: "1px solid rgba(127,127,127,.35)" }}>
+        {seg(3, green, "In Good Standing", "Counts toward readiness", false)}
+        {seg(4, amber, "Obsolete", "Grace period. Still counts toward readiness", true)}
+        {done ? seg(3, green, "In Good Standing", "Restored overnight", true) : seg(3, red, "Expired", "Counts as 0% readiness", true)}
+      </div>
+      <div style={{ display: "flex", marginTop: 8, fontSize: 12, opacity: 0.8 }}>
+        <div style={{ flex: 3 }}>Start day</div>
+        <div style={{ flex: 4 }}>Checkpoint added or changed. The overnight check finds an outstanding checkpoint.</div>
+        <div style={{ flex: 3, textAlign: "right" }}>{done ? "Last checkpoint passed" : "Grace period ends"}</div>
+      </div>
+      <div style={{ marginTop: 14, fontSize: 14 }}>
+        {done ? "The employee passes the outstanding checkpoints before the grace period ends. The badge returns to In Good Standing overnight. No new inspection from scratch." : "The grace period ends before the checkpoints are passed. The badge expires and readiness for that responsibility drops to 0%. The employee needs a full inspection to recertify."}
+      </div>
+    </div>
+  );
+};
 
 export const TtrDiagram = () => {
   const cases = [
