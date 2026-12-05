@@ -112,7 +112,17 @@ Every day before someone is ready has a cost: errors, extra supervision, and los
 3. **Compare every day.** Each day, [IQ](/iq/ask-iq) compares the employee's actual readiness with the expected readiness on a timeline. You see early whether they're ahead, on track, or behind, while there's still time to act.
 4. **Read the result.** When readiness reaches the target, you know exactly how long it took. That's the employee's Time to Readiness.
 
+The diagram shows the idea. Pick an example to see how actual readiness compares with the expected path.
+
+<TtrDiagram />
+
+<Note>
+  The diagram is an illustration with sample data, not a screen from exIQtive.com.
+</Note>
+
 Time to Readiness measures how fast people become ready. It doesn't change anyone's readiness score.
+
+Not just ready. Ready on time.
 
 ## Related
 
@@ -133,3 +143,43 @@ Time to Readiness measures how fast people become ready. It doesn't change anyon
     Turn strategy into clear responsibilities.
   </Card>
 </CardGroup>
+
+export const TtrDiagram = () => {
+  const cases = [
+    { key: "ahead", label: "Ahead", text: "Actual readiness is above the expected path. You can see the new hire is ahead.", pts: [[40,150],[80,128],[120,108],[160,92],[200,76],[230,64]], today: true },
+    { key: "track", label: "On track", text: "Actual readiness follows the expected path.", pts: [[40,150],[80,140],[120,125],[160,112],[200,98],[230,89]], today: true },
+    { key: "behind", label: "Behind", text: "Actual readiness is below the expected path. You see it early, while there is still time to act.", pts: [[40,150],[80,146],[120,138],[160,134],[200,128],[230,124]], today: true },
+    { key: "done", label: "Target reached", text: "Readiness reaches the target. The time from the start day to that day is the Time to Readiness.", pts: [[40,150],[100,120],[160,86],[220,56],[262,40]], today: false },
+  ];
+  const [active, setActive] = useState(2);
+  const c = cases[active];
+  const line = c.pts.map((p) => p.join(",")).join(" ");
+  const last = c.pts[c.pts.length - 1];
+  const btn = (on) => ({ padding: "6px 12px", borderRadius: 8, font: "inherit", color: "inherit", cursor: "pointer", border: on ? "2px solid #7c5cdb" : "1px solid rgba(127,127,127,.35)", background: on ? "rgba(124,92,219,.12)" : "transparent" });
+  return (
+    <div className="not-prose" style={{ border: "1px solid rgba(127,127,127,.25)", borderRadius: 12, padding: 16 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
+        {cases.map((x, i) => (
+          <button key={x.key} type="button" style={btn(i === active)} onClick={() => setActive(i)}>{x.label}</button>
+        ))}
+      </div>
+      <svg viewBox="0 0 400 190" style={{ width: "100%", display: "block" }} role="img" aria-label="Readiness over time: the expected path rises steadily to the target readiness by the target day, and the actual readiness line is compared with it">
+        <line x1="40" y1="10" x2="40" y2="150" stroke="currentColor" opacity="0.6" />
+        <line x1="40" y1="150" x2="385" y2="150" stroke="currentColor" opacity="0.6" />
+        <line x1="40" y1="40" x2="385" y2="40" stroke="#22a559" strokeWidth="2" />
+        <line x1="40" y1="150" x2="380" y2="40" stroke="currentColor" opacity="0.5" strokeDasharray="4 4" />
+        <polyline points={line} fill="none" stroke="#7c5cdb" strokeWidth="3" strokeLinejoin="round" />
+        {c.today && <line x1="230" y1="20" x2="230" y2="150" stroke="currentColor" strokeWidth="2" />}
+        {c.today && <text x="234" y="30" fontSize="10" fill="currentColor">Today</text>}
+        {!c.today && <circle cx={last[0]} cy={last[1]} r="5" fill="#7c5cdb" />}
+        {!c.today && <text x={last[0] - 6} y={last[1] - 10} textAnchor="end" fontSize="10" fill="currentColor">Time to Readiness</text>}
+        <text x="4" y="14" fontSize="10" fill="currentColor">Readiness</text>
+        <text x="384" y="34" textAnchor="end" fontSize="10" fill="#22a559">Target readiness</text>
+        <text x="40" y="166" fontSize="10" fill="currentColor">Start day</text>
+        <text x="380" y="166" textAnchor="end" fontSize="10" fill="currentColor">Target day</text>
+        <text x="200" y="184" textAnchor="middle" fontSize="10" fill="currentColor" opacity="0.7">Dashed line: expected readiness. Purple line: actual readiness.</text>
+      </svg>
+      <div style={{ fontSize: 14, marginTop: 8 }}><strong>{c.label}.</strong> {c.text}</div>
+    </div>
+  );
+};
