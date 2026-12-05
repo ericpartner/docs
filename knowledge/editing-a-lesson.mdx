@@ -1,0 +1,95 @@
+---
+title: "Editing a lesson"
+description: "Edit a lesson's video or article and quiz, publish a new version, and mark a version obsolete."
+icon: "pencil"
+---
+
+You edit a lesson with the same editor you use for a checkpoint. The video, article and quiz tabs, their menus and the **Suggest** actions work exactly the same way. See [Editing a checkpoint](/checkpoints/editing-a-checkpoint), [Editing an article](/checkpoints/editing-an-article) and [Quizzes for checkpoints](/checkpoints/quizzes).
+
+## Where you edit a lesson
+
+Where you edit depends on whether a checkpoint uses the lesson:
+
+| The lesson is | Where you edit it |
+| --- | --- |
+| **Used by a checkpoint** | In the checkpoint, with **Propose changes**. On the Lessons tab the lesson is read-only, with a link to its checkpoint. |
+| **Not used by any checkpoint** | On the lesson itself, from the Lessons tab. |
+
+When you edit from the checkpoint, nothing changes for you: you edit the video or article, the quiz and the inspection protocol in the checkpoint editor, then publish once. exIQtive.com creates the new lesson version and the new checkpoint version together. See [Lessons and checkpoints](/knowledge/lessons-and-checkpoints).
+
+## What a lesson shows
+
+A lesson has everything a checkpoint has for learning content, except what belongs to the checkpoint: the criteria, **To Pass requires** and the **Inspection** tab. A lesson never shows its inspection protocol. Only the checkpoint that uses the lesson creates and edits it.
+
+A lesson also has a few things of its own:
+
+- **Requires quiz**: whether the lesson needs a quiz. See below.
+- **Used by**: the checkpoint that uses the lesson.
+- **Mark version obsolete**: flags a version whose content is wrong. See below.
+- **Version history**: every published version.
+- The status menu. See [Lessons](/knowledge/lessons#lesson-actions).
+
+## Edit and publish
+
+<Steps>
+  <Step title="Lock the lesson">
+    Open the lesson and select **Lock to Edit**. Only one person edits a lesson at a time.
+  </Step>
+  <Step title="Make your changes">
+    Edit the video or article and the quiz. Select **Save** to keep your work as you go.
+  </Step>
+  <Step title="Publish or discard">
+    Select **Publish** to publish a new version, or **Discard** to throw your changes away.
+  </Step>
+</Steps>
+
+When you create a lesson, the first publish is **Activate**.
+
+## When someone else is editing
+
+Only one person can edit a lesson at a time. A banner tells you who holds the lock:
+
+- **You hold the lock.** You edit the lesson. Select **Exit Edit** when you're done.
+- **Someone else is editing.** The lesson is read-only for you. **Lock to Edit** and **Publish** are unavailable.
+- **The editor stepped away.** If the person holding the lock has been away for a short while, you can select **Take over editing**.
+- **A checkpoint holds the lock.** When someone proposes changes to the lesson from its checkpoint, the lesson is read-only for everyone else. The banner names the checkpoint. It goes away when the proposal is published or discarded.
+
+Avatars in the lesson header show who else has the lesson open.
+
+## Versions
+
+Publishing a lesson creates a new version. Earlier versions stay readable in the version history.
+
+A new version never affects employees or badges. It doesn't reset anyone's quiz, change a passed checkpoint or revoke a badge. A checkpoint keeps using the version it's pinned to until you move it to a newer one. See [Lessons and checkpoints](/knowledge/lessons-and-checkpoints#lesson-versions).
+
+## Requires quiz
+
+**Requires quiz** is on by default. While it's on, the lesson needs at least one quiz question before you can activate it. Turn it off for a lesson that needs no quiz, such as one a Coach checks only by inspection.
+
+When a checkpoint uses a lesson with **Requires quiz** off, its **To Pass requires** offers only **Inspection Only**, and its **Quiz** tab is hidden.
+
+A quiz has up to 10 questions, each with 2 to 5 answers. The employee must answer every question correctly to pass. Questions and answers appear in a random order on every attempt.
+
+## Mark a version obsolete
+
+If a published version is wrong, select **Mark version obsolete**. This is a flag for you and other authors. It's separate from retiring the lesson.
+
+Marking a version obsolete changes nothing for employees:
+
+- Quizzes and inspections already passed on that version stay passed.
+- Badges aren't touched.
+- Nothing is reset automatically.
+
+To fix the content, publish a corrected version through **Propose changes** on the lesson's checkpoint. If one employee needs to take the quiz again, an administrator can reset it. See [Lesson progress](/knowledge/lesson-progress#reset-a-quiz).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Lessons" icon="library" href="/knowledge/lessons">
+    Codes, statuses and lesson actions.
+  </Card>
+
+  <Card title="Lessons and checkpoints" icon="link" href="/knowledge/lessons-and-checkpoints">
+    How a checkpoint uses a lesson.
+  </Card>
+</CardGroup>

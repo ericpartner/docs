@@ -155,7 +155,8 @@
                 "group": "Knowledge",
                 "pages": [
                   "knowledge/overview",
-                  "knowledge/lessons"
+                  "knowledge/lessons",
+                  "knowledge/editing-a-lesson"
                 ]
               }
             ]
