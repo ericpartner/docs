@@ -1,0 +1,128 @@
+---
+title: "Lesson progress"
+description: "See which lessons an employee has seen and passed, review every quiz attempt, and reset a quiz."
+icon: "chart-line"
+---
+
+exIQtive.com keeps one progress record for each employee and lesson. It records when the employee first saw the lesson and its quiz, and every quiz attempt they made.
+
+Employees study lessons and take quizzes from their checkpoints, in the **Complete Checkpoint** drawer. See [Prepare on a responsibility](/employees/prepare-on-a-responsibility).
+
+## Lesson states
+
+A lesson shows the furthest state the employee has reached:
+
+| State | What it means |
+| --- | --- |
+| **Not seen** | The employee hasn't opened the lesson. |
+| **Seen** | The employee watched the video or read the article. |
+| **Quiz seen** | The quiz questions were shown, but the employee hasn't submitted an attempt. |
+| **Quiz failed** | The latest attempt had at least one wrong answer. |
+| **Quiz passed** | The latest attempt answered every question correctly. |
+| **Quiz reset** | An administrator reset the quiz. The employee must take it again. |
+
+Seeing a lesson counts once. The date it was first seen never changes, even after a reset.
+
+## When a lesson is completed
+
+- A lesson **with a quiz** is completed when the quiz is **Passed**.
+- A lesson **without a quiz** is completed when it's **Seen**. There's no separate step to mark it read.
+
+Any version of the lesson counts. Lessons don't expire. Keeping knowledge current is the job of [badges](/user-guide/readiness/badge-ladder).
+
+## How quiz attempts work
+
+- **Retry as often as needed.** After a failed attempt, the employee can try again right away, with no limit.
+- **A pass is final.** Once the quiz is passed, the employee can't take it again, so a later attempt can never undo a pass. Only an administrator's reset reopens it.
+- **Every attempt is kept.** Each attempt records the version taken, the questions and answers as they were shown, the answers chosen and the score.
+
+### What the employee sees after the quiz
+
+| Checkpoint | After a passed quiz |
+| --- | --- |
+| **Quiz Only** | A step confirms the checkpoint is passed. |
+| **Quiz and Inspection** | No confirmation. The drawer moves on to the inspection step. The checkpoint passes when the Coach records the inspection. |
+| Quiz already passed | The drawer skips the quiz and shows it as done. |
+
+After a failed attempt, the employee sees that the attempt failed and can try again right away.
+
+## See an employee's lesson progress
+
+Administrators and the employee's Coaches see lesson progress on the employee:
+
+<Steps>
+  <Step title="Open the employee">
+    Go to **Organization → Employees** and open the employee.
+  </Step>
+  <Step title="Open the Knowledge tab">
+    Select the **Knowledge** tab, after **Badges**. The tab shows how many lessons are listed.
+  </Step>
+  <Step title="Find a lesson">
+    Search by lesson code or title, or filter by **State**.
+  </Step>
+</Steps>
+
+The table lists every lesson the employee has seen or started, newest activity first. Lessons they haven't seen aren't listed.
+
+| Column | What it shows |
+| --- | --- |
+| **Lesson** | The lesson code and title |
+| **Lesson version** | The version of the latest attempt, such as `L-12 v3`. Empty when there's no attempt yet, or after a reset. |
+| **State** | The lesson state and when it was reached |
+
+Hover over **Quiz reset** to see who reset the quiz and why.
+
+### Review quiz attempts
+
+Select a row with at least one quiz attempt to open it. Rows in **Seen** or **Quiz seen** have no attempts and can't be opened.
+
+- **Latest attempt** shows the outcome, the version taken, the score (for example, *3 of 5 correct*) and each question as it was shown. The employee's wrong answers and the correct answers they missed are marked. After a reset, it shows the last attempt before the reset.
+- **All attempts** lists every attempt, most recent first, with its version, outcome and score. Select an attempt to see it in full.
+
+Attempts are read-only. Nobody can edit or delete them.
+
+## Reset a quiz
+
+Reset a quiz when an employee needs to take it again, for example after you corrected a lesson.
+
+<Steps>
+  <Step title="Find the lesson">
+    On the employee's **Knowledge** tab, find a lesson in **Quiz passed** or **Quiz failed**.
+  </Step>
+  <Step title="Select Reset">
+    Select **Reset** on the row.
+  </Step>
+  <Step title="Give a reason">
+    Enter the reason. It's required. Then confirm.
+  </Step>
+</Steps>
+
+The lesson moves to **Quiz reset**. Every earlier attempt is kept, and the reset is recorded with who did it, when and why. The employee must pass the quiz again.
+
+Only account administrators can reset a quiz, one employee and one lesson at a time. A quiz reset doesn't change any inspection verdict. Until the employee passes again, the checkpoint that uses the lesson counts as not passed, so badges follow the usual nightly check. See [How a badge becomes Obsolete](/concepts/certify#how-a-badge-becomes-obsolete).
+
+<Note>
+  An inspection reset and a quiz reset are separate. Resetting an inspection never resets the quiz, and resetting the quiz never clears the inspection.
+</Note>
+
+## Your Knowledge (for employees)
+
+Employees see their own lesson progress in **Your Stuff → As Employee → Your Knowledge**, the last tab. It has the same columns, states, search and **State** filter.
+
+- Select **Open lesson** on a row to open the lesson.
+- Select a row with attempts to review them, read-only.
+- Employees can't reset a quiz.
+
+See [Your Stuff](/employees/your-stuff).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Lessons and checkpoints" icon="link" href="/knowledge/lessons-and-checkpoints">
+    How a checkpoint uses a lesson.
+  </Card>
+
+  <Card title="Inspecting a responsibility" icon="clipboard-check" href="/coaching/inspecting-a-responsibility">
+    How a Coach inspects an employee.
+  </Card>
+</CardGroup>

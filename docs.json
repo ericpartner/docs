@@ -154,7 +154,12 @@
               {
                 "group": "Knowledge",
                 "pages": [
-                  "knowledge/overview"
+                  "knowledge/overview",
+                  "knowledge/lessons",
+                  "knowledge/editing-a-lesson",
+                  "knowledge/lessons-and-checkpoints",
+                  "knowledge/lesson-progress",
+                  "knowledge/when-knowledge-is-off"
                 ]
               }
             ]
