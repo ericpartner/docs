@@ -154,7 +154,8 @@
               {
                 "group": "Knowledge",
                 "pages": [
-                  "knowledge/overview"
+                  "knowledge/overview",
+                  "knowledge/lessons"
                 ]
               }
             ]

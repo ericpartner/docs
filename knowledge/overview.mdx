@@ -1,47 +1,75 @@
 ---
 title: "Knowledge"
 sidebarTitle: "Overview"
-description: "The videos, articles and quizzes your checkpoints draw on, so employees can prepare before an inspection."
+description: "Lessons hold the videos, articles and quizzes employees study, so Coaches can inspect them objectively."
 icon: "book-open"
 ---
 
-Knowledge holds what your organization knows about doing the work: short videos, articles and quizzes. It's part of the [Certify](/concepts/certify) step. In Certify, an Architect first **captures knowledge**, then turns it into [checkpoints](/checkpoints/overview) that Coaches inspect against.
+Knowledge holds what your organization knows about doing the work. Each piece of knowledge is a **lesson**: a short video or an article, with a quiz that checks the employee understood it. Knowledge is part of the [Certify](/concepts/certify) step. An Architect first **captures knowledge** in lessons, then uses them in [checkpoints](/checkpoints/overview) that Coaches inspect against.
 
-## Videos, articles and quizzes on checkpoints
+You find Knowledge in the side menu, directly after **Readiness**. It opens on the **Lessons** tab.
 
-Each checkpoint can carry the knowledge an employee needs to prepare:
+## What a lesson is
 
-- A short **video** that shows how the work is done.
-- An **article** with the steps written out. You can write it yourself, or import it from [Scribe](/checkpoints/importing-a-scribe-article) or a [PDF](/checkpoints/importing-a-pdf). See [Editing an article](/checkpoints/editing-an-article).
-- A **quiz** that checks the employee understood it. See [Quizzes](/checkpoints/quizzes).
+A lesson is one of two types:
 
-Employees study the video or article and take the quiz before they're inspected.
+- **Video**: a short video that shows how the work is done, with chapters or steps.
+- **Article**: the steps written out. You can write it yourself, or import it from Scribe, a PDF or a Word file.
+
+Every lesson can carry a **quiz**. A lesson also stores the inspection protocol of the checkpoint that uses it, so an inspection always checks the same knowledge the employee studied.
+
+Every lesson has a code, such as `L-12`, and versions you control. See [Lessons](/knowledge/lessons).
+
+## Readiness and Knowledge work better together
+
+Readiness and Knowledge are separate modules. Each one works on its own, and together they do more.
+
+| You have | What Coaches can do | How the badge is issued |
+| --- | --- | --- |
+| **Readiness** | **Evaluate** the employee against the checkpoint criteria. An evaluation is a Coach's judgement. | The Coach **gives** the badge. |
+| **Readiness and Knowledge** | **Inspect** the employee against an inspection protocol, after the employee has studied the lesson. An inspection is objective. | The Coach **awards** the badge. |
+
+See [Inspecting a responsibility](/coaching/inspecting-a-responsibility) and [The badge ladder](/user-guide/readiness/badge-ladder).
+
+## How employees use lessons
+
+Employees study lessons from their checkpoints. They open a responsibility, watch the video or read the article, and take the quiz. When the checkpoint needs an inspection, a Coach inspects them next.
+
+exIQtive.com keeps one record of each employee's progress on each lesson, with every quiz attempt they made. See [Lesson progress](/knowledge/lesson-progress).
 
 ## What it takes to pass a checkpoint
 
-The checkpoint decides what it takes to pass:
+The checkpoint decides what it takes to pass, in its **To Pass requires** setting:
 
-| To pass requires | What happens |
+| To Pass requires | What happens |
 | --- | --- |
-| **Quiz only** | The employee passes the quiz. |
+| **Quiz Only** | The employee passes the lesson's quiz. |
 | **Quiz and Inspection** | The employee passes the quiz, then a Coach inspects them. |
-| **Inspection only** | A Coach inspects the employee. No quiz is needed. |
+| **Inspection Only** | A Coach inspects the employee. No quiz is needed. |
 
-The inspection protocol belongs to the checkpoint. See [Inspecting a responsibility](/coaching/inspecting-a-responsibility).
+A checkpoint with no lesson is **Criteria only**. A Coach evaluates it against its criteria. See [Lessons and checkpoints](/knowledge/lessons-and-checkpoints).
 
-## Related
+## In this section
 
 <CardGroup cols={2}>
-  <Card title="Certify" icon="award" href="/concepts/certify">
-    Why exIQtive certifies readiness instead of training.
+  <Card title="Lessons" icon="library" href="/knowledge/lessons">
+    The Lessons tab, lesson codes and statuses.
   </Card>
 
-  <Card title="Checkpoints" icon="list-checks" href="/checkpoints/overview">
-    The inspection checklist for a responsibility.
+  <Card title="Editing a lesson" icon="pencil" href="/knowledge/editing-a-lesson">
+    Edit, publish and version a lesson.
   </Card>
 
-  <Card title="Quizzes" icon="circle-help" href="/checkpoints/quizzes">
-    How quizzes work.
+  <Card title="Lessons and checkpoints" icon="link" href="/knowledge/lessons-and-checkpoints">
+    How a checkpoint uses a lesson.
+  </Card>
+
+  <Card title="Lesson progress" icon="chart-line" href="/knowledge/lesson-progress">
+    What each employee has seen and passed.
+  </Card>
+
+  <Card title="When Knowledge is off" icon="toggle-left" href="/knowledge/when-knowledge-is-off">
+    What changes without the Knowledge module.
   </Card>
 
   <Card title="Modules" icon="grid-2x2" href="/concepts/modules">
