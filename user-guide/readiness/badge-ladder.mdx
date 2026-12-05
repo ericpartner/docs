@@ -72,7 +72,7 @@ Every badge has a standing that tells you whether it's still valid.
 | In Good Standing | Active and valid. | Yes |
 | Obsolete | The Inspection Protocol changed and you have outstanding checkpoints. You're in a grace period. | Yes, until the grace period ends |
 | Expired | The grace period ended, or the Responsibility was retired. | No, treated as Novice (0%) |
-| Removed | Removed by an administrator, or invalidated because a checklist was introduced. | No, treated as Novice (0%) |
+| Revoked | Revoked by an administrator, or invalidated because a checklist was introduced. | No, treated as Novice (0%) |
 
 ### Obsolete badges and grace periods
 
@@ -91,9 +91,48 @@ Each Responsibility sets its own grace period in its expiration defaults. The de
 
 - **Responsibility retired:** all its badges expire overnight.
 - **Checklist introduced:** badges that were Given or Upgraded without an inspection are invalidated overnight, because a formal standard now exists. You'll get an email. Your Coach can schedule an inspection.
-- **Removed by an administrator:** the administrator records a reason, visible in your badge history. Readiness drops immediately.
+- **Revoked by an administrator:** the administrator records a reason, visible in your badge history. Readiness drops immediately.
 
 Losing a senior badge never cancels a junior one. If a Coach badge expires, your Proficient badge stays.
+
+## Set an expiration date
+
+A badge in good standing doesn't expire unless someone sets a date for it.
+
+<Steps>
+  <Step title="Open the popover">
+    Click the calendar icon on the badge.
+  </Step>
+  <Step title="Pick a date">
+    Under **Expires on**, pick today or a later day. The badge expires at the end of that day.
+  </Step>
+  <Step title="Save">
+    Click **Add** for a new date, or **Save** to change an existing one.
+  </Step>
+</Steps>
+
+To clear the date on a badge in good standing, click **Remove date**.
+
+The top of the popover tells you how close the date is: **Expires tonight**, **Expires in** a number of days when it's 30 days away or less, or **Now set to expire in** a number of days.
+
+On an Obsolete badge, the popover shows when the grace period ends. A date you set replaces it.
+
+### Who can change the date
+
+| Badge | Who can set or change its date |
+| --- | --- |
+| Apprentice or Proficient | A Coach of the Responsibility, an Architect on it, or an administrator |
+| Coach | An Architect on the Responsibility, or an administrator |
+| Architect | An administrator |
+
+Where you can't change the date, the popover shows it as read only.
+
+### Make a badge Obsolete or restore it
+
+Administrators see an **Admin only** row at the bottom of the popover.
+
+- On a badge in good standing, click **Make Obsolete**. The grace period starts right away.
+- On an Obsolete badge, click **Set to Good Standing**. The badge is valid again and its expiration date is cleared.
 
 ## Common questions
 

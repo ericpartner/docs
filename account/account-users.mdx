@@ -60,16 +60,19 @@ Every account user has one of three admin permission levels, or none. For the fu
     Go to **Account → Settings → Users**.
   </Step>
   <Step title="Start a new user">
-    Click **+ Add User** and enter the person's email address.
+    Click **\+ Add User**. In **User Email\***, enter the person's email address and click **Next**.
   </Step>
-  <Step title="Enter their name if needed">
-    If the email isn't already in the system, enter their first and last name. If it is, this step is skipped and the existing name is shown for you to confirm.
+  <Step title="Enter their name">
+    Enter **First Name\*** and **Last Name\***, then click **Next**.
   </Step>
-  <Step title="Choose a permission level">
-    Pick the permission level for this user.
+  <Step title="Choose their access">
+    Pick **Administrator** or **Co-Owner**. A Co-Owner can only add Administrators.
   </Step>
-  <Step title="Confirm">
-    Confirm to send the invitation email automatically.
+  <Step title="Add them as an employee too (optional)">
+    Select **Also invite as an employee** to create an employee record, so they can also earn readiness badges. You don't see this option if the person is already an employee.
+  </Step>
+  <Step title="Send the invitation">
+    Click **Invite**.
   </Step>
 </Steps>
 
@@ -101,6 +104,9 @@ All actions are in the three-dot menu (⋯) at the right of the user's row in **
   </Accordion>
   <Accordion title="Restore Access">
     Available when the status is **Suspended**. Lets the user log in again. Only available if any linked Employee is Active (not Terminated or Archived), or there's no linked Employee.
+  </Accordion>
+  <Accordion title="Reset Welcome wizard">
+    Owners and Co-Owners can use this on any active user, including themselves. It isn't available on a suspended user. It shows the user their welcome wizard again the next time they sign in, including steps they skipped or chose not to see again. Their profile, photo, logo and websites stay as they are.
   </Accordion>
   <Accordion title="Transfer Ownership">
     Available only on the Owner's row, and only the Owner can do it. Moves the Owner permission level to another account user. The previous Owner becomes a Co-Owner.
