@@ -138,7 +138,7 @@ You don't retrain everyone from scratch. An Architect updates the standard once,
     The Architect provides new learning content, quizzes, and checkpoints in the Inspection Protocol.
   </Step>
   <Step title="Prepare and prove">
-    Employees study the new material, pass the quizzes, and pass the checkpoints in an inspection.
+    Employees study the new material, pass any quizzes, and pass the checkpoints in an inspection.
   </Step>
   <Step title="Readiness rises again">
     As employees pass, their badges return to good standing, and readiness reflects the new standard.
@@ -151,7 +151,7 @@ You don't retrain everyone from scratch. An Architect updates the standard once,
 | --- | --- |
 | You add a responsibility | Employees who hold it start at Novice (0%). They prove it with the knowledge and checkpoints the Architect provides. |
 | You retire a responsibility | Its badges expire overnight, and employees lose its contribution to their readiness. History is kept. |
-| You add a checkpoint | Badge holders at or below the checkpoint's level now have a checkpoint they haven't passed. Overnight, their badge becomes Obsolete. |
+| You add a checkpoint | Employees whose badge is at or above the checkpoint's level now have a checkpoint they haven't passed. If they earned that badge through an inspection, it becomes Obsolete overnight. |
 | You change a checkpoint | The Architect decides whether earlier passes still count. See below. |
 
 ### How a change invalidates earlier passes
@@ -165,9 +165,9 @@ The Architect decides per change. A small fix doesn't force everyone to re-prove
 
 ### How a badge becomes Obsolete
 
-Every night, exIQtive.com checks each badge that an employee earned through an inspection. If an active checkpoint at or below the badge's level has no valid pass for that employee, the badge becomes **Obsolete**.
+Every night, exIQtive.com checks each badge in good standing that an employee earned through an inspection. If an active checkpoint at or below the badge's level has no valid pass for that employee, the badge becomes **Obsolete**. Badges that were given or appointed without an inspection, including Architect badges, never become Obsolete.
 
-- The badge still counts toward readiness, and a grace period starts. Each responsibility sets its own grace period.
+- The badge still counts toward readiness, and a grace period starts. Each responsibility sets its own grace period in its [expiration defaults](/responsibilities/managing-responsibilities#set-expiration-defaults).
 - The employee gets an email that names the outstanding checkpoints. They also appear in **Your Stuff**.
 - If the employee passes the checkpoints before the grace period ends, the badge returns to In Good Standing overnight. They don't need a new inspection from scratch.
 - If the grace period ends first, the badge expires. Readiness for that responsibility drops to 0%, and the employee needs a full inspection to recertify.
@@ -225,7 +225,7 @@ export const BadgeLifeDiagram = () => {
       </div>
       <div style={{ display: "flex", marginTop: 8, fontSize: 12, opacity: 0.8 }}>
         <div style={{ flex: 3 }}>Start day</div>
-        <div style={{ flex: 4 }}>Checkpoint added or changed. The overnight check finds an outstanding checkpoint.</div>
+        <div style={{ flex: 4 }}>Checkpoint added, or changed with earlier passes marked obsolete. The overnight check finds an outstanding checkpoint.</div>
         <div style={{ flex: 3, textAlign: "right" }}>{done ? "Last checkpoint passed" : "Grace period ends"}</div>
       </div>
       <div style={{ marginTop: 14, fontSize: 14 }}>
