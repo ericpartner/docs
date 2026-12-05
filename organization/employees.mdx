@@ -27,6 +27,36 @@ Terminated and Archived employees aren't counted.
 
 Click a tile to filter the table to that group. The tile replaces all your other filters and your search. Click the same tile again to return to the default view of Draft and Active employees.
 
+## See assignments on a date
+
+The **Primary** and **Prepares for** columns show each employee's assignment on the As of date. The list starts at today.
+
+<Steps>
+  <Step title="Choose a date">
+    Select **As of today**, the first control in the filter bar, and pick a date. The button shows the date, for example **As of Nov 6, 2026**, and the list reloads for that date.
+  </Step>
+  <Step title="Return to today">
+    Select **Reset to today** on the date button.
+  </Step>
+</Steps>
+
+Each cell shows a card for the assignment on that date, with its state, its period (for example "Jan 26, 2024 – Present") and the position. Select the position to open it.
+
+| State | What it means |
+| --- | --- |
+| **Current** | In force on the As of date. |
+| **Future** | Starts after the As of date. |
+| **Lapsed** | Ended before the As of date. |
+| **Draft** | A draft assignment, shown with a dashed outline. |
+
+- **Move between assignments.** Select **Previous assignment** or **Next assignment** beside the card. The list moves to that assignment's date. If the next assignment starts after today, the card changes but the list keeps its date.
+- **Open an assignment.** Click the card to open it in a drawer.
+- **Relieve.** Open the card menu and select **Relieve**.
+- **No assignment.** The cell shows **Assign to Primary** or **Assign to prepare**.
+- **Not allowed.** Employees who aren't Active show **Not allowed**.
+
+The availability icon on the employee's picture follows the As of date too. Hover over it to see the availability, for example **Availability 1 FTE**.
+
 ## Employee Status and Access Status
 
 - **Employee Status** — where they are in their employment lifecycle: Draft, Active, Terminated, or Archived.
@@ -110,7 +140,7 @@ If you can add employees, you can import them. **Import Employees with IQ** appe
     The window shows the file name and the number of rows while IQ reads it. When IQ finishes, the people it found appear in a table.
   </Step>
   <Step title="Review and fix the table">
-    The table has **First Name**, **Last Name** and **Title** columns, and an **Email** column when the file has email addresses. A missing value shows as **—**. Check each row's **On import** status, then edit or remove rows until you're happy. See [Review the table](#review-the-table).
+    The table has **First Name**, **Last Name** and **Title** columns. It adds **Email** and **Mobile** columns when the file has email addresses or mobile numbers. A missing value shows as **—**. Check the **Import options** and each row's **On import** status, then edit or remove rows until you're happy. See [Review the table](#review-the-table).
   </Step>
   <Step title="Import">
     Select **Import N employees**. There's no confirmation step. The result shows what was imported and what was skipped.
@@ -135,19 +165,37 @@ The **On import** column updates as you edit, so you always see what will happen
 | **Ready to import** | The row will be imported. |
 | **Skipped · missing first name** | The row has no first name. Add one to import it. |
 | **Skipped · missing last name** | The row has no last name. Add one to import it. |
-| **Skipped · already an employee** | This person is already an employee in your account. Existing employees are never updated. |
+| **Already exists · Active** (or another status) | The row matches an employee in your account who isn't archived. The status is that employee's status. The row is left out, and the existing employee is never updated. |
 | **Skipped · duplicate in file** | The same person appears earlier in the file. Only the first row is imported. |
 | **Checking…** | exIQtive.com is checking the row against your existing employees. |
 | **Unverified** | The check didn't finish. Select **Retry**. If you import anyway, exIQtive.com checks the row again during the import. |
 
+exIQtive.com matches rows by email, or by first and last name when there's no email. Archived employees are ignored, so a returning person imports as a new employee.
+
+Under **Ready to import**, a second line shows what else the row creates: **\+ position + assignment**, or **\+ position** when **Create draft assignments** is off. A row without a title creates only the employee.
+
+A mobile number that won't be imported shows a second line: **Not imported · invalid number** or **Not imported · already in use**. The employee still imports, without the number.
+
+### Import options
+
+The **Import options** bar above the table has two switches. Both are on each time the review opens.
+
+| Switch | What it does |
+| --- | --- |
+| **Create draft positions from titles** | Creates a new Draft position for each row with a valid title. |
+| **Create draft assignments** | Assigns each employee to their new position as Primary. The employee and the position are both Draft, and the assignment has no dates. |
+
+**Create draft assignments** needs positions. When you turn off **Create draft positions from titles**, it turns off and you can't select it. The switches are locked while the import runs.
+
 ### What an import creates
 
 - Employees are created in **Draft** status. They have no portal access, and exIQtive.com doesn't send any invitation or email.
-- The title is saved as the employee's job title only. It doesn't create a position or assign the employee to one. To assign an employee, see [Employee/position assignments](/organization/employee-position-assignments).
+- With **Create draft positions from titles** on, each title creates a Draft position. With **Create draft assignments** also on, the employee is assigned to it as Primary. With both off, the title doesn't create a position. To assign an employee yourself, see [Employee/position assignments](/organization/employee-position-assignments).
+- Mobile numbers are saved when IQ can read them. exIQtive.com sends no text messages.
 - Email is saved when the file has one.
 - The import is all or nothing. If it fails, no employees are created. You see an error, your edits are kept, and you can select **Retry import**.
 
-When the import finishes, the result shows **N imported, N skipped**, with a tile for each reason rows were skipped and a **Skipped rows** table listing the first name, last name and reason. Select **Close** to return to the Employees list, which refreshes to show the new employees.
+When the import finishes, the result shows **N imported, N skipped**. It also shows **N draft positions created**, **N draft assignments created** and **N mobile numbers imported** when there are any, then a tile for each reason rows were skipped and a **Skipped rows** table listing the first name, last name and reason. Select **Close** to return to the Employees list, which refreshes to show the new employees.
 
 If you close the window before you import, exIQtive.com discards the run. Open the import again and upload the file again to start over.
 
@@ -227,7 +275,7 @@ To change it, click the availability icon next to the employee's name. You can c
     Employee Status is about the employee's place in the organization: whether they can hold a position and receive responsibilities. Access Status is about their login: whether they can use the portal. You can have an Active employee with no portal access, or a Draft employee with an invitation already sent. Each is managed independently so you can set things up at your own pace.
   </Accordion>
   <Accordion title="Does importing employees with IQ update people who already exist?">
-    No. If a row matches an employee who's already in your account, exIQtive.com skips it and doesn't change that employee. The skipped row appears in the result so you can see what was left out.
+    No. A row that matches an employee who isn't archived shows **Already exists** with that employee's status. exIQtive.com leaves it out and doesn't change that employee. Archived employees are ignored.
   </Accordion>
   <Accordion title="Does importing employees send invitations?">
     No. Imported employees are created as Draft with no portal access, and exIQtive.com sends no email. Give access later, one employee at a time, when you're ready.
