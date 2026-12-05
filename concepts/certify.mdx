@@ -155,7 +155,7 @@ The loop has four steps:
 | --- | --- |
 | You add a responsibility | Employees who hold it start at Novice (0%). They prove it with the knowledge and checkpoints the Architect provides. |
 | You retire a responsibility | Its badges expire overnight, and employees lose its contribution to their readiness. History is kept. |
-| You add a checkpoint | Employees whose badge is at or above the checkpoint's level now have a checkpoint they haven't passed. If they earned that badge through an inspection, it becomes Obsolete overnight. |
+| You add a checkpoint | Employees whose badge is at or above the checkpoint's level now have a checkpoint they haven't passed. If the badge was given or awarded, it becomes Obsolete overnight. |
 | You change a checkpoint | The Architect decides whether earlier passes still count. See below. |
 
 ### How a change invalidates earlier passes
@@ -169,12 +169,12 @@ The Architect decides per change. A small fix doesn't force everyone to re-prove
 
 ### How a badge becomes Obsolete
 
-Every night, exIQtive.com checks each badge in good standing that an employee earned through an inspection. If an active checkpoint at or below the badge's level has no valid pass for that employee, the badge becomes **Obsolete**. Badges that were given or appointed without an inspection, including Architect badges, never become Obsolete.
+Every night, exIQtive.com checks each given or awarded badge in good standing. If an active checkpoint at or below the badge's level has no valid pass for that employee, the badge becomes **Obsolete**. Appointed badges never become Obsolete.
 
 - The badge still counts toward readiness, and a grace period starts. Each responsibility sets its own grace period in its [expiration defaults](/responsibilities/managing-responsibilities#set-expiration-defaults).
 - The employee gets an email that names the outstanding checkpoints. They also appear in **Your Stuff**.
-- If the employee passes the checkpoints before the grace period ends, the badge returns to In Good Standing overnight. They don't need a new inspection from scratch.
-- If the grace period ends first, the badge expires. Readiness for that responsibility drops to 0%, and the employee needs a full inspection to recertify.
+- If the employee passes the checkpoints before the grace period ends, the badge returns to In Good Standing overnight. They don't need to earn the badge again from scratch.
+- If the grace period ends first, the badge expires. Readiness for that responsibility drops to 0%, and the employee must earn the badge again to recertify.
 
 <BadgeLifeDiagram />
 
@@ -242,7 +242,7 @@ export const BadgeLifeDiagram = () => {
         <div style={{ flex: 3, textAlign: "right" }}>{done ? "Last checkpoint passed" : "Grace period ends"}</div>
       </div>
       <div style={{ marginTop: 14, fontSize: 14 }}>
-        {done ? "The employee passes the outstanding checkpoints before the grace period ends. The badge returns to In Good Standing overnight. No new inspection from scratch." : "The grace period ends before the checkpoints are passed. The badge expires and readiness for that responsibility drops to 0%. The employee needs a full inspection to recertify."}
+        {done ? "The employee passes the outstanding checkpoints before the grace period ends. The badge returns to In Good Standing overnight. No need to earn it again from scratch." : "The grace period ends before the checkpoints are passed. The badge expires and readiness for that responsibility drops to 0%. The employee must earn the badge again to recertify."}
       </div>
     </div>
   );
