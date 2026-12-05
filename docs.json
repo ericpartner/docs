@@ -156,7 +156,8 @@
                 "pages": [
                   "knowledge/overview",
                   "knowledge/lessons",
-                  "knowledge/editing-a-lesson"
+                  "knowledge/editing-a-lesson",
+                  "knowledge/lessons-and-checkpoints"
                 ]
               }
             ]

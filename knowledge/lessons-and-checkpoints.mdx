@@ -1,0 +1,92 @@
+---
+title: "Lessons and checkpoints"
+description: "How a checkpoint uses one lesson, what Generate creates, and how a checkpoint moves to a new lesson version."
+icon: "link"
+---
+
+A [checkpoint](/checkpoints/overview) holds the criteria a Coach checks. Its learning content lives in a lesson: the video or article, the quiz and the inspection protocol. The checkpoint uses that lesson, and you still edit everything from the checkpoint, as you always have.
+
+## One lesson per checkpoint
+
+- A checkpoint uses **at most one** lesson.
+- A lesson is used by **at most one** checkpoint. Lessons are never shared between checkpoints or responsibilities.
+- A **Criteria only** checkpoint has no lesson. A Coach evaluates it against its criteria.
+
+A lesson that no checkpoint uses is **unattached**. You can start a new checkpoint from it.
+
+## Create a checkpoint with a lesson
+
+When you create a checkpoint, you choose how it starts. Each starting point except Criteria only creates a lesson for the checkpoint:
+
+| You start with | What exIQtive.com creates |
+| --- | --- |
+| A video you upload | A Video lesson |
+| A video you task an employee to upload | A Video lesson, when the video arrives |
+| An article | An Article lesson |
+| An existing lesson | No new lesson. The checkpoint uses the lesson you pick. |
+| No learning content (Criteria only) | No lesson |
+
+The lesson starts as a draft and is published with the checkpoint when you activate it. See [Editing a checkpoint](/checkpoints/editing-a-checkpoint).
+
+### Use an existing lesson
+
+Choose **Use an existing lesson** to start a checkpoint from a lesson you already have. You can pick only an active, unattached lesson. The checkpoint then uses that lesson, and no copy is made.
+
+The checkpoint works like one you started from a video or an article, except you can't edit the lesson content directly. Select **Propose changes** to change it. In a draft checkpoint, the change is published as a new lesson version when you activate the checkpoint.
+
+## Generate after a video upload
+
+When your uploaded video is processed and checked, the **Generate Microlearning** dialog asks what the checkpoint needs. Below the video type, choose an option under **To Pass requires**, then select **Generate**:
+
+| Option | What Generate creates |
+| --- | --- |
+| **Quiz Only** (default) | The quiz |
+| **Quiz and Inspection** | The quiz and the inspection protocol |
+| **Inspection Only** | The inspection protocol. **Requires quiz** is turned off on the new lesson. |
+
+Generate creates only what the option needs. To add the other part later, use **Suggest Quiz** or **Suggest Inspection Protocol** in the checkpoint and change **To Pass requires**. You don't need to run Generate again. You can't publish a checkpoint until it has the content its **To Pass requires** setting needs.
+
+The choice in Generate and the **To Pass requires** setting are the same thing. Changing one changes the other.
+
+## Edit learning content from the checkpoint
+
+To change the video or article, the quiz or the inspection protocol of an active checkpoint, select **Propose changes** on the checkpoint. Everything is edited in the checkpoint editor, with the same tabs and **Suggest** actions as before.
+
+When you publish, exIQtive.com creates the new lesson version and the new checkpoint version together. **Discard** throws both away. See [Editing a checkpoint](/checkpoints/editing-a-checkpoint).
+
+## The inspection protocol lives in the lesson
+
+The inspection protocol is stored with the lesson version, so an inspection always checks the same knowledge the employee studied. Step timestamps in a video protocol point to the video of that same version, so a new version can't break them.
+
+Only the checkpoint that uses the lesson creates and edits the protocol. A checkpoint can be inspected only when its lesson has a protocol. A Criteria only checkpoint has none, so a Coach evaluates it.
+
+## Lesson versions
+
+A checkpoint is pinned to one version of its lesson. It doesn't follow the latest version on its own.
+
+- **Moving to a new version** is a proposed change on the checkpoint. Publishing it creates a new checkpoint version.
+- **Results stay put.** Quiz results, inspections and badges stay tied to the version the employee took. Moving to a new version doesn't make anyone qualify again.
+- **A quiz passed on any version counts.** An employee who passed the quiz on version 2 has passed it for a checkpoint pinned to version 3.
+
+## Evaluate or inspect
+
+What a Coach does on a checkpoint depends on its lesson:
+
+| Checkpoint | What the Coach does |
+| --- | --- |
+| Its lesson has an inspection protocol | **Inspect** the employee against the protocol |
+| Criteria only, no lesson | **Evaluate** the employee against the criteria |
+
+When the Coach issues the badge, the action depends on the checkpoints at or below that level: **Give badge** when there are none, **Award badge** when every one is passed, and **Appoint as** the level when some aren't passed. See [The badge ladder](/user-guide/readiness/badge-ladder) and [Inspecting a responsibility](/coaching/inspecting-a-responsibility).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Editing a lesson" icon="pencil" href="/knowledge/editing-a-lesson">
+    Edit, publish and version a lesson.
+  </Card>
+
+  <Card title="Checkpoints" icon="list-checks" href="/checkpoints/overview">
+    The inspection checklist for a responsibility.
+  </Card>
+</CardGroup>
