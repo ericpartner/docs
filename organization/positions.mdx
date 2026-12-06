@@ -240,6 +240,48 @@ An employee can be assigned to a position only when:
 - The employee isn't an External Helper
 - The employee doesn't already occupy another Primary Position
 
+### Assign an employee from the Positions table
+
+You can also start from the position. In the list view of **Organization → Positions**, an empty **Occupied by** or **Preparing** cell shows a **\+ Assign** button.
+
+The button shows only when:
+
+- The position is Active, not Retired or Archived.
+- You can edit positions.
+- Nobody holds the position in that column on the date the table shows.
+
+<Steps>
+  <Step title="Click + Assign">
+    Click **\+ Assign** in the **Occupied by** cell to assign an employee as Primary. Click **\+ Assign** in the **Preparing** cell to assign an employee as Preparing for.
+  </Step>
+  <Step title="Pick the employee">
+    The dialog opens with the position already chosen. Open the **Employee** field and search for the employee by name. Only active employees are listed.
+  </Step>
+  <Step title="Set the dates">
+    Set **Effective from**. To add an end date, select **\+ Add effective to date** and pick the date.
+  </Step>
+  <Step title="Choose whether to notify">
+    Leave **Notify employee** selected to email the employee, or clear it.
+  </Step>
+  <Step title="Confirm">
+    Click **Assign**. The button is enabled once you pick an employee.
+  </Step>
+</Steps>
+
+The dialog closes, a confirmation message appears, and the table refreshes.
+
+How the dialog decides who you can pick:
+
+- **Assign to occupy position** (Primary) lists only employees whose availability equals the position's vacancy.
+- **Assign to prepare for position** (Preparing for) lists every active employee. Preparing for doesn't use up the position's vacancy.
+- If no employee can be assigned, the list reads **Nobody is assignable**.
+- For Preparing for, you can't pick days already covered by the employee's other Preparing for assignments. If your dates overlap one, the dialog tells you and **Assign** stays disabled.
+- If exIQtive.com can't save the assignment, the dialog shows the reason in red.
+
+<Note>
+  The **Preparing** column shows only when Readiness is turned on.
+</Note>
+
 ## Rules and constraints
 
 - A position must be **Active** to assign employees.
