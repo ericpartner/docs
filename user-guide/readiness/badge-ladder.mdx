@@ -12,9 +12,9 @@ A **Badge** certifies an employee's Readiness for a specific Responsibility. Bad
 | Badge | Readiness | Meaning | Issued by |
 | --- | --- | --- | --- |
 | Novice | 0% | Not yet certified | Default state, nothing is issued |
-| Apprentice | 50% | Can perform, but needs supervision | Certified Coach or Architect |
-| Proficient | 100% | Can perform without supervision | Certified Coach or Architect |
-| Coach | 125% | Can coach and certify others | Architect |
+| Apprentice | 50% | Can perform, but needs supervision | Coach, Architect or an administrator |
+| Proficient | 100% | Can perform without supervision | Coach, Architect or an administrator |
+| Coach | 125% | Can coach and certify others | Architect or an administrator |
 | Architect | 150% | Can set the standard and develop Coaches | An administrator |
 
 The Readiness scale runs from 0% to 150% in three zones: **Developing** (0% to 50%, inclusive), **Competent** (above 50%, up to and including 100%), and **Expert** (above 100%).
@@ -53,11 +53,11 @@ The Readiness scale runs from 0% to 150% in three zones: **Developing** (0% to 5
     After further preparation and another inspection, your Coach confirms you can work independently.
   </Step>
   <Step title="Coach or Architect (optional)">
-    Coach: trained and certified by an Architect. Architect: issued by an administrator.
+    Coach: certified by an Architect or appointed by an administrator. Architect: issued by an administrator.
   </Step>
 </Steps>
 
-Most people stop at Proficient. Coach and Architect are for people who train and certify others.
+Most people stop at Proficient. Coach and Architect are for people who train and certify others. To see who can issue each badge, and how to set up your first Coaches, see [Who can inspect and issue badges](/coaching/who-can-inspect-and-issue-badges).
 
 <Note>
 Badges are per Responsibility, not per person. The same person can be an Architect for one Responsibility, Proficient for another, and Novice for the rest.
@@ -72,13 +72,13 @@ Every badge has a standing that tells you whether it's still valid.
 | In Good Standing | Active and valid. | Yes |
 | Obsolete | The Inspection Protocol changed and you have outstanding checkpoints. You're in a grace period. | Yes, until the grace period ends |
 | Expired | The grace period ended, the expiration date set on it was reached, or the Responsibility was retired. | No, treated as Novice (0%) |
-| Revoked | Revoked by an authorized Coach, Architect or administrator, or invalidated because a checklist was introduced. | No, treated as Novice (0%) |
+| Revoked | Revoked by an authorized Coach, Architect or administrator. | No, treated as Novice (0%) |
 
 ### Obsolete badges and grace periods
 
 When an Architect updates an Inspection Protocol, badges for that Responsibility may become **Obsolete** overnight. Your badge still counts toward Readiness while you work through the outstanding checkpoints.
 
-Only a badge you earned through inspection can become Obsolete. Overnight, it happens when an active checkpoint at or below your badge level has no passed inspection for you.
+An appointed badge never becomes Obsolete. A badge you earned through inspection becomes Obsolete overnight when an active checkpoint at or below its level has no pass for you. A badge given to you without an inspection becomes Obsolete overnight once the Responsibility has any active checkpoint.
 
 Each Responsibility sets its own grace period in its expiration defaults. See [Set expiration defaults](/responsibilities/managing-responsibilities#set-expiration-defaults).
 
@@ -90,7 +90,6 @@ Each Responsibility sets its own grace period in its expiration defaults. See [S
 ### Other ways a badge ends
 
 - **Responsibility retired:** all its badges expire overnight.
-- **Checklist introduced:** badges that were Given or Upgraded without an inspection are invalidated overnight, because a formal standard now exists. You'll get an email. Your Coach can schedule an inspection.
 - **Revoked:** an authorized Coach, Architect or administrator records a reason, visible in your badge history. Readiness drops immediately.
 
 Losing a senior badge never cancels a junior one. If a Coach badge expires, your Proficient badge stays.
