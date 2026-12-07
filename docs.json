@@ -218,7 +218,8 @@
           {
             "tab": "Coming soon",
             "pages": [
-              "coming-soon/overview"
+              "coming-soon/overview",
+              "coming-soon/import-from-cloud-storage"
             ]
           }
         ]
