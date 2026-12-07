@@ -11,8 +11,8 @@ Four functions decide who can inspect employees and issue badges in exIQtive.com
 | Function | What it is | How you get it | What it lets you do |
 | --- | --- | --- | --- |
 | **Badge holder** | Any employee with a badge on a responsibility | Earned through inspection, given, or appointed | Perform the responsibility at that badge's level |
-| **Coach** | A badge holder with the Coach badge (125%) on a responsibility | Issued by an Architect on the responsibility or an administrator | Inspect employees on that responsibility and issue Apprentice and Proficient badges |
-| **Architect** | A badge holder with the Architect badge (150%) on a responsibility | Issued by an administrator | Everything a Coach can do, plus maintain the standard and issue Coach badges |
+| **Coach** | A badge holder with the Coach badge (125%) on a responsibility | Issued by an Architect on the responsibility or an administrator | Inspect employees on that responsibility while the badge is in good standing, and issue Apprentice and Proficient badges |
+| **Architect** | A badge holder with the Architect badge (150%) on a responsibility | Issued by an administrator | Maintain the standard, issue Apprentice, Proficient and Coach badges, and inspect employees once they turn coaching on |
 | **Administrator** | Anyone with the Owner, Co-Owner or Administrator permission level | Set on the [Account users](/account/account-users) page | Issue any badge, at any level, on any responsibility |
 
 <Note>
@@ -74,13 +74,13 @@ What the drawer offers depends on the responsibility's checkpoints at or below t
 | Checkpoints up to that level | What you can do |
 | --- | --- |
 | None, or only criteria-only ones | **Give badge**. You decide from experience. |
-| Objective ones the employee hasn't passed yet | **Appoint as** the level. It bypasses the evaluation. |
-| Objective ones the employee has passed | **Award badge**. The evidence decides. |
+| All objective, and the employee has passed every one | **Award badge**. The evidence decides. |
+| Anything else | **Appoint as** the level. It bypasses the evaluation. |
 
 See [Award, give or appoint a badge](/concepts/readiness#award-give-or-appoint-a-badge).
 
 <Warning>
-  A badge given without an inspection is invalidated overnight when the responsibility later gets a checklist, and the employee then needs an inspection. An appointed badge never becomes Obsolete. If you want starting badges to last, have the Architect build the checkpoints first, then appoint the experienced employees.
+  A badge given without an inspection becomes Obsolete overnight once the responsibility has an active checkpoint. It keeps counting toward Readiness during the responsibility's grace period, then expires unless the employee earns the badge before then. An appointed badge never becomes Obsolete. To be sure a starting badge lasts, have the Architect add the checkpoints first, then appoint the experienced employees.
 </Warning>
 
 ## Common questions
@@ -91,7 +91,7 @@ See [Award, give or appoint a badge](/concepts/readiness#award-give-or-appoint-a
   </Accordion>
 
   <Accordion title="Can an Architect inspect?">
-    Yes. The Architect badge sits above the Coach badge, so an Architect can inspect employees and issue Apprentice and Proficient badges on their responsibility. See [Architect operations](/coaching/architect-operations).
+    Yes, once they turn coaching on for that responsibility. Without coaching, an Architect can still issue Apprentice, Proficient and Coach badges there. See [Architect operations](/coaching/architect-operations).
   </Accordion>
 
   <Accordion title="Can a Coach make someone else a Coach?">
@@ -103,7 +103,7 @@ See [Award, give or appoint a badge](/concepts/readiness#award-give-or-appoint-a
   </Accordion>
 
   <Accordion title="Can a Coach inspect themselves?">
-    No. Another Coach or an Architect on the responsibility has to inspect them.
+    No. You can only inspect employees whose badge is below yours, so a Coach is inspected by an Architect on the responsibility who has coaching turned on.
   </Accordion>
 </AccordionGroup>
 
