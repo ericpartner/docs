@@ -12,11 +12,11 @@ Four functions decide who can inspect employees and issue badges in exIQtive.com
 | --- | --- | --- | --- |
 | **Badge holder** | Any employee with a badge on a responsibility | Earned through inspection, given, or appointed | Perform the responsibility at that badge's level |
 | **Coach** | A badge holder with the Coach badge (125%) on a responsibility | Issued by an Architect on the responsibility or an administrator | Inspect employees on that responsibility while the badge is in good standing, and issue Apprentice and Proficient badges |
-| **Architect** | A badge holder with the Architect badge (150%) on a responsibility | Issued by an administrator | Maintain the standard, issue Apprentice, Proficient and Coach badges, and inspect employees once they turn coaching on |
+| **Architect** | A badge holder with the Architect badge (150%) on a responsibility | Issued by an administrator | Maintain the standard, issue and revoke Apprentice, Proficient and Coach badges, and inspect employees if their **Coach too?** switch is on |
 | **Administrator** | Anyone with the Owner, Co-Owner or Administrator permission level | Set on the [Account users](/account/account-users) page | Issue any badge, at any level, on any responsibility |
 
 <Note>
-  There's no separate inspector role. A Coach badge in good standing on a responsibility lets you inspect it, and so does an Architect badge once you turn coaching on. Badges are per responsibility, so the same person can be a Coach on one responsibility and a Novice on another.
+  There's no separate inspector role. A Coach badge in good standing on a responsibility lets you inspect it, and so does an Architect badge whose **Coach too?** switch is on. Badges are per responsibility, so the same person can be a Coach on one responsibility and a Novice on another.
 </Note>
 
 Permission levels and badges are independent. An administrator doesn't need any badge to issue badges, and a badge never gives anyone admin access. See [Permission levels](/account/users-and-permissions).
@@ -32,6 +32,17 @@ The same rule applies whether the badge is awarded, given or appointed. It depen
 | Architect | An administrator only |
 
 Revoking a badge follows the same table.
+
+## What an Architect can do
+
+On a responsibility where they hold the Architect badge, an Architect can always issue and revoke Apprentice, Proficient and Coach badges. They can never issue or revoke an Architect badge: only an administrator can.
+
+Whether an Architect also inspects is a separate choice. Each Architect has a **Coach too?** switch for each of their responsibilities, under **Your Stuff → As an Architect**:
+
+- **On:** they also work as a Coach. Employees can ask them for an inspection, and they can inspect for Apprentice, Proficient and Coach.
+- **Off:** they don't inspect.
+
+The switch changes nothing else. On or off, the Architect keeps the same authority to issue and revoke badges. Only the Architect can change their own switch. See [Architect operations](/coaching/architect-operations#the-coach-too-switch).
 
 ## Why there's no chicken-and-egg problem
 
@@ -94,7 +105,7 @@ You can appoint a badge whatever the responsibility's checkpoints, including whe
   </Accordion>
 
   <Accordion title="Can an Architect inspect?">
-    Yes, once they turn coaching on for that responsibility. Without coaching, an Architect can still issue Apprentice, Proficient and Coach badges there. See [Architect operations](/coaching/architect-operations).
+    Yes, if they switch **Coach too?** on for that responsibility. The switch only makes them available to inspect. Either way, they can issue and revoke Apprentice, Proficient and Coach badges there. See [What an Architect can do](#what-an-architect-can-do).
   </Accordion>
 
   <Accordion title="Can a Coach make someone else a Coach?">
@@ -106,7 +117,7 @@ You can appoint a badge whatever the responsibility's checkpoints, including whe
   </Accordion>
 
   <Accordion title="Can a Coach inspect themselves?">
-    No. You can only inspect employees whose badge is below yours, so a Coach is inspected by an Architect on the responsibility who has coaching turned on.
+    No. You can only inspect employees whose badge is below yours, so a Coach is inspected by an Architect on the responsibility whose **Coach too?** switch is on.
   </Accordion>
 </AccordionGroup>
 
