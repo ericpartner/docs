@@ -1,57 +1,69 @@
 ---
 title: "Importing a Scribe article"
-description: "Create a checkpoint and fill its article with the steps and screenshots from a Scribe knowledge article."
+description: "Fill a checkpoint's article with the steps and screenshots from a Scribe guide."
 icon: "file-input"
 ---
 
-Create a new checkpoint for your responsibility by importing detailed steps and images directly from a Scribe knowledge article. This keeps all your process documentation in one place and ensures teams have the information they need.
+Bring a guide you made in Scribe into a checkpoint's article. You paste the guide's share link, and exIQtive.com turns each step into editable article content: the step text and its screenshot, in order. You don't upload a video or a file.
 
 <iframe src="https://watchclueso.com/embed/eyb6a2hp1jcntvbm" title="Import an article from Scribe" style={{ width: "100%", aspectRatio: "16/9", border: "none" }} allow="fullscreen; autoplay; picture-in-picture" allowFullScreen />
 
-## Add a checkpoint and import a Scribe article
+## Import a Scribe guide into an article
 
 <Steps>
-  <Step title="Add a checkpoint">
-    Click **Add Checkpoint** in your responsibility section.
+  <Step title="Open the checkpoint's article">
+    Open the checkpoint you want to work on and click **Edit**, or **Lock to Edit** if the checkpoint is already Active. For a new checkpoint, click **Add Checkpoint** and choose **Start a knowledge article**.
   </Step>
-  <Step title="Name the checkpoint">
-    Name your checkpoint, for example, "can correctly link retainer payments." Set the type to **Knowledge Article**.
+  <Step title="Select the Article tab">
+    In the Lesson section, select the **Article** tab.
   </Step>
   <Step title="Choose Import from Scribe">
-    Select **Import from Scribe**.
+    Open the **⋯** menu next to the Article, Quiz and Inspection tabs and select **Import from Scribe**.
   </Step>
   <Step title="Paste your Scribe link">
-    Copy the Scribe article link. Paste the link into the import field and start the import.
+    In Scribe, copy the guide's share link. Paste it into the **Scribe link** field and click **Import**.
   </Step>
   <Step title="Wait for the import to finish">
-    Wait for the import to finish. The Scribe content, complete with images, appears in your checkpoint.
+    A progress bar shows how many screenshots are done, for example **12 of 29**. Long guides can take a minute. Keep the window open until it finishes. When it's done, the window closes and the steps appear in the editor.
+  </Step>
+  <Step title="Review and save">
+    Check the content, make any changes, then click **Save**.
   </Step>
 </Steps>
 
-You now have a checkpoint populated with step-by-step instructions and screenshots from Scribe. This keeps your processes clear, visually rich, and easy for your team to follow.
+## What carries over
+
+| In your Scribe guide | In the article |
+| --- | --- |
+| Guide title and steps | The steps in the same order, each with its text |
+| Step screenshots | Images, copied into exIQtive.com so they keep working if the guide changes |
+
+If a screenshot can't be copied, exIQtive.com puts a placeholder in its place and tells you how many were replaced. The rest of the guide is still imported.
 
 ## Before you import
 
-- The Scribe link must be a public share link. If the guide is private, make it public in Scribe, then try again.
+- Use a public share link. Links that start with `scribehow.com/shared/`, `scribehow.com/embed/` or `scribehow.com/o/` work. If the guide is private, make it public in Scribe, then try again.
 - The imported content appears as an unsaved draft. Click **Save** to keep it. See [Editing an article](/checkpoints/editing-an-article).
 - If the article already has content, importing replaces it. exIQtive.com asks you to confirm first.
+- If you close the window or click **Cancel** before the import finishes, nothing is added to the article.
+- If the import fails, nothing is added to the article. Click **Try again**, or check the link.
 
 ## Related
 
 <CardGroup cols={2}>
-  <Card title="Editing an article" icon="file-text" href="/checkpoints/editing-an-article">
-    Write and format a checkpoint's article.
-  </Card>
-
-  <Card title="Importing a PDF" icon="file-text" href="/checkpoints/importing-a-pdf">
-    Fill an article from a PDF file.
+  <Card title="Bringing in existing content" icon="folder-input" href="/checkpoints/bringing-in-existing-content">
+    Choose between Scribe, Word, PDF and video.
   </Card>
 
   <Card title="Importing a Word document" icon="file-text" href="/checkpoints/importing-a-word-document">
     Fill an article from a Word file.
   </Card>
 
-  <Card title="Editing a checkpoint" icon="square-pen" href="/checkpoints/editing-a-checkpoint">
-    The full checkpoint editor.
+  <Card title="Importing a PDF" icon="file-text" href="/checkpoints/importing-a-pdf">
+    Fill an article from a PDF file.
+  </Card>
+
+  <Card title="Editing an article" icon="file-text" href="/checkpoints/editing-an-article">
+    Write and format a checkpoint's article.
   </Card>
 </CardGroup>
