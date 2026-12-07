@@ -108,6 +108,7 @@
                       "checkpoints/overview",
                       "checkpoints/editing-a-checkpoint",
                       "checkpoints/editing-an-article",
+                      "checkpoints/bringing-in-existing-content",
                       "checkpoints/importing-a-scribe-article",
                       "checkpoints/importing-a-pdf",
                       "checkpoints/importing-a-word-document",
