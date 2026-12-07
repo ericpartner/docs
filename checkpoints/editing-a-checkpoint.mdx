@@ -26,7 +26,7 @@ When you create a checkpoint, you pick one of four starting points:
 
 <AccordionGroup>
   <Accordion title="Start with a Video" icon="video">
-    Upload a video of up to 5 minutes. The editor opens once it finishes processing.
+    Upload a video of up to 5 minutes. The editor opens once it finishes processing. Owners, Co-Owners and Administrators can upload longer videos. See [Video length limit](#video-length-limit).
   </Accordion>
   <Accordion title="Start with an Article" icon="file-text">
     Write the microlearning directly in the built-in editor in exIQtive.com. See [Editing an article](/checkpoints/editing-an-article) for the writing and formatting tools.
@@ -38,6 +38,24 @@ When you create a checkpoint, you pick one of four starting points:
     Assign the video upload to an employee instead of doing it yourself. The checkpoint waits in a pending-upload state, with reminders, until they deliver it.
   </Accordion>
 </AccordionGroup>
+
+## Video length limit
+
+Checkpoint videos can be up to 5 minutes long. When you choose how the checkpoint starts, **Upload a Video** shows the limit as **max 5 minutes; longer for administrators**.
+
+| Who uploads | Limit | What happens with a longer video |
+| --- | --- | --- |
+| Owner, Co-Owner or Administrator | 5 minutes, unless you tick the override | You see **This video is longer than 5 minutes** and are asked to tick **Allow a video longer than 5 minutes**. |
+| Anyone else | 5 minutes | You see **This video is longer than 5 minutes** and are asked to trim it to 5:00 or less. |
+| An employee completing an **Upload video** task | 5 minutes | exIQtive.com blocks the video and asks the employee to trim it to 5:00 or less. |
+
+To upload a longer video as an administrator:
+
+1. Open the upload dialog.
+2. Tick **Allow a video longer than 5 minutes** below the drop zone.
+3. Choose or drop your video, then upload it.
+
+The checkbox starts unticked every time you open the dialog. exIQtive.com checks the length again on the server, so only an Owner, Co-Owner or Administrator can go past 5 minutes.
 
 ## The three tabs: Video/Article, Quiz, Inspection
 
