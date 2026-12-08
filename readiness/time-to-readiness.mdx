@@ -14,7 +14,7 @@ A **tracker** measures how fast an employee, position, department, role or respo
 A tracker only measures. It never changes anyone's readiness score.
 
 <Note>
-  Owners, co-owners and administrators create, start, edit and stop trackers. Other users can see trackers but can't change them.
+  Owners, co-owners and administrators create, start, edit and stop trackers. Other users can't change trackers.
 </Note>
 
 ## Where to find trackers
@@ -52,10 +52,6 @@ Pick the type that fits why you're tracking:
 5. Add **Notes** if you want to explain the goal. Notes are optional.
 6. Leave **Start now** unchecked and click **Create draft** to start later, or check it and click **Create and start**.
 
-<Frame caption="The New tracker dialog, with sample data">
-  ![New tracker dialog with Track, Type, Target readiness, Begin and the three periods](/images/readiness/ttr-new-tracker-dialog.png)
-</Frame>
-
 When you start a tracker for an employee or an employee position assignment, you can choose to notify the employee that it has started.
 
 ### Start, edit or delete a draft
@@ -78,7 +74,7 @@ Use **Filter** to narrow the list by status, outcome, tracked object, type or pa
 
 ## Tracker statuses
 
-While a tracker runs, its badge shows its path to readiness:
+Before it finishes, a tracker's badge shows its path to readiness:
 
 | Badge | Meaning |
 | --- | --- |
@@ -89,6 +85,7 @@ While a tracker runs, its badge shows its path to readiness:
 | **Delinquent** | The Overtime period has passed too. The tracker is in Delinquency. |
 | **Tracking Soon** | The tracker has started, but its begin date is still ahead. |
 | **Draft** | The tracker hasn't started. |
+| **Not Tracking** | Nothing is being tracked, for example on an employee with no tracker. |
 
 When a tracker finishes, the badge shows how it ended:
 
@@ -120,9 +117,10 @@ From here you can:
 
 The **Time to Readiness** column shows each employee's tracker badge. From the column you can:
 
-- Click **Track** to create a tracker for an employee with none.
+- Click **Track** to create a tracker for an employee with none, or **Track again** after a tracker has finished.
 - Click **Start** to start a draft.
 - Click the badge to open the tracker.
+- Click the drafts link to open the employee's **Time to Readiness** tab when they have more drafts.
 
 To see only some employees, open the filter and use the **Tracking** group: **Not tracked**, **Draft**, **Running** or **Finished**.
 
