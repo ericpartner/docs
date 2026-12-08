@@ -1,0 +1,140 @@
+---
+title: "Time to Readiness"
+description: "Set a target readiness and a deadline for an employee, position, department, role or responsibility, and track how fast it gets there."
+keywords:
+  - "time to readiness"
+  - "TTR"
+  - "tracker"
+  - "onboarding"
+  - "deadline"
+---
+
+A **tracker** measures how fast an employee, position, department, role or responsibility reaches a target readiness by a deadline. You set the target and the dates. Each night, exIQtive.com compares actual readiness with the expected path and gives the tracker a status, so you see early who is ahead, on time or behind.
+
+A tracker only measures. It never changes anyone's readiness score.
+
+<Note>
+  Owners, co-owners and administrators create, start, edit and stop trackers. Other users can see trackers but can't change them.
+</Note>
+
+## Where to find trackers
+
+- **Readiness > Time to Readiness** lists every tracker in your account.
+- **Readiness > Employees** has a **Time to Readiness** column that shows each employee's tracker at a glance.
+- An employee's page has a **Time to Readiness** tab with that employee's trackers. The tab shows a count of running trackers, and the header shows a status badge for the most urgent one.
+
+## How a tracker works
+
+A tracker runs through three periods, one after the other:
+
+| Period | What it means |
+| --- | --- |
+| **Normal** | The time you expect it to take. It ends on the **Deadline**. |
+| **Overtime** | Extra time after the deadline. |
+| **Delinquency** | The last stretch before the tracker gives up. |
+
+During the Normal period the expected readiness rises steadily from 0% to the target. After the deadline it stays at the target. The tracker ends on its own when readiness reaches the target, or when the Delinquency period runs out.
+
+### Tracker types
+
+Pick the type that fits why you're tracking:
+
+- **Onboarding**: someone new getting ready for their job.
+- **Growth**: someone preparing for more.
+- **Catch up**: closing a gap that has opened.
+
+## Create a tracker
+
+1. Go to **Readiness > Time to Readiness** and click **New tracker**. To track one employee, you can also start from their **Time to Readiness** tab, where the employee is already filled in.
+2. In **Track**, choose what to track: **Employee**, **Employee position assignment**, **Position**, **Department**, **Role** or **Responsibility**. Then pick the one you want.
+3. Choose a **Type** and set the **Target readiness**, between 1% and 150%. It starts at 80%.
+4. Set the **Begin** date and the length of the **Normal period**, **Overtime period** and **Delinquency period** in days. exIQtive.com calculates the **Deadline**, **Overtime ends** and **Delinquency ends** dates and draws the expected path.
+5. Add **Notes** if you want to explain the goal. Notes are optional.
+6. Leave **Start now** unchecked and click **Create draft** to start later, or check it and click **Create and start**.
+
+<Frame caption="The New tracker dialog, with sample data">
+  ![New tracker dialog with Track, Type, Target readiness, Begin and the three periods](/images/readiness/ttr-new-tracker-dialog.png)
+</Frame>
+
+When you start a tracker for an employee or an employee position assignment, you can choose to notify the employee that it has started.
+
+### Start, edit or delete a draft
+
+A draft doesn't measure anything yet. Open the row menu on a draft to **Start** it, **Edit** it or **Delete draft**. If the begin date passes before you start it, the row shows **Start date passed**.
+
+Each employee, position, department, role or responsibility can have several drafts, but only one running tracker at a time.
+
+## Read the tracker list
+
+The list shows active trackers (drafts and running trackers) by default. Each row shows:
+
+- **Tracker**: a name made from the tracked object, the type and a number, such as "Production Manager · Growth #12". Hover over it to read the notes.
+- **Tracking**: what is tracked.
+- **Readiness**: readiness now and the target.
+- **Status**: where the tracker stands.
+- **Deadline**: the deadline, with the days left or the days past it.
+
+Use **Filter** to narrow the list by status, outcome, tracked object, type or path to readiness, and search by name.
+
+## Tracker statuses
+
+While a tracker runs, its badge shows its path to readiness:
+
+| Badge | Meaning |
+| --- | --- |
+| **Ahead** | Readiness is above the expected path. |
+| **On Time** | Readiness follows the expected path. |
+| **Behind** | Readiness is below the expected path. |
+| **Overdue** | The deadline has passed and the target isn't reached. The tracker is in Overtime. |
+| **Delinquent** | The Overtime period has passed too. The tracker is in Delinquency. |
+| **Tracking Soon** | The tracker has started, but its begin date is still ahead. |
+| **Draft** | The tracker hasn't started. |
+
+When a tracker finishes, the badge shows how it ended:
+
+| Badge | Meaning |
+| --- | --- |
+| **Achieved ahead of time** | The target was reached before the deadline. |
+| **Achieved on time** | The target was reached on the deadline. |
+| **Achieved in Overtime** | The target was reached during Overtime. |
+| **Achieved in Delinquency** | The target was reached during Delinquency. |
+| **Failed** | The Delinquency period ended before the target was reached. |
+| **Stopped** | Someone stopped the tracker. |
+| **Canceled** | The tracker was canceled. Open it to see the reason. |
+
+## Open a tracker
+
+Click a row to open the tracker. The graph shows the expected path, the target line, the three periods and readiness day by day. Below it you see the facts: what is tracked, the type, notes, target and current readiness, and every date.
+
+<Frame caption="A running tracker, with sample data">
+  ![Tracker drawer with the Time to Readiness graph and the tracker facts](/images/readiness/ttr-tracker-drawer.png)
+</Frame>
+
+From here you can:
+
+- Click **Start tracker**, **Edit** or **Delete draft** on a draft.
+- Click **Stop tracker** on a running tracker. A stopped tracker can't be restarted.
+- Click the chatter icon to see the chatter about this tracker.
+
+## Time to Readiness on Readiness > Employees
+
+The **Time to Readiness** column shows each employee's tracker badge. From the column you can:
+
+- Click **Track** to create a tracker for an employee with none.
+- Click **Start** to start a draft.
+- Click the badge to open the tracker.
+
+To see only some employees, open the filter and use the **Tracking** group: **Not tracked**, **Draft**, **Running** or **Finished**.
+
+When you look at a past date with **As of**, the column shows the tracker as it stood on that day, without buttons.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Certify" icon="award" href="/concepts/certify#time-to-readiness">
+    Why Time to Readiness matters.
+  </Card>
+  <Card title="How Readiness is calculated" icon="calculator" href="/user-guide/readiness/how-readiness-is-calculated">
+    The readiness score a tracker follows.
+  </Card>
+</CardGroup>
