@@ -223,15 +223,20 @@ Each employee holds **one Primary Position** at a time. For full assignment rule
     Find the employee in **Organization → Employees**.
   </Step>
   <Step title="Start the assignment">
-    Click **Assign to Primary**.
+    In the employee's empty Primary cell, click **Assign to Primary**. The **Assign to occupy position** dialog opens.
+  </Step>
+  <Step title="Set the period">
+    Under **1 · Period**, set **Effective from**. It starts on today's date. Add an end date if you need one.
   </Step>
   <Step title="Pick a position">
-    Select a vacant position. Only positions with enough vacancy are shown.
+    Under **2 · Position**, search for the position. Positions the employee can occupy for the whole period come first.
   </Step>
   <Step title="Confirm">
-    Confirm the assignment.
+    Click **Assign**.
   </Step>
 </Steps>
+
+Positions that can't take the employee for the period stay in the list, greyed out, with a label: **Draft** (activate the position first), **Retired**, **Occupied** (no vacancy in the period) or **FTE doesn't fit** (the position's vacant FTE doesn't fit the employee's free FTE).
 
 An employee can be assigned to a position only when:
 
@@ -250,10 +255,42 @@ The button shows only when:
 - You can edit positions.
 - Nobody holds the position in that column on the date the table shows.
 
+Click **\+ Assign** in the **Occupied by** cell to assign an employee as Primary. Click **\+ Assign** in the **Preparing** cell to assign an employee as Preparing for. You can also click **\+ Assign** on the **Occupied by** lane of the position's **Timeline** tab.
+
+#### Assign an employee to occupy the position
+
+The **Assign to occupy position** dialog asks for the period first, then shows who can occupy the position for that whole period.
+
 <Steps>
-  <Step title="Click + Assign">
-    Click **\+ Assign** in the **Occupied by** cell to assign an employee as Primary. Click **\+ Assign** in the **Preparing** cell to assign an employee as Preparing for.
+  <Step title="Set the period">
+    Under **1 · Period**, set **Effective from**. It starts on today's date. To add an end date, select **\+ Add effective to date**. A timeline of the position's **Occupied by** lane shows the period you chose.
   </Step>
+  <Step title="Pick the employee">
+    Under **2 · Employee**, search for the employee. The list is worked out again each time you change the dates. Employees who can occupy the position come first.
+  </Step>
+  <Step title="Choose whether to notify">
+    Leave **Notify employee** selected to email the employee, or clear it.
+  </Step>
+  <Step title="Confirm">
+    Click **Assign**. The button is enabled once you set **Effective from** and pick an employee.
+  </Step>
+</Steps>
+
+Employees who can't occupy the position for the period stay in the list, greyed out, with a label that says why:
+
+| Label | Why you can't pick them |
+| --- | --- |
+| **Draft** | The employee is still Draft. Activate them first. |
+| **Terminated** | The employee was terminated. The date shows under their name. |
+| **Unavailable** | The employee's availability is 0 FTE. |
+| **Occupied** | The employee has no free FTE in the period, for example because they already occupy another position. |
+| **FTE doesn't fit** | The employee's free FTE doesn't fit what the position needs. Both figures show under their name. |
+
+If nobody can occupy the position for the period, the dialog suggests a later **Effective from**. If you change the dates and the employee you picked no longer fits, exIQtive.com removes them and tells you why.
+
+#### Assign an employee to prepare for the position
+
+<Steps>
   <Step title="Pick the employee">
     The dialog opens with the position already chosen. Open the **Employee** field and search for the employee by name. Only active employees are listed.
   </Step>
@@ -270,12 +307,11 @@ The button shows only when:
 
 The dialog closes, a confirmation message appears, and the table refreshes.
 
-How the dialog decides who you can pick:
+How the Preparing for dialog decides who you can pick:
 
-- **Assign to occupy position** (Primary) lists only employees whose availability equals the position's vacancy.
 - **Assign to prepare for position** (Preparing for) lists every active employee. Preparing for doesn't use up the position's vacancy.
 - If no employee can be assigned, the list reads **Nobody is assignable**.
-- For Preparing for, you can't pick days already covered by the employee's other Preparing for assignments. If your dates overlap one, the dialog tells you and **Assign** stays disabled.
+- You can't pick days already covered by the employee's other Preparing for assignments. If your dates overlap one, the dialog tells you and **Assign** stays disabled.
 - If exIQtive.com can't save the assignment, the dialog shows the reason in red.
 
 <Note>
