@@ -52,6 +52,29 @@ Whether an Architect also inspects is a separate choice. Each Architect has a **
 
 The switch changes nothing else. On or off, the Architect keeps the same authority to issue and revoke badges. Only the Architect can change their own switch. See [Architect operations](/coaching/architect-operations#the-coach-too-switch).
 
+## When a responsibility has no Coach
+
+Employees can still ask for an inspection on a responsibility with no Coach. Their request goes to the account's **Default coach**. The Default coach is always an administrator: an active Owner, Co-Owner or Administrator of your account. Until you choose someone, it's the account Owner.
+
+On these requests only, the Default coach can accept, inspect, pass, fail and decline without holding a Coach or Architect badge. They get no other authority on the responsibility. The request shows in their **As a Coach** list and their tasks, like any other inspection request.
+
+If you later add a Coach to the responsibility, new requests go to the Coach. Requests already with the Default coach stay with them.
+
+### Choose the Default coach
+
+<Steps>
+  <Step title="Open the Readiness settings">
+    Go to **Settings → Configuration → Readiness**. Only an Owner, Co-Owner or Administrator sees this setting.
+  </Step>
+  <Step title="Pick an administrator">
+    In **Default coach**, choose an Owner, Co-Owner or Administrator.
+  </Step>
+</Steps>
+
+Open requests don't move when you change the Default coach. Each change is recorded in Chatter.
+
+If the Default coach is suspended or terminated, loses their access or stops being an administrator, the setting goes back to the Owner automatically. A banner on the Readiness settings says why and when. Their open requests from employees with no Coach are declined automatically, and those employees are told so they can ask again.
+
 ## Why there's no chicken-and-egg problem
 
 A new account has no Coaches and no Architects. Nobody can inspect yet, and nobody holds a badge that lets them issue one. Administrators break this loop. Their authority comes from their permission level, not from a badge, so they can appoint the first Architects and Coaches directly.
@@ -114,6 +137,10 @@ You can appoint a badge whatever the responsibility's checkpoints, including whe
 
   <Accordion title="Can an Architect inspect?">
     Yes, if they switch **Coach too?** on for that responsibility. The switch only makes them available to inspect. Either way, they can issue and revoke Apprentice, Proficient and Coach badges there. See [What an Architect can do](#what-an-architect-can-do).
+  </Accordion>
+
+  <Accordion title="Who inspects an employee when the responsibility has no Coach?">
+    The account's Default coach, an administrator you choose in **Settings → Configuration → Readiness**. It's the Owner until you choose someone else. See [When a responsibility has no Coach](#when-a-responsibility-has-no-coach).
   </Accordion>
 
   <Accordion title="Can a Coach make someone else a Coach?">
