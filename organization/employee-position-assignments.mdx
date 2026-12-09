@@ -20,11 +20,11 @@ Each Preparing for assignment carries an **importance weight** that controls how
 - **Non-zero weight** — the track contributes to Readiness in proportion to its weight.
 - **Zero weight** — the track is *exploratory*. The employee can prepare and develop toward the position, but it has no effect on their Readiness score. Use this for exploratory or shadow paths that shouldn't dilute measured readiness for active assignments.
 
-Only an **admin** can assign an employee to a Preparing for track, set its weight, or change the weight later. Employees can see **all** their Preparing for positions, including zero-weight tracks.
+Only an Owner, Co-Owner or Administrator can assign an employee to a Preparing for track, set its weight, or change the weight later. Employees can see **all** their Preparing for positions, including zero-weight tracks.
 
 ## Promoting a Preparing for track to Primary
 
-Promotion is a **manual, two-step process** handled by an admin. There's no automatic trigger; the admin decides when the employee is ready.
+Promotion is a **manual, two-step process** handled by an Owner, Co-Owner or Administrator. There's no automatic trigger; they decide when the employee is ready.
 
 <Steps>
   <Step title="Relieve the Preparing for assignment">
@@ -52,17 +52,20 @@ All five of these must be true before a Primary assignment can happen:
     Go to **Organization → Employees** and find the employee.
   </Step>
   <Step title="Start the assignment">
-    Click **Assign to Primary**.
+    In the employee's empty Primary cell, click **Assign to Primary**. The **Assign to occupy position** dialog opens.
+  </Step>
+  <Step title="Set the period">
+    Under **1 · Period**, set **Effective from** and, if you need one, an end date. The list of positions is worked out for that whole period.
   </Step>
   <Step title="Choose a position">
-    Pick a position from the list. Only positions with enough vacancy are shown.
+    Under **2 · Position**, pick a position. Positions that can't take the employee for the period are greyed out with a label that says why, such as **Occupied** or **FTE doesn't fit**.
   </Step>
   <Step title="Confirm">
-    Confirm the assignment.
+    Click **Assign**.
   </Step>
 </Steps>
 
-You can also start from the position. On **Organization → Positions**, click **\+ Assign** in an empty **Occupied by** or **Preparing** cell. See [Assign an employee from the Positions table](/organization/positions#assign-an-employee-from-the-positions-table).
+You can also start from the position. On **Organization → Positions**, click **\+ Assign** in an empty **Occupied by** or **Preparing** cell, or on the **Occupied by** lane of the position's **Timeline** tab. The dialog asks for the period first and shows every employee, with a label on those who can't occupy the position. See [Assign an employee from the Positions table](/organization/positions#assign-an-employee-from-the-positions-table).
 
 ## How FTE availability and capacity work
 
@@ -114,13 +117,13 @@ So a full-time employee (1.0 FTE vacancy) only fits a full-time position (1.0 FT
     No. An employee can't have a Preparing for assignment on a position they already hold as Primary.
   </Accordion>
   <Accordion title="Who can assign or remove a Preparing for track?">
-    Only an admin. Employees can see all their tracks but can't add or remove them.
+    Only an Owner, Co-Owner or Administrator. Employees can see all their tracks but can't add or remove them.
   </Accordion>
   <Accordion title="Does a zero-weight Preparing for track affect Readiness?">
     No. A zero-weight track is purely exploratory. The employee can work through the position's development content, but it contributes nothing to their Readiness score.
   </Accordion>
   <Accordion title="How does an employee get promoted from Preparing for to Primary?">
-    An admin relieves the employee from the Preparing for assignment, then assigns them to the same position as Primary. There's no automatic trigger.
+    An Owner, Co-Owner or Administrator relieves the employee from the Preparing for assignment, then assigns them to the same position as Primary. There's no automatic trigger.
   </Accordion>
   <Accordion title="Is there a limit on Preparing for tracks?">
     No. There's no cap on the number of simultaneous Preparing for tracks.

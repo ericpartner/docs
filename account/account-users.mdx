@@ -111,8 +111,17 @@ All actions are in the three-dot menu (⋯) at the right of the user's row in **
   <Accordion title="Transfer Ownership">
     Available only on the Owner's row, and only the Owner can do it. Moves the Owner permission level to another account user. The previous Owner becomes a Co-Owner.
   </Accordion>
-  <Accordion title="Change Email">
-    Changes the login email while keeping the same access record and history. Both the old and new addresses get a notification. Available to Owners and Co-Owners on most users; Co-Owners can only change their own email.
+  <Accordion title="Change sign-in email">
+    Changes the email a person signs in with. It's the same person, with the same access and history. Available on invited users and users with access, not on suspended ones. An Owner can change anyone's sign-in email. A Co-Owner can change their own, an Administrator's, or that of a user with no admin permission, but not an Owner's or another Co-Owner's.
+
+    Enter the **New sign-in email** and click **Next**. Before you confirm, the dialog shows whether the address is available and, under **What happens when you confirm**, exactly what will happen:
+
+    - **The person has already signed up:** exIQtive.com emails a confirmation link to the new address. Nothing changes until the link is used, and the current email keeps working until then. The link expires in 3 days. The current address is told who asked, and the request shows in the access history.
+    - **The person hasn't signed up yet:** the change applies straight away. A new invite goes to the new address, and their access, permissions and employee profile stay as they are.
+
+    You can't use an address that already has access in this account. If a change is already waiting for confirmation, you can replace it. The first link then stops working.
+
+    Click **Change**. The dialog confirms what was sent. You can also open it from the employee's **Profile** tab, with **Change email** next to their email, if you're an Owner or Co-Owner.
   </Accordion>
   <Accordion title="Rename User">
     Updates the display name. Only available when the user isn't linked to an Employee and has access to just this one account. If the user is linked to an Employee, update the name on the Employee record instead.
