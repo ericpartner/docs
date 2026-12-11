@@ -80,6 +80,28 @@ To learn how the percentages are scored, see [How Readiness is calculated](/user
 
 If the employee has no current position assignment, the tab shows the same parts faded out, with their current values. A banner above them reads **You have no Position Assignments at this time**. Assign the employee to a position to see their real Readiness. See [Employee/position assignments](/organization/employee-position-assignments).
 
+## Employee Profile tab
+
+Administrators see a **Profile** tab on each employee. It's the last tab, after **Managed Dpts**. Use it to keep the employee's identity and mobile number up to date.
+
+The **Identity** card shows the employee's photo, **First name**, **Last name** and **Email**. The email is read-only here.
+
+- **Change the name.** Edit **First name** or **Last name**. **Discard** and **Save** appear once you change something. **Save** stays off while a name is blank. A toast confirms **Profile saved**.
+- **Change the photo.** Select **Change photo**. The new photo saves straight away.
+- **Change the email.** Owners and Co-Owners see **Change email**. A Co-Owner can't change the email of an Owner or another Co-Owner.
+- **Set the Driver ID.** **Driver ID** shows only when the Amazon DSP module is on. Each Driver ID can belong to one employee.
+
+The **Mobile number** card holds the number your organization texts notifications and questions to. exIQtive.com texts only after the employee confirms the number by replying to a consent text. Pick the country, enter the number and select **Save**. Once a number is saved, a **Consent** row shows its status.
+
+| Consent status | What it means | Action |
+| --- | --- | --- |
+| **Unconfirmed** | The employee hasn't been asked yet. | **Send consent text** |
+| **Pending reply** | You sent the consent text and the employee hasn't replied. | **Resend consent text** |
+| **Confirmed** | The employee agreed. | None |
+| **Declined** | The employee declined. | **Send consent text** |
+
+Save your changes to the number before you send the consent text.
+
 ## Employee Status and Access Status
 
 - **Employee Status** — where they are in their employment lifecycle: Draft, Active, Terminated, or Archived.
@@ -159,8 +181,8 @@ If you can add employees, you can import them. **Import Employees with IQ** appe
       ![The Import Employees with IQ window with the file upload area](/images/organization/employees/import-employees-upload.png)
     </Frame>
   </Step>
-  <Step title="Wait while IQ reads the file">
-    The window shows the file name and the number of rows while IQ reads it. When IQ finishes, the people it found appear in a table.
+  <Step title="Let IQ read the file">
+    The window shows the file name and the number of rows while IQ reads it. IQ reads the file in the background, so you can close the window and keep working. When IQ finishes, the people it found appear in a table. Select **Stop** to cancel the import.
   </Step>
   <Step title="Review and fix the table">
     The table has **First Name**, **Last Name** and **Title** columns. It adds **Email** and **Mobile** columns when the file has email addresses or mobile numbers. A missing value shows as **—**. Check the **Import options** and each row's **On import** status, then edit or remove rows until you're happy. See [Review the table](#review-the-table).
@@ -220,7 +242,20 @@ The **Import options** bar above the table has two switches. Both are on each ti
 
 When the import finishes, the result shows **N imported**, plus **N skipped** when rows were skipped. It also shows **N draft positions created**, **N draft assignments created** and **N mobile numbers imported** when there are any, then an **Imported** tile and a tile for each reason rows were skipped and a **Skipped rows** table listing the first name, last name and reason. Select **Close** to return to the Employees list, which refreshes to show the new employees.
 
-If you close the window before you import, exIQtive.com discards the run. Open the import again and upload the file again to start over.
+### Come back to an import
+
+If you close the window before you import, IQ keeps going. The import stays in your IQ tasks list as an **Employee import** with the file name. Only the person who started it can see it.
+
+| Status | What it means | Actions |
+| --- | --- | --- |
+| **Running** | IQ is reading the file. The row shows the phase and the time so far. | **View**, **Stop** |
+| **Ready** | IQ found people to review. The row shows how many. | **Review** |
+| **No people found** | IQ couldn't find any people in the file. | **View** |
+| **Failed** | The run failed. The row shows why. | **Try again**, **Dismiss** |
+
+Select **Review** to open the review table and finish the import. Edits you make in the table aren't saved if you close it, so review in one sitting. exIQtive.com keeps the results for 7 days and never stores your file.
+
+If you upload a file while another import is running or ready, exIQtive.com tells you **An employee import is already in progress**. Select **Open it** to continue that import, or **Discard and start again** to replace it.
 
 ### If IQ can't read the file
 
