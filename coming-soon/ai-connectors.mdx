@@ -1,0 +1,64 @@
+---
+title: "AI connectors"
+sidebarTitle: "AI connectors"
+description: "Preview: let an AI assistant such as Claude read your account's readiness and organization data, read-only."
+icon: "plug"
+keywords:
+  - "coming soon"
+  - "AI connectors"
+  - "MCP"
+  - "Claude"
+  - "AI assistant"
+---
+
+<Note>
+  This feature is not available in your account yet. This page shows how it is designed to work, and it may change before release.
+</Note>
+
+## What it is
+
+exIQtive.com gets its own server address that AI assistants, such as Claude, can connect to. Once an administrator connects an assistant, people in your account can ask it questions about your readiness and organization data, in the assistant they already use.
+
+The connection is read-only. The assistant can look at your data. It can't change anything in your account.
+
+AI connectors are different from Slack and Teams in **Integrations**. Slack and Teams send exIQtive.com messages out. AI connectors let an AI assistant read exIQtive.com data.
+
+## Who it is for
+
+- **Administrators.** Only an administrator can connect an assistant to your account. Only administrators see the **AI connectors** tab, and only they can revoke a connection.
+- **Everyone in the account.** After an administrator connects an assistant, people use it with their own exIQtive.com permissions. The assistant never shows someone more than they can already see.
+
+## What you will do
+
+### Connect an assistant
+
+In **Settings**, a new **AI connectors** tab shows the server address for your account, with a **Copy** button.
+
+1. Copy the server address.
+2. In your AI assistant, add it as a custom connector.
+3. Sign in with your exIQtive.com account.
+4. Review the consent screen. It names the assistant and your account, and lists what the assistant will and won't be able to do. Click **Allow access**, or **Cancel**.
+
+If you aren't an administrator, the consent screen tells you that only administrators can connect the assistant and asks you to have an administrator approve it.
+
+### Know what the assistant can see
+
+With a connection in place, the assistant can view:
+
+- Employees, positions and departments
+- Roles, responsibilities and readiness
+- Badges, checkpoints and inspections
+
+It can't change anything in your account. It can't see pay ranges or pay plans.
+
+The assistant sees only what each person can see in exIQtive.com. If someone is terminated or loses access, the assistant stops working for them on its next request.
+
+### Review and revoke connections
+
+The **AI connectors** tab lists each connected assistant with who authorized it, when, and when it was last used. Before anyone connects one, the tab shows **No AI connectors yet**.
+
+Open a row's menu and choose **Revoke access** to cut off a connection. The assistant stops working on its next request. An administrator can authorize it again later.
+
+## Where it fits
+
+AI connectors aren't a step of the exIQtive method. They give you another way to read the data your account holds, including the readiness you build in the **Certify** step. See [Certify](/concepts/certify) and [Permission levels](/account/users-and-permissions).

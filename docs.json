@@ -220,7 +220,8 @@
             "tab": "Coming soon",
             "pages": [
               "coming-soon/overview",
-              "coming-soon/import-from-cloud-storage"
+              "coming-soon/import-from-cloud-storage",
+              "coming-soon/ai-connectors"
             ]
           }
         ]

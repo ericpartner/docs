@@ -82,14 +82,34 @@ The new user starts as **Invited** and becomes **Has Access** once they click th
 
 Giving an Employee access links their Employee record to a login. That's what lets them see **Your Stuff**: their Responsibilities, Readiness score, badges, and preparation materials.
 
-In **Organization → Employees**, use the **Give Access** action on the Employee's row. You'll be asked for an email address and an access type:
+In **Organization → Employees**, use the **Give Access** action on the Employee's row. The **Give Access to Employee** window walks you through three steps. Only Owners, Co-Owners and Administrators can use it.
 
-- **Employee Portal only**: no admin permission. The Employee sees only Your Stuff and Ask IQ.
-- **Co-Owner**: Co-Owner permission. The Employee also gets full admin access.
+<Steps>
+  <Step title="Enter the sign-in email">
+    Enter the **Email** the Employee will use to sign in and click **Next**. exIQtive.com checks whether that email already has an exIQtive login. If the check fails, you see "We couldn't check this email. Try again." with a **Retry** button.
+  </Step>
+  <Step title="Choose the access">
+    Choose what kind of access the Employee gets: **None**, **Administrator** or **Co-Owner**. Select **Give access to Your Stuff** if the Employee should see their own information in Your Stuff. You need an admin permission, **Give access to Your Stuff**, or both. A Co-Owner can't give Co-Owner permission.
+  </Step>
+  <Step title="Review and confirm">
+    The review lists the permissions you chose and the email exIQtive.com will send. Click **Send invitation** for a new login, or **Give access** for an existing one.
+  </Step>
+</Steps>
 
-<Warning>
-If the email already belongs to another Employee, or to a Blocked user, you'll see a warning before you continue.
-</Warning>
+What happens next depends on what exIQtive.com finds for the email:
+
+| What the check finds | What you see and what happens |
+| --- | --- |
+| **New to exIQtive** | No login uses the email yet. exIQtive.com sends an invitation. Its link works until the date shown in the review. |
+| **Already on exIQtive** | The email has a login, but no access to this account. exIQtive.com gives the login access and emails the person to say they now have access. |
+| **Already has access** | The email already has access to this account. The window shows their current access level. |
+| **Invitation pending** | An invitation was sent and not accepted yet. You can click **Resend invitation**. |
+| **Linked to another Employee** | You can't use the email for this Employee. Use a different email. |
+| **Blocked or closed** | You can't use the email on exIQtive.com. Use another email, or contact support. |
+
+If the Employee has no Position yet, the window tells you that Your Stuff shows no Responsibilities until you assign one. You can still give access.
+
+When the email already has a login under a different name, the window asks which name to keep: **Keep employee name** or **Use login name**.
 
 ## Account user actions
 
@@ -158,7 +178,7 @@ When you terminate an Employee, their linked account user access is suspended au
     Rename only works when the user has no linked Employee and access to only one account. If they're linked to an Employee, update the Employee record. If they have access to several accounts, a rename would affect all of them, so contact support.
   </Accordion>
   <Accordion title="What if I give access to an email that already exists?">
-    If the email belongs to a user already linked to another Employee, you'll see a warning. If it belongs to a user with no Employee link, exIQtive.com links them to the Employee without creating a new user or re-sending an invite.
+    exIQtive.com finds the existing login and doesn't create a second one. If the login has no access to your account, you give it access and exIQtive.com emails the person. If the email is linked to another Employee, you can't use it, so enter a different email.
   </Accordion>
   <Accordion title="Who can give Employees portal access?">
     Owners, Co-Owners, and Administrators. Users with no admin permission can't.
