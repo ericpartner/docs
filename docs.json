@@ -267,7 +267,8 @@
   },
   "logo": {
     "light": "/images/exIQtivelogo.png",
-    "dark": "/images/exIQtivelogo.png"
+    "dark": "/images/exIQtivelogo.png",
+    "href": "https://exiqtive.com"
   },
   "navbar": {
     "links": [
