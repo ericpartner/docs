@@ -21,10 +21,13 @@ Bring an existing Word document, such as a procedure or training handout, into a
   <Step title="Select your document">
     Choose a `.docx` file of up to 25 MB from your computer, or drag it into the window.
   </Step>
-  <Step title="Wait for the import to finish">
-    Keep the window open until the import finishes. The window then closes and the converted content appears in the editor. A short summary tells you what was imported and what wasn't carried over.
+  <Step title="Let the import run">
+    A progress bar shows how far the import is. You can close the window. The import keeps running and appears in your IQ tasks list.
   </Step>
-  <Step title="Review and save">
+  <Step title="Review the import">
+    When the import is ready, a toast reads **Article import is ready**. Click **Review** in the toast or in your IQ tasks list. The converted content opens in the editor. If the article already has content, you're asked to confirm that you want to replace it.
+  </Step>
+  <Step title="Save">
     Check the content, make any changes, then click **Save**.
   </Step>
 </Steps>
@@ -58,9 +61,11 @@ The import summary tells you what was left out, so you know what to check.
 - Use a `.docx` file of up to 25 MB. If you have an older `.doc` file, open it in Word and save it as `.docx` first.
 - Macro-enabled documents (`.docm`) and password-protected documents can't be imported. Remove the password in Word, then try again.
 - The imported content appears as an unsaved draft. Click **Save** to keep it. See [Editing an article](/checkpoints/editing-an-article).
-- If the article already has content, the import replaces it. When the import finishes, exIQtive.com asks you to confirm before it replaces the content. You can't add imported content to existing text.
-- If you close the window or click **Cancel** before the import finishes, nothing is added to the article.
-- If the import fails, nothing is added to the article and exIQtive.com tells you why.
+- If the article already has content, the import replaces it. When you review the import, exIQtive.com asks you to confirm before it replaces the content. You can't add imported content to existing text.
+- Closing the window doesn't stop the import. Click **Stop** in the window or in your IQ tasks list to cancel it. A canceled import adds nothing to the article.
+- Each checkpoint can have one import at a time. If one is running or ready to review, opening an import window shows it.
+- If someone else is editing the checkpoint, **Review** waits. Their name shows in your IQ tasks list. Try again when they're done.
+- If the import fails, a toast reads **Article import failed**, and nothing is added to the article. Click **Try again** in your IQ tasks list, or **Dismiss** to clear it.
 - Importing the same document twice gives you the same result.
 
 ## Related
