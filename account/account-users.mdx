@@ -30,7 +30,26 @@ Each account user's status shows where they are in the access lifecycle. It come
 | **Blocked** | The email has been blocked across all accounts by the exIQtive.com system administrator. You can't resolve this from your account; contact support. |
 | **Closed** | The user's account has been closed across all accounts by the system administrator. |
 
-While an invitation is in flight, exIQtive.com also tracks its delivery: sent, delivered, opened, clicked, failed, or bounced. Use this to work out why someone hasn't signed up yet.
+### Follow an invitation
+
+For users who are still **Invited**, the **Invite** column shows when the invitation expires, or when it expired, and who sent it. The **Access Status** badge shows the stage of the invitation. Point at the badge to read what it means.
+
+| Stage | What it means |
+| --- | --- |
+| **Sending** | exIQtive.com is sending the invitation. |
+| **Sent** | The invitation left exIQtive.com. Delivery isn't confirmed yet. |
+| **Delivered** | The email service confirmed delivery. |
+| **Link clicked** | The person opened the link but didn't finish signing up. |
+| **Reminder 1 of 2 sent** | exIQtive.com sent the first automatic reminder. |
+| **Final reminder sent** | exIQtive.com sent the second reminder. It sends no more. |
+| **Link expired** | The link expired before sign-up. Resend the invite to issue a new 7-day link. |
+| **Stalled** | Both reminders went out and the link expired. Nothing more happens automatically. Resend or cancel the invite. |
+| **Bounced** | The email couldn't be delivered. Change the sign-in email, resend, or cancel. |
+| **Failed** | The email service couldn't send the invitation. Resend, or change the email if it keeps failing. |
+
+A red dot on the badge marks an invitation that needs your attention. To see only those, open the filters and choose **Needs attention** under **Invites**.
+
+exIQtive.com reminds people automatically. About five days after an invitation was last sent, it reminds the person. It also emails the person who sent the invitation, if they still have access. It sends at most two reminders.
 
 ## Permissions
 
@@ -55,28 +74,39 @@ Every account user has one of three admin permission levels, or none. For the fu
 
 ## Add a new account user
 
+Only Owners and Co-Owners can add account users. An Administrator can't.
+
+In **Account → Settings → Users**, click **Add user**. The **Add user** window checks the email first, so it can tell whether the person already has a login.
+
 <Steps>
-  <Step title="Open Users">
-    Go to **Account → Settings → Users**.
+  <Step title="Enter the email">
+    Enter the **Email** the person will use to sign in and click **Next**. exIQtive.com checks whether that email already has an exIQtive login. If the check fails, you see "We couldn't check this email. Try again." and the button changes to **Try again**. Nothing is sent.
   </Step>
-  <Step title="Start a new user">
-    Click **\+ Add User**. In **User Email\***, enter the person's email address and click **Next**.
-  </Step>
-  <Step title="Enter their name">
-    Enter **First Name\*** and **Last Name\***, then click **Next**.
+  <Step title="Enter their name (new logins only)">
+    When no login uses the email yet, the window shows **New to exIQtive**. Enter **First Name\*** and **Last Name\***, then click **Next**. Names can't contain symbols such as @ # $ %. For an existing login, this step is skipped and the name on the login never changes.
   </Step>
   <Step title="Choose their access">
-    Pick **Administrator** or **Co-Owner**. A Co-Owner can only add Administrators.
+    Pick **Administrator** or **Co-Owner**. A Co-Owner can only add Administrators. **Administrator** is selected by default.
   </Step>
   <Step title="Add them as an employee too (optional)">
-    Select **Also invite as an employee** to create an employee record, so they can also earn readiness badges. You don't see this option if the person is already an employee.
+    Select **Also invite as an employee** to create an employee record, so they can also earn readiness badges. It isn't selected by default. You don't see this option if the person is already an employee.
   </Step>
   <Step title="Send the invitation">
-    Click **Invite**.
+    Click **Send invitation** for a new login, or **Give access** for an existing one.
   </Step>
 </Steps>
 
-The new user starts as **Invited** and becomes **Has Access** once they click the invitation link and set a password.
+What happens next depends on what exIQtive.com finds for the email:
+
+| What the check finds | What you see and what happens |
+| --- | --- |
+| **New to exIQtive** | exIQtive.com sends a sign-up invitation. The link works for 7 days, and a message confirms the date it works until. |
+| **Already on exIQtive** | The email has a login, but no access to this account. exIQtive.com gives the login access and emails the person to say they now have access. |
+| **Already has access** | The window says the person already has access and nothing is added. Click **Close**, or click **Change permissions**. |
+| **Invitation pending** | Click **Close**, or click **Resend invite** to send a new link. The current link stops working. |
+| **Blocked or closed** | You can't use the email on exIQtive.com. Click **Back** and use another email, or contact support. |
+
+A new login starts as **Invited** and becomes **Has Access** once the person clicks the invitation link and sets a password. An existing login gets access straight away.
 
 ## Give an Employee access to the portal
 
@@ -117,7 +147,11 @@ All actions are in the three-dot menu (⋯) at the right of the user's row in **
 
 <AccordionGroup>
   <Accordion title="Resend Invite">
-    Available when the status is **Invited**. Sends a new invitation to the same address. Use it if the original was missed, went to spam, or expired.
+    Available when the status is **Invited**. Sends a new invitation to the same address. Use it if the original was missed, went to spam, or expired. The previous link stops working. The resend is recorded in the employee's chatter.
+  </Accordion>
+
+  <Accordion title="Cancel invite">
+    Available when the status is **Invited**. Confirm in the dialog and the link stops working. The person keeps no access to this account. The cancellation is recorded in the employee's chatter.
   </Accordion>
   <Accordion title="Suspend Access">
     Available when the status is **Has Access**. Immediately stops the user logging in to this account. Their permission level is kept, so if you restore access they return with the same permissions. The Owner can't be suspended; transfer ownership first.
