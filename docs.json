@@ -112,6 +112,7 @@
                       "checkpoints/importing-a-scribe-article",
                       "checkpoints/importing-a-pdf",
                       "checkpoints/importing-a-word-document",
+                      "checkpoints/importing-from-cloud-storage",
                       "checkpoints/quizzes"
                     ]
                   }
@@ -220,7 +221,6 @@
             "tab": "Coming soon",
             "pages": [
               "coming-soon/overview",
-              "coming-soon/import-from-cloud-storage",
               "coming-soon/ai-connectors"
             ]
           }
