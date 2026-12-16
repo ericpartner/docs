@@ -24,10 +24,10 @@ In the tree view, a row of count tiles sits above the table.
 | --- | --- |
 | **Active Departments** | Departments with Active status in the current list. |
 | **Draft Departments** | Departments with Draft status in the current list. |
-| Positions without a department | Positions that aren't in any department. Count only, shown in red. |
+| **Unassigned Positions** | Positions that aren't in any department. Shown in red. |
 | **Not Managed** | Active departments with no manager assigned. Shown in red. |
 
-Click **Active Departments**, **Draft Departments**, or **Not Managed** to filter the tree to that group. The tile replaces your other filters. Click it again to return to the default view. The positions tile is a count only, because those are positions rather than departments.
+Click **Active Departments**, **Draft Departments**, or **Not Managed** to filter the tree to that group. The tile replaces your other filters. Click it again to return to the default view.
 
 ## The department tree
 
@@ -36,6 +36,57 @@ Departments are nested. A Department can contain Positions (with their assigned 
 **Company → Division → Team → Positions**
 
 A Position can belong to only one Department at a time. Positions not placed in any Department appear as unassigned.
+
+## Department managers
+
+Each department can have a manager, called the Department Head in some screens. You assign one employee for a period of time. Periods can't overlap, but gaps between managers are allowed. The department tree shows the current manager in the **Department Head** column.
+
+### Open the Managers tab
+
+Open a department and select **Managers**. The tab badge shows 1 when the department has a current manager and 0 when it doesn't.
+
+- With no manager and no history, you see **No manager assigned** and an **Assign Manager** button.
+- With past managers but no current one, a banner says **This department currently has no manager.**
+- **Department heads history** lists every past and current manager with **Department Head**, **Effective from**, **Effective to** and **Status**. An open-ended period shows a dash in **Effective to**. The list shows 10 rows per page.
+
+### Assign a manager
+
+<Steps>
+  <Step title="Start the assignment">
+    Click **Assign Manager**. The **Assign Department Head** dialog opens.
+  </Step>
+  <Step title="Choose the employee and dates">
+    Search for an **Employee** and set **Effective from**. To end the period on a date, click **Add effective to date** and enter **Effective to**.
+  </Step>
+  <Step title="Save">
+    Click **Assign**. A message confirms **Department head assigned**.
+  </Step>
+</Steps>
+
+If the dates overlap another manager's period, exIQtive.com tells you which one and suggests the earliest available start or the latest available end. Click **Use** with the suggested date to accept it.
+
+### Replace, relieve, edit or remove
+
+The current manager's row has **Replace** and **Relieve**. Every row has a chatter icon and a menu with **Edit Details** and **Remove (correction)**.
+
+| Action | What it does |
+| --- | --- |
+| **Replace** | Opens **Replace Department Head**. Choose the **New department head** and **Effective from**. The previous manager's period ends the day before. |
+| **Relieve** | Opens **Relieve Manager**. Enter **Effective to**. The manager stays in place through that date, and the department has no manager after it until you assign one. |
+| **Edit Details** | Opens **Edit Assignment Details**. Change **Effective from**, **Effective to** (or tick **No end date (open-ended)**) and the **Reason**: Relieved, Replaced or Terminated. exIQtive.com re-checks the dates before it saves. |
+| **Remove (correction)** | Opens **Remove Assignment**. This permanently deletes the assignment and its chatter thread. It can't be undone. |
+
+You can change managers only while the department is Draft or Active.
+
+When an employee is terminated, any manager assignment that is still running ends on the termination date. exIQtive.com deletes an assignment that hasn't started yet.
+
+### Filter by manager
+
+In the **Filter departments** dialog, the **Manager** filter has **No Filter**, **Has Manager** and **Does Not Have Manager**. The **Positions** filter has **No Filter**, **Has Positions** and **Does Not Have Positions**.
+
+### See which departments an employee manages
+
+Owners, Co-Owners and Administrators see a **Managed Dpts** tab on an employee, after **Time to Readiness**. Its badge counts the departments the employee manages now. The **Your Departments Readiness** card shows the average readiness across them. **Managed departments history** lists each assignment with **Department**, **Status**, **State**, **Effective from** and **Effective to**. When the employee manages nothing, click **Assign as Department Head** to start an assignment.
 
 ## Department lifecycle
 
@@ -139,6 +190,7 @@ Open the Position's row menu inside the Department and select **Remove from Depa
 - Departments can be nested to any depth.
 - You can delete a Department only in Draft.
 - Department membership doesn't affect Responsibility assignment or Readiness calculation.
+- A department has one manager at a time. Manager periods can't overlap.
 
 ## Common questions
 
