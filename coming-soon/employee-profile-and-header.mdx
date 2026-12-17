@@ -40,6 +40,16 @@ The header of every employee tab shows two new chips after the status chips, suc
 
 Green chips mean the step is done. Orange and grey chips mean it still needs attention. The chips only show status. You act on the **Profile** tab.
 
+The mobile chip follows the **Consent** status of the employee's mobile number:
+
+| Chip | Consent status |
+| --- | --- |
+| **Mobile confirmed** | **Confirmed**: the employee agreed to receive texts. |
+| **Pending reply** | You sent the consent text and the employee hasn't replied. |
+| **Mobile unconfirmed** | **Unconfirmed**: the employee hasn't been asked yet. |
+| **Mobile declined** | **Declined**: the employee said no. |
+| **No mobile** | No number is saved. |
+
 ### Look at job details as of a date
 
 The header has an **As of today** control. Pick a date and the employee's job title, **Department** and **Job family** change to what they were on that date. The Job family shows the whole path, from family through subfamily to level, with the level's score and band. If the employee had no primary position that day, each one shows a dash.
@@ -57,6 +67,8 @@ The **Identity** card is rearranged so everything fits on a few clear rows:
 
 The **Mobile number** card stays below the **Identity** card.
 
+- **Mobile number.** Pick the country, then enter the number. It belongs to the same form as the rest of the tab, so you no longer save it on its own. **Save** and **Discard changes** cover it too. Changing the number, even only its country, sets its consent back to **Unconfirmed**.
+- **Consent.** exIQtive.com texts an employee only after they confirm the number by replying to a consent text. Select **Send consent text** while the status is **Unconfirmed** or **Declined**, and **Resend consent text** while it is **Pending reply**. Saving a number never sends a text.
 - **Hire date.** Pick the date the employee started. It is optional, and you can clear it. exIQtive.com works out **Tenure** from it, in years and months, and you never enter tenure yourself. For a rehire, enter the new start date so only the current stint counts. Accounts that report tenure in days, such as Amazon DSP accounts, use day bands.
 - **Gender.** Choose Male or Female. It is optional. exIQtive.com uses it only for EU Pay Transparency Directive reporting.
 - **Email.** The sign-in email is read-only. Owners and Co-Owners see **Change email**. A Co-Owner can't change an Owner's email, and an employee without access has no sign-in email to change.
