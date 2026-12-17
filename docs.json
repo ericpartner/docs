@@ -206,6 +206,7 @@
                 "group": "Configuration",
                 "pages": [
                   "account/branding",
+                  "account/operating-languages",
                   "account/iq-agent-settings"
                 ]
               }
