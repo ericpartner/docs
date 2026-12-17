@@ -55,6 +55,30 @@ If your file doesn't appear when you select **Click to upload**, drag it onto th
 
 If the upload doesn't go through, you see **Video failed to upload**. Check that the file is a video in one of the formats above, then try again.
 
+## Keep working while a video uploads
+
+You don't have to wait for an upload to finish. After you choose your video, the upload window shows the progress and tells you: **You can close this window. Your upload continues and shows in IQ tasks.**
+
+Open **IQ tasks** to follow the upload. The row is labeled **Checkpoint video**, with the responsibility and the criteria under it.
+
+| Status | What it means | What you can do |
+| --- | --- | --- |
+| **Uploading** | The file is on its way. The row shows how much of the file is sent. | **View** or **Stop**. |
+| **Paused** | The upload stopped before it finished, for example because you closed the page. The row says **choose the same file to resume**. | **Resume** |
+| **Processing** | The file is uploaded and exIQtive.com is converting it. This continues even if you close your browser. | **View** |
+| **Ready** | The video is processed. | **Review** |
+| **Failed** | The video couldn't be processed. The row gives the reason. | **Try again** or **Dismiss** |
+
+- **Resume** asks you to pick the file again. Choose the same file. If you pick a different one, you see **That's a different file**, followed by a prompt to choose your original file to resume
+- **Stop** cancels the upload and removes the row.
+- **Try again** clears the failed task and reopens the upload window for the checkpoint.
+- When the video finishes, a toast reads **Checkpoint video is ready**. If it fails, a toast reads **Checkpoint video upload failed**. Only the person who started the upload gets these toasts.
+- If a transfer drops, exIQtive.com retries it a few times on its own before it pauses the upload.
+- A checkpoint can have one upload running at a time.
+- You see only your own uploads, and only you can stop or resume them.
+
+The same size and length limits apply. See [Video file requirements](#video-file-requirements) and [Video length limit](#video-length-limit).
+
 ## Video length limit
 
 Checkpoint videos can be up to 5 minutes long. When you choose how the checkpoint starts, **Upload a Video** shows the limit as **max 5 minutes; longer for administrators**.
