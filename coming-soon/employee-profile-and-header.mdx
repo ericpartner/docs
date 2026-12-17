@@ -38,7 +38,11 @@ The header of every employee tab shows two new chips after the status chips, suc
 | **Has access** or **No access** | Whether the employee can sign in to exIQtive.com. |
 | **Mobile confirmed**, **Pending reply**, **Mobile unconfirmed**, **Mobile declined** or **No mobile** | The state of the employee's mobile number and consent to receive texts. |
 
-A green chip means the step is done. **No access** is orange, and the other chips are grey. The chips only show status. You act on the **Profile** tab.
+A green chip means the step is done. **No access** is orange, **Mobile declined** has a dark outline, and the other chips are grey. The chips only show status. You act on the **Profile** tab.
+
+<Frame caption="The employee header, with the status chips, the As of date control and the job details, with sample data.">
+  <img src="/images/coming-soon/employee-header-status-chips.png" alt="Employee header with status chips, As of today control and job details" />
+</Frame>
 
 The mobile chip follows the **Consent** status of the employee's mobile number:
 
@@ -49,6 +53,10 @@ The mobile chip follows the **Consent** status of the employee's mobile number:
 | **Mobile unconfirmed** | **Unconfirmed**: the employee hasn't been asked yet. |
 | **Mobile declined** | **Declined**: the employee said no. |
 | **No mobile** | No number is saved. |
+
+<Frame caption="Every access and mobile chip.">
+  <img src="/images/coming-soon/employee-header-chip-states.png" alt="All access and mobile status chips" />
+</Frame>
 
 ### Look at job details as of a date
 
@@ -67,6 +75,14 @@ The **Identity** card is rearranged so everything fits on a few clear rows:
 
 The **Mobile number** card stays below the **Identity** card.
 
+<Frame caption="The Identity card, with sample data.">
+  <img src="/images/coming-soon/employee-profile-identity-card.png" alt="Identity card with photo, names, gender, email, hire date and tenure" />
+</Frame>
+
+<Frame caption="The Mobile number card, with sample data.">
+  <img src="/images/coming-soon/employee-profile-mobile-number-card.png" alt="Mobile number card with country, number and consent status" />
+</Frame>
+
 - **Mobile number.** Pick the country, then enter the number. It belongs to the same form as the rest of the tab, so you no longer save it on its own. **Save** and **Discard changes** cover it too. Changing the number, even only its country, sets its consent back to **Unconfirmed**.
 - **Consent.** exIQtive.com texts an employee only after they confirm the number by replying to a consent text. Select **Send consent text** while the status is **Unconfirmed** or **Declined**, and **Resend consent text** while it is **Pending reply**. Saving a number never sends a text.
 - **Hire date.** Pick the date the employee started. It is optional, and you can clear it. exIQtive.com works out **Tenure** from it, in years and months, and you never enter tenure yourself. For a rehire, enter the new start date so only the current stint counts. Accounts with the Amazon DSP module group tenure in day bands.
@@ -78,13 +94,25 @@ The **Mobile number** card stays below the **Identity** card.
 
 The **Add employee** form has a **Gender** field with the note that it is for statistical purposes only. It is required on FairPayIQ accounts and optional on every other account. The employee import takes a **Gender** column too, and IQ recognizes it in your file.
 
+<Frame caption="The Add employee form, with sample data. Gender is optional on most accounts, and required on FairPayIQ accounts on the right.">
+  <img src="/images/coming-soon/add-employee-gender.png" alt="Add employee form with the Gender field on a standard account and on a FairPayIQ account" />
+</Frame>
+
 ### See hire date and gender in the Employees list
 
 Administrators see two more columns in **Organization**, **Employees**: **Gender**, and **Hire date** with the tenure below it. A hire date that isn't set shows **Not set**.
 
+<Frame caption="The Employees list with the Gender and Hire date columns, with sample data.">
+  <img src="/images/coming-soon/employees-list-gender-hire-date.png" alt="Employees list with Gender and Hire date columns" />
+</Frame>
+
 ### Set your own details
 
 On **Your Stuff**, **Your Profile**, a new **Personal details** card shows your **Gender**, which you can change, and your **Hire date**, which only an administrator can set. A change to your gender saves as soon as you pick it.
+
+<Frame caption="The Personal details card on Your Profile, with sample data.">
+  <img src="/images/coming-soon/your-profile-personal-details.png" alt="Personal details card on Your Profile" />
+</Frame>
 
 ## Where it fits
 
