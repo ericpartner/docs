@@ -207,6 +207,7 @@
                 "pages": [
                   "account/branding",
                   "account/operating-languages",
+                  "account/your-language",
                   "account/iq-agent-settings"
                 ]
               }
@@ -223,7 +224,6 @@
             "pages": [
               "coming-soon/overview",
               "coming-soon/ai-connectors",
-              "coming-soon/language-and-translation",
               "coming-soon/employee-profile-and-header"
             ]
           }
