@@ -32,12 +32,44 @@ When you create a checkpoint, you pick one of four starting points:
     Write the microlearning directly in the built-in editor in exIQtive.com. See [Editing an article](/checkpoints/editing-an-article) for the writing and formatting tools.
   </Accordion>
   <Accordion title="No learning content needed" icon="clipboard-check">
-    Skip microlearning and go straight to the inspection criteria. You can add microlearning later from within the checkpoint. This option includes a note field for prep instructions to the employee.
+    Skip microlearning and go straight to the inspection criteria. This option includes a note field for prep instructions to the employee. To add microlearning later, [change the checkpoint type](#change-the-checkpoint-type).
   </Accordion>
   <Accordion title="Task an Employee to Upload a Video" icon="user-plus">
     Assign the video upload to an employee instead of doing it yourself. The checkpoint waits in a pending-upload state, with reminders, until they deliver it.
   </Accordion>
 </AccordionGroup>
+
+## Change the checkpoint type
+
+You can switch a checkpoint to a different type, for example from **Upload a Video** to **Start a knowledge article**. You can do this on a Draft checkpoint, or on the **Proposed Changes** tab of an Active checkpoint.
+
+1. Open the checkpoint and take the edit lock. On a Draft checkpoint, click **Lock to Edit**. On an Active checkpoint, open the **Proposed Changes** tab and click **Edit**. If there are no proposed changes yet, click **Propose Changes** and choose how to start, for example **Copy content from the active checkpoint**. You then hold the edit lock on the **Proposed Changes** tab. A ⋮ menu appears at the end of the editor's action bar.
+2. Open the ⋮ menu and select **Change Checkpoint Type**. The **Choose a Lesson type** window opens. The checkpoint's current type is shown but you can't select it.
+3. Select the new type and click **Next**. A confirmation window, **Change checkpoint type?**, lists the content that will be deleted.
+4. Click **Change Type**. You see **Checkpoint type changed**, and the editor switches to the new type. If you chose **Upload a Video**, the upload window opens. If you chose **Task an Employee to Upload a Video**, you pick the employee next.
+
+If the checkpoint is a placeholder (**Decide the type later**), there's no confirmation window: the type changes as soon as you click **Next**.
+
+To pick a different type instead, click **Go Back** in the confirmation window. To stop without changing anything, click **Cancel** in the **Choose a Lesson type** window.
+
+You can choose from these types:
+
+- **Upload a Video**
+- **Task an Employee to Upload a Video**
+- **Start a knowledge article**
+- **No learning content needed**
+
+<Warning>
+  Changing the type permanently deletes the checkpoint's content: the video or article, the quiz questions, the inspection steps and the employee prep note. Only the criteria are kept. You can't undo this.
+</Warning>
+
+On an Active checkpoint, only your proposed changes are affected. Employees keep seeing the live version until you click **Publish**.
+
+### When you can't change the type
+
+- **A video is uploading or processing.** The option is greyed out. Point to it to see **Unavailable while a video is being uploaded or processed.** Wait until the video is ready, then try again.
+- **A video-upload task is pending.** The option is greyed out. Point to it to see **Unavailable while a video-upload task is pending. Cancel the task first.** Cancel the employee's upload task, then change the type.
+- **You don't hold the edit lock.** The ⋮ menu appears only while you hold the edit lock, on a Draft checkpoint or on the **Proposed Changes** tab.
 
 ## Video file requirements
 
