@@ -265,6 +265,33 @@
             ]
           }
         ]
+      },
+      {
+        "product": "Use the Partner Portal",
+        "tabs": [
+          {
+            "tab": "Partner Portal",
+            "groups": [
+              {
+                "group": "Getting started",
+                "icon": "rocket",
+                "pages": [
+                  "partners/overview"
+                ]
+              },
+              {
+                "group": "Your clients",
+                "icon": "building-2",
+                "pages": []
+              },
+              {
+                "group": "Selling and support",
+                "icon": "presentation",
+                "pages": []
+              }
+            ]
+          }
+        ]
       }
     ]
   },
