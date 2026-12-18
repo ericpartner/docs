@@ -265,6 +265,41 @@
             ]
           }
         ]
+      },
+      {
+        "product": "Use the Partner Portal",
+        "tabs": [
+          {
+            "tab": "Partner Portal",
+            "groups": [
+              {
+                "group": "Getting started",
+                "icon": "rocket",
+                "pages": [
+                  "partners/overview",
+                  "partners/sign-in"
+                ]
+              },
+              {
+                "group": "Your clients",
+                "icon": "building-2",
+                "pages": [
+                  "partners/clients",
+                  "partners/client-page",
+                  "partners/client-activity"
+                ]
+              },
+              {
+                "group": "Selling and support",
+                "icon": "presentation",
+                "pages": [
+                  "partners/demo-accounts",
+                  "partners/ai-agent"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   },

@@ -1,0 +1,88 @@
+---
+title: "Demo accounts"
+sidebarTitle: "Demo accounts"
+description: "Spin up a fresh exIQtive.com demo account for each prospect, share its logins, and kill it when you are done."
+keywords: ["partner", "demo", "demo account", "prospect", "persona", "spin up"]
+---
+
+The **Demos** page lets you spin up a fresh exIQtive.com demo account for each prospect. A demo account is built from a template that holds a complete story and its history, so you can show the product with realistic data. When you are done, you kill it.
+
+Owners, Admins and Consultants can all use **Demos**. You see your firm's demo accounts only.
+
+<Info>
+  Demo accounts unused for 30 days are deleted automatically.
+</Info>
+
+## Your demo accounts
+
+The **Your demo accounts** table shows every demo account of your firm.
+
+| Column | What it shows |
+| --- | --- |
+| **Demo account** | The demo's name and code. Select it to open its details. |
+| **Owner** | Your name for the demos you created, or a dash for demos other members created. |
+| **Template** | The template the demo was built from. |
+| **Status** | **Building**, **Ready** or **Failed**, or **Killing** while a demo is being deleted. |
+| **Last used** | When someone last used the demo. |
+| **Deletes on** | The date the demo is deleted if nobody uses it. |
+
+Use the menu at the end of a row to **Open demo** or **Kill demo**.
+
+## Spin up a demo account
+
+<Steps>
+  <Step title="Select New demo account">
+    The **New demo account** dialog opens.
+  </Step>
+  <Step title="Choose a template">
+    Select a **Template**. The hint under the field describes what the template builds.
+  </Step>
+  <Step title="Personalize it for your prospect (optional)">
+    Enter a **Prospect name** to use as the account name. If you leave it empty, the account uses the template's name.
+  </Step>
+  <Step title="Select Spin up demo">
+    The demo appears in the table with the status **Building**. It is ready in about two minutes, and the status changes to **Ready** on its own.
+  </Step>
+</Steps>
+
+## Use a demo account
+
+Select a demo's name to open its details. The drawer shows the demo's code, its owner, when it was last used and when it will be deleted if unused.
+
+When the demo is **Ready**, you can:
+
+- **Open demo:** open exIQtive.com in a new browser tab, where you sign in with one of the demo's logins.
+- **Persona logins:** each persona has its own login. Select **Copy login** to copy it, or **Rotate password** to give that persona a new password.
+- **Extend 30 days:** keep the demo for 30 more days.
+
+The **Build log** lists each build of the demo, with the template it used and its result.
+
+### If a build fails
+
+When a build fails, the status is **Failed** and nothing is kept: the partial account is deleted. The drawer lists the checks that failed. Select **Try again** to spin up a new demo from the same template and prospect details.
+
+## Kill a demo account
+
+<Steps>
+  <Step title="Select Kill demo">
+    Use the menu at the end of the row, or the **Kill demo** button in the demo's drawer.
+  </Step>
+  <Step title="Confirm">
+    Select **Kill demo** in the confirmation dialog.
+  </Step>
+</Steps>
+
+<Warning>
+  Killing a demo closes it right away. Every login to it stops working, and the account and its data are permanently deleted. This can't be undone.
+</Warning>
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Ask the AI Agent" icon="sparkles" href="/partners/ai-agent">
+    Get answers about exIQtive.com while you prepare a demo.
+  </Card>
+  <Card title="Partner Portal overview" icon="book-open" href="/partners/overview">
+    What the portal is and what each role can see.
+  </Card>
+</CardGroup>
