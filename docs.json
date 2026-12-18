@@ -283,7 +283,10 @@
               {
                 "group": "Your clients",
                 "icon": "building-2",
-                "pages": []
+                "pages": [
+                  "partners/clients",
+                  "partners/client-page"
+                ]
               },
               {
                 "group": "Selling and support",
