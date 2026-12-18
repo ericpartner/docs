@@ -20,9 +20,9 @@ The **Your demo accounts** table shows every demo account of your firm.
 | Column | What it shows |
 | --- | --- |
 | **Demo account** | The demo's name and code. Select it to open its details. |
-| **Owner** | Your name for the demos you created. |
+| **Owner** | Your name for the demos you created, or a dash for demos other members created. |
 | **Template** | The template the demo was built from. |
-| **Status** | **Building**, **Ready** or **Failed**. |
+| **Status** | **Building**, **Ready** or **Failed**, or **Killing** while a demo is being deleted. |
 | **Last used** | When someone last used the demo. |
 | **Deletes on** | The date the demo is deleted if nobody uses it. |
 
@@ -38,7 +38,7 @@ Use the menu at the end of a row to **Open demo** or **Kill demo**.
     Select a **Template**. The hint under the field describes what the template builds.
   </Step>
   <Step title="Personalize it for your prospect (optional)">
-    Enter a **Prospect name** to use as the account name. If you leave it empty, the account keeps the template's name followed by "(demo)". You can also add a **Prospect logo** as a PNG or SVG file of up to 1 MB.
+    Enter a **Prospect name** to use as the account name. If you leave it empty, the account uses the template's name.
   </Step>
   <Step title="Select Spin up demo">
     The demo appears in the table with the status **Building**. It is ready in about two minutes, and the status changes to **Ready** on its own.
@@ -80,7 +80,7 @@ When a build fails, the status is **Failed** and nothing is kept: the partial ac
 
 <CardGroup cols={2}>
   <Card title="Ask the AI Agent" icon="sparkles" href="/partners/ai-agent">
-    Get answers about exIQtive while you prepare a demo.
+    Get answers about exIQtive.com while you prepare a demo.
   </Card>
   <Card title="Partner Portal overview" icon="book-open" href="/partners/overview">
     What the portal is and what each role can see.
