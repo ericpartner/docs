@@ -276,7 +276,8 @@
                 "group": "Getting started",
                 "icon": "rocket",
                 "pages": [
-                  "partners/overview"
+                  "partners/overview",
+                  "partners/sign-in"
                 ]
               },
               {
