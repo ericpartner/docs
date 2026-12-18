@@ -285,13 +285,17 @@
                 "icon": "building-2",
                 "pages": [
                   "partners/clients",
-                  "partners/client-page"
+                  "partners/client-page",
+                  "partners/client-activity"
                 ]
               },
               {
                 "group": "Selling and support",
                 "icon": "presentation",
-                "pages": []
+                "pages": [
+                  "partners/demo-accounts",
+                  "partners/ai-agent"
+                ]
               }
             ]
           }
