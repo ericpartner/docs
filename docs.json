@@ -265,6 +265,13 @@
                   "concepts/engage",
                   "concepts/synchronize"
                 ]
+              },
+              {
+                "group": "Coming soon",
+                "pages": [
+                  "concepts/coming-soon/overview",
+                  "concepts/coming-soon/humans-and-agents"
+                ]
               }
             ]
           }
