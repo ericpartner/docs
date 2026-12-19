@@ -1,0 +1,89 @@
+---
+title: "Clone a responsibility and copy a checkpoint"
+sidebarTitle: "Clone and copy responsibilities"
+description: "Preview: clone a responsibility with all its checkpoints and lessons, or copy a single checkpoint into another responsibility."
+icon: "copy"
+keywords:
+  - "coming soon"
+  - "clone responsibility"
+  - "copy checkpoint"
+  - "duplicate"
+  - "lesson"
+  - "inspection protocol"
+---
+
+<Note>
+  This feature is not available in your account yet. This page shows how it is designed to work, and it may change before release.
+</Note>
+
+## What it is
+
+Two related actions save you from rebuilding work by hand:
+
+- **Clone** copies a whole [responsibility](/responsibilities/managing-responsibilities) into a new one, with all its checkpoints.
+- **Copy to responsibility** copies one [checkpoint](/checkpoints/overview) into a different responsibility.
+
+Both copy the lesson too: the video or article, the quiz and the inspection protocol. The copy gets its own lesson. Editing the copy never changes the original, and the reverse.
+
+Everything you copy arrives as a **Draft**. Nothing reaches employees until you activate it.
+
+## Who it is for
+
+Authors who build and maintain responsibilities and checkpoints. A common case: Junior Associate, Associate and Senior Associate positions share a responsibility such as legal drafting, but the expectations and inspection criteria differ at each level. Clone the responsibility once, then adjust the copy for each level.
+
+To clone a responsibility, you need the permission to create one: Owner, Co-Owner or Administrator. Both actions work on desktop only.
+
+## What you will do
+
+### Clone a responsibility
+
+Every responsibility row menu gets a **Clone** item, and so does the menu on a responsibility's own page. It is offered on Draft, Active and Retired responsibilities, and not on Archived ones.
+
+The **Clone responsibility** dialog shows the source name, its code, how many checkpoints it has and how many of them have a video lesson. The **Name** is filled in as the source name followed by "(copy)". You can change it. A name that another responsibility already uses is refused, and the dialog stays open.
+
+<Frame caption="The Clone responsibility dialog, with sample data.">
+  <img src="/images/coming-soon/clone-responsibility-dialog.png" alt="Clone responsibility dialog with a prefilled name, a list of what is copied and what is not, and Cancel and Clone buttons" />
+</Frame>
+
+The clone is a new Draft responsibility with:
+
+- The same context.
+- Every Draft, Active and Retired checkpoint, in the same order and at the same readiness level. Each one is a Draft with its own copy of the lesson.
+
+These are not copied: badge holders, role attachments, archived checkpoints, version history, QR codes and chatter. Because role attachments are not copied, you attach the clone to the roles it is for.
+
+### Follow the clone in IQ tasks
+
+Cloning runs in the background as one [IQ task](/readiness/tasks). It starts at once, so you can keep working. The task row shows what IQ is doing, such as copying checkpoint 3 of 12, with a progress bar.
+
+The clone is all or nothing. If any checkpoint or video fails, IQ removes the new responsibility and everything it created. The task shows **Failed**, with **Try again** for the whole clone. When it finishes, a message tells you the new responsibility was created, with an **Open** button, and the new Draft appears in the list.
+
+### Copy a checkpoint to another responsibility
+
+In a checkpoint's row menu, **Copy to responsibility** sits right after **Move**. It is offered on Draft, Active and Retired checkpoints. It is not offered on Archived checkpoints, or on checkpoints still waiting for a video upload.
+
+In the **Copy to another responsibility** dialog you pick the target. It can be any responsibility in your account except the one the checkpoint is in. The dialog lists what is copied and what is not.
+
+<Frame caption="The Copy to another responsibility dialog, with sample data.">
+  <img src="/images/coming-soon/clone-responsibility-copy-checkpoint-dialog.png" alt="Copy to another responsibility dialog with a target responsibility chosen and a list of what is copied" />
+</Frame>
+
+The copy is a new Draft checkpoint, at the bottom of the same readiness level in the target. It has the same criteria, **To Pass requires** setting and employee prep note. Its lesson is a new lesson with the source title followed by "(copy)". You can rename it.
+
+Not copied: version history, inspections, badges, the QR code and chatter. Chatter on both checkpoints links to the other one.
+
+If the target already has a live checkpoint with the same criteria, the dialog warns you. The duplicate check runs again when you activate the copy.
+
+### Wait for a video to finish copying
+
+Every checkpoint copy runs as an IQ task, with or without a video. A message tells you when IQ starts and when it finishes, with **Open checkpoint**. The task row and the new Draft show the current stage with a progress bar.
+
+You can't activate the Draft until its video is copied. If the video copy fails, the Draft keeps its criteria only, and the task shows the failure with **Try again**.
+
+### Edit the copy and activate it
+
+A copied checkpoint that has its own unpublished lesson shows **Lock to Edit**, and its lesson card says **Draft**. Edit the criteria, lesson, quiz and inspection protocol for the new level or responsibility. Then activate it, or submit it for approval if your account uses content approval.
+
+## Where it fits
+
+Cloning and copying support the **Clarify** and **Certify** steps of the exIQtive method. A responsibility is the work you clarify. Its checkpoints are how you certify that employees are ready for it. You reuse what you have already built, and you spend your time on what differs between levels. See [Clarify](/concepts/clarify) and [Certify](/concepts/certify).
