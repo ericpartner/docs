@@ -1,0 +1,120 @@
+---
+title: "Time to Knowledge"
+description: "Set a target knowledge and a deadline for an employee, position, department, role or responsibility, and track how fast the lessons their job requires get learned."
+icon: "timer"
+keywords:
+  - "time to knowledge"
+  - "TTK"
+  - "tracker"
+  - "lessons"
+  - "onboarding"
+  - "deadline"
+---
+
+A **Time to Knowledge tracker** measures how fast an employee, position, department, role or responsibility learns the lessons their job requires. You set a target and a deadline. Each night, exIQtive.com compares actual knowledge with the expected path and gives the tracker a status, so you see early who is ahead, on time or behind.
+
+It works like a [Time to Readiness](/readiness/time-to-readiness) tracker. Only the measured percentage differs: **Knowledge %** instead of readiness.
+
+A tracker only measures. It never changes lesson progress, readiness or badges.
+
+<Note>
+  Owners, co-owners and administrators create, start, edit and stop trackers. Time to Knowledge needs the Knowledge module. Without it, the tab is hidden and the trackers pause. Nothing is deleted, and everything returns when Knowledge is back on. See [When Knowledge is off](/knowledge/when-knowledge-is-off).
+</Note>
+
+## Where to find trackers
+
+Open **Knowledge** and select the **Time to Knowledge** tab. It's the last tab, after **Lessons** and **Courses**. The tab lists only Time to Knowledge trackers. Time to Readiness trackers stay in **Readiness > Time to Readiness**.
+
+An employee can have one running Time to Knowledge tracker and one running Time to Readiness tracker at the same time. Side by side, they show the coaching gap. If an employee learns fast but gets ready slowly, they're waiting for evaluations or inspections.
+
+## What Knowledge % counts
+
+Knowledge % is the share of an employee's required lessons that they know:
+
+**Knowledge % = known required lessons ÷ required lessons**
+
+- **Required lessons** are the lessons used by the checkpoints of the responsibilities the employee holds today. Every required lesson has the same weight, whatever the badge level of its checkpoint.
+- **A lesson is known** when the employee has passed its quiz. A lesson without a quiz is known once the employee has opened its video or article. Opening a lesson with a quiz without passing the quiz counts for nothing.
+- **Older versions still count.** A pass on a version that's later replaced or marked Obsolete still counts.
+- **Courses don't count.** Lessons in assigned courses aren't part of Knowledge %. They're tracked on the course.
+- **No required lessons** means no Knowledge %. The list shows a dash, never 0%.
+
+For a position, department, role or responsibility, Knowledge % is the average of the employees assigned today. Employees with no required lessons are left out.
+
+When someone adds a checkpoint with a lesson to a responsibility, that lesson becomes required. Knowledge % drops until employees pass it.
+
+For how lessons and quizzes work, see [Lesson progress](/knowledge/lesson-progress) and [Lessons and checkpoints](/knowledge/lessons-and-checkpoints).
+
+## How a tracker works
+
+The tracker engine is the same as for Time to Readiness. It runs through three periods, one after the other: **Normal**, **Overtime** and **Delinquency**. During the Normal period the expected knowledge rises steadily from 0% to the target. After the deadline it stays at the target. The tracker ends on its own when Knowledge % reaches the target, or when the Delinquency period runs out.
+
+**Time to Knowledge**, or **TTK**, is the number of days from the begin date until Knowledge % reaches the target.
+
+The tracker types are the same: **Onboarding**, **Growth** and **Catch up**. See [Time to Readiness](/readiness/time-to-readiness#how-a-tracker-works).
+
+## Create a tracker
+
+1. Go to **Knowledge > Time to Knowledge** and click **New tracker**.
+2. In **Track**, choose what to track: **Employee**, **Employee position assignment**, **Position**, **Department**, **Role** or **Responsibility**. Then pick the one you want.
+3. Choose a **Type** and set the **Target knowledge**, between 1% and 100%. It starts at 80%.
+4. Set the **Begin** date and the length of the **Normal period**, **Overtime period** and **Delinquency period** in days. exIQtive.com calculates the **Deadline**, **Overtime ends** and **Delinquency ends** dates and draws the expected path.
+5. Add **Notes** if you want to explain the goal. Notes are optional.
+6. Leave **Start now** unchecked and click **Create draft** to start later, or check it and click **Create and start**.
+
+<Frame caption="The New tracker dialog on the Time to Knowledge tab, with sample data">
+  ![New tracker dialog with Track, Type, Target knowledge, Begin, the three periods and a preview of the expected path scaled from 0 to 100%](/images/knowledge/ttk-new-tracker-dialog.png)
+</Frame>
+
+When you start a tracker for an employee or an employee position assignment, you can choose to notify the employee that it has started.
+
+Drafts work as they do for Time to Readiness. Open the row menu on a draft to **Start**, **Edit** or **Delete draft**. Each object can have several drafts, but only one running Time to Knowledge tracker at a time.
+
+## Read the tracker list
+
+The tab shows three tiles above the list:
+
+- **Running**: running trackers.
+- **Draft**: drafts.
+- **Needs attention**: running trackers whose path is Behind, Overdue or Delinquent, and trackers that failed. The count is red.
+
+Click a tile to filter the list to it. Click it again to clear the filter. The tiles ignore the search and the filters.
+
+The list shows active trackers (drafts and running trackers) by default. Each row shows:
+
+- **Tracker**: a name made from the tracked object, the type and a number. Hover over it to read the notes.
+- **Tracking**: what is tracked.
+- **Knowledge**: Knowledge % now, with the target below it.
+- **Status**: where the tracker stands.
+- **Deadline**: the deadline, with the days left or the days past it.
+
+Search by name, or use the filter button to open **Filter trackers**. Its groups are **Status**, **Outcome**, **Tracked object**, **Type** and **Path to Knowledge**. Click **Apply** to filter, or **Reset to defaults** to start over.
+
+Until your account has a Time to Knowledge tracker, the tab shows **No trackers yet** and a **New tracker** button.
+
+## Tracker statuses
+
+The badges and their meaning are the same as for Time to Readiness: **Ahead**, **On Time**, **Behind**, **Overdue**, **Delinquent**, **Tracking Soon**, **Draft**, and the finished outcomes such as **Achieved on time** and **Failed**. For knowledge trackers the path is called **Path to Knowledge**. See [Tracker statuses](/readiness/time-to-readiness#tracker-statuses).
+
+## Open a tracker
+
+Click a row to open the tracker. The graph shows the expected path, the target line, the three periods and Knowledge % day by day. The vertical axis runs from 0% to 100%. Each night exIQtive.com stores a Knowledge % snapshot, and the graph draws its daily line from those snapshots.
+
+Below the graph you see the facts: what is tracked, the type, notes, **Target knowledge**, **Knowledge now** and every date. A note under **Knowledge now** reads **Knowledge % counts job lessons only**. It explains that Knowledge % counts the lessons of the employee's responsibilities, and that lessons in assigned courses are tracked on the course.
+
+From the drawer you can start, edit or delete a draft, and stop a running tracker. A stopped tracker can't be restarted. Click the chatter icon to see the chatter about the tracker. The start and stop dialogs use the same knowledge wording, such as **Target knowledge** and **Knowledge now**.
+
+## Emails
+
+Knowledge trackers send the same emails as Time to Readiness, at the same moments and to the same people, with knowledge wording. See [Time to Readiness notifications](/account/email-notifications#time-to-readiness-notifications) for who gets each email. The tracker links in the emails open the tracker on the **Time to Knowledge** tab.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Time to Readiness" icon="gauge" href="/readiness/time-to-readiness">
+    The tracker for readiness, and the statuses both trackers share.
+  </Card>
+  <Card title="Lesson progress" icon="chart-line" href="/knowledge/lesson-progress">
+    What each employee has seen and passed.
+  </Card>
+</CardGroup>

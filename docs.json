@@ -164,6 +164,7 @@
                   "knowledge/editing-a-lesson",
                   "knowledge/lessons-and-checkpoints",
                   "knowledge/lesson-progress",
+                  "knowledge/time-to-knowledge",
                   "knowledge/when-knowledge-is-off"
                 ]
               }
@@ -224,7 +225,10 @@
             "pages": [
               "coming-soon/overview",
               "coming-soon/ai-connectors",
-              "coming-soon/employee-profile-and-header"
+              "coming-soon/employee-profile-and-header",
+              "coming-soon/engagement-pulse",
+              "coming-soon/engagement-participation",
+              "coming-soon/clone-and-copy-responsibilities"
             ]
           }
         ]
