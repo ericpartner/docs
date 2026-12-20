@@ -14,8 +14,7 @@ A lesson shows the furthest state the employee has reached:
 
 | State | What it means |
 | --- | --- |
-| **Not seen** | The employee hasn't opened the lesson. |
-| **Seen** | The employee watched the video or read the article. |
+| **Seen** | The employee opened the lesson's video or article. |
 | **Quiz seen** | The quiz questions were shown, but the employee hasn't submitted an attempt. |
 | **Quiz failed** | The latest attempt had at least one wrong answer. |
 | **Quiz passed** | The latest attempt answered every question correctly. |
@@ -28,7 +27,7 @@ Seeing a lesson counts once. The date it was first seen never changes, even afte
 - A lesson **with a quiz** is completed when the quiz is **Passed**.
 - A lesson **without a quiz** is completed when it's **Seen**. There's no separate step to mark it read.
 
-Any version of the lesson counts. Lessons don't expire. Keeping knowledge current is the job of [badges](/user-guide/readiness/badge-ladder).
+Any version of the lesson counts. Keeping knowledge current is the job of [badges](/user-guide/readiness/badge-ladder).
 
 ## How quiz attempts work
 
@@ -42,7 +41,7 @@ Any version of the lesson counts. Lessons don't expire. Keeping knowledge curren
 | --- | --- |
 | **Quiz Only** | A step confirms the checkpoint is passed. |
 | **Quiz and Inspection** | No confirmation. The drawer moves on to the inspection step. The checkpoint passes when the Coach records the inspection. |
-| Quiz already passed | The drawer skips the quiz and shows it as done. |
+| Quiz already passed | The drawer shows the quiz step as done, with the pass date. |
 
 After a failed attempt, the employee sees that the attempt failed and can try again right away.
 
@@ -66,11 +65,12 @@ The table lists every lesson the employee has seen or started, newest activity f
 
 | Column | What it shows |
 | --- | --- |
-| **Lesson** | The lesson code and title |
-| **Lesson version** | The version of the latest attempt, such as `L-12 v3`. Empty when there's no attempt yet, or after a reset. |
+| **Code** | The lesson code |
+| **Lesson** | The lesson title |
+| **Version** | The version of the latest attempt, such as `v3`. Empty when there's no attempt yet, or after a reset. |
 | **State** | The lesson state and when it was reached |
 
-Hover over **Quiz reset** to see who reset the quiz and why.
+Hover over the info icon next to **Quiz reset** to see who reset the quiz, when and why.
 
 ### Review quiz attempts
 
@@ -113,8 +113,8 @@ Only account administrators can reset a quiz, one employee and one lesson at a t
 
 Employees see their own lesson progress in **Your Stuff → As Employee → Your Knowledge**, the last tab. It has the same columns, states, search and **State** filter.
 
-- Select **Open lesson** on a row to open the lesson.
 - Select a row with attempts to review them, read-only.
+- Select **Open lesson** on a row that comes from one of your courses.
 - Employees can't reset a quiz.
 
 See [Your Stuff](/employees/your-stuff).
