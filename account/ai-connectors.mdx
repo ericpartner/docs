@@ -1,0 +1,100 @@
+---
+title: "AI connectors"
+sidebarTitle: "AI connectors"
+description: "Let an AI assistant such as Claude read your account's readiness and organization data, read-only."
+icon: "plug"
+keywords:
+  - "AI connectors"
+  - "MCP"
+  - "Claude"
+  - "AI assistant"
+  - "connector"
+---
+
+exIQtive.com has its own server address that AI assistants, such as Claude, can connect to. Once an administrator connects an assistant, people in your account can ask it questions about your readiness and organization data, in the assistant they already use.
+
+The connection is read-only. The assistant can look at your data. It can't change, create or delete anything in your account, and it can't see pay data.
+
+## Who can use it
+
+- **Owners, Co-Owners and Administrators** can open the **AI connectors** tab in **Settings** and approve a new connection. See [permission levels](/account/users-and-permissions).
+- **Everyone else in the account** can sign in through an assistant an administrator has already connected. The assistant shows them only what they can already see in exIQtive.com.
+
+## Connect an assistant
+
+<Steps>
+  <Step title="Copy the server address">
+    Go to **Settings → AI connectors**. Under **Server address**, select **Copy**. A toast reads **Server address copied.**
+  </Step>
+
+  <Step title="Add it in your AI assistant">
+    In your AI assistant's connector settings, add the server address.
+  </Step>
+
+  <Step title="Approve access">
+    The consent screen reads **Connect** followed by the assistant's name, **to exIQtive**. It shows the account and who you are signed in as. It lists what the assistant will and won't be able to do. Select **Allow access** to connect, or **Cancel** to stop.
+  </Step>
+</Steps>
+
+If you aren't an Owner, Co-Owner or Administrator, the consent screen tells you that only administrators can connect the assistant. Ask an Owner, Co-Owner or Administrator of your account to approve the connection.
+
+## What the assistant can see
+
+The consent screen lists what an assistant can and can't do.
+
+**It will be able to:**
+
+- Read your account's readiness and organization data.
+- See only what you are allowed to see.
+
+**It will not be able to:**
+
+- Change, create or delete anything in exIQtive.com.
+- See pay data.
+
+In practice, an assistant can look up:
+
+- Departments, positions and employees
+- Badges, inspections and checkpoints
+- Summaries for one employee and for one responsibility
+
+The assistant never shows someone more than they can already see.
+
+## Review and revoke connections
+
+**Settings → AI connectors** lists each connected assistant in a table with these columns:
+
+| Column | What it shows |
+| --- | --- |
+| **AI connector** | The assistant's name, with **Read-only access** beneath it. |
+| **Authorized by** | The person who approved the connection. |
+| **Authorized on** | When it was approved. |
+| **Last used** | When it was last used, or **Not used yet**. |
+
+Before anyone connects an assistant, the tab shows **No AI connectors yet**.
+
+To cut off a connection:
+
+<Steps>
+  <Step title="Open the row's menu">
+    On the assistant's row, open the actions menu and choose **Revoke access**.
+  </Step>
+
+  <Step title="Confirm">
+    In the **Revoke access?** dialog, select **Revoke access**. A toast reads **Access revoked.** Select **Cancel** to keep the connection.
+  </Step>
+</Steps>
+
+Revoking takes effect at once. The assistant can't read your data after that.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Permission levels" icon="shield-check" href="/account/users-and-permissions">
+    Who can open Settings and approve connections.
+  </Card>
+
+  <Card title="Certify" icon="badge-check" href="/concepts/certify">
+    The method step that builds the readiness an assistant can read.
+  </Card>
+</CardGroup>

@@ -209,7 +209,8 @@
                   "account/branding",
                   "account/operating-languages",
                   "account/your-language",
-                  "account/iq-agent-settings"
+                  "account/iq-agent-settings",
+                  "account/ai-connectors"
                 ]
               }
             ]
@@ -224,7 +225,6 @@
             "tab": "Coming soon",
             "pages": [
               "coming-soon/overview",
-              "coming-soon/ai-connectors",
               "coming-soon/employee-profile-and-header",
               "coming-soon/engagement-pulse",
               "coming-soon/engagement-participation",
