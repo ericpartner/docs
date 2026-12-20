@@ -32,11 +32,19 @@ The connection is read-only. The assistant can look at your data. It can't chang
   </Step>
 
   <Step title="Approve access">
-    The consent screen reads **Connect** followed by the assistant's name, **to exIQtive**. It shows the account and who you are signed in as. It lists what the assistant will and won't be able to do. Select **Allow access** to connect, or **Cancel** to stop.
+    The consent screen names the assistant and your account, for example **Claude wants to connect to Acme Inc**. It shows who you are signed in as and your role. It lists what the assistant will and won't be able to do. Select **Allow access** to connect, or **Cancel** to stop.
+
+    <Frame caption="The consent screen">
+      ![The consent screen with the lists of what the assistant will and won't be able to do, and the Cancel and Allow access buttons](/images/account/ai-connectors-consent-screen.png)
+    </Frame>
   </Step>
 </Steps>
 
-If you aren't an Owner or Co-Owner, the consent screen tells you that only Owners and Co-Owners can connect the assistant. Ask an Owner or Co-Owner of your account to approve the connection.
+If you aren't an Owner or Co-Owner, the consent screen tells you that only Owners and Co-Owners can connect the assistant. Ask an Owner or Co-Owner of your account to approve the connection, then try again.
+
+<Frame caption="What everyone else sees on the consent screen">
+  ![The message that only Owners and Co-Owners can connect the assistant, with a Back to exIQtive button](/images/account/ai-connectors-consent-refused.png)
+</Frame>
 
 ## What the assistant can see
 
@@ -66,18 +74,30 @@ The assistant never shows someone more than they can already see.
 
 | Column | What it shows |
 | --- | --- |
-| **AI connector** | The assistant's name, with **Read-only access** beneath it. |
+| **AI connector** | The assistant's logo and name. For an assistant exIQtive.com doesn't recognize, the name with its address beneath it and no logo. |
 | **Authorized by** | The person who approved the connection. |
 | **Authorized on** | When it was approved. |
 | **Last used** | When it was last used, or **Not used yet**. |
 
-Before anyone connects an assistant, the tab shows **No AI connectors yet**.
+<Frame caption="The AI connectors tab with connected assistants">
+  ![The AI connectors tab with the server address and a table of connected assistants](/images/account/ai-connectors-settings-tab.png)
+</Frame>
+
+Before anyone connects an assistant, the tab shows **No AI connectors yet** and a **Copy server address** button.
+
+<Frame caption="The AI connectors tab before anyone connects an assistant">
+  ![The AI connectors tab showing No AI connectors yet and a Copy server address button](/images/account/ai-connectors-empty-state.png)
+</Frame>
 
 To cut off a connection:
 
 <Steps>
   <Step title="Open the row's menu">
     On the assistant's row, open the actions menu and choose **Revoke access**.
+
+    <Frame caption="The row's actions menu">
+      ![A connected assistant's row with the actions menu open showing Revoke access](/images/account/ai-connectors-row-menu.png)
+    </Frame>
   </Step>
 
   <Step title="Confirm">
