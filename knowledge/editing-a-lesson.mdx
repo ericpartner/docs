@@ -26,20 +26,20 @@ A lesson also has a few things of its own:
 - **Requires quiz**: whether the lesson needs a quiz. See below.
 - **Used by**: the checkpoint that uses the lesson.
 - **Mark version obsolete**: flags a version whose content is wrong. See below.
-- **Version history**: every published version.
+- **Versions**: every version of the lesson. Tags mark the current version, proposed changes and an obsolete version.
 - The status menu. See [Lessons](/knowledge/lessons#lesson-actions).
 
 ## Edit and publish
 
 <Steps>
   <Step title="Lock the lesson">
-    Open the lesson and select **Lock to Edit**. Only one person edits a lesson at a time.
+    Open the lesson. On a draft, select **Lock to Edit**. On an active lesson, select **Propose Changes**. Only one person edits a lesson at a time.
   </Step>
   <Step title="Make your changes">
-    Edit the video or article and the quiz. Select **Save** to keep your work as you go.
+    Edit the video or article and the quiz. A video lesson saves as you work. On an article, select **Save**.
   </Step>
   <Step title="Publish or discard">
-    Select **Publish** to publish a new version, or **Discard** to throw your changes away.
+    Select **Exit Edit** to release the lock. On a draft, select **Activate**. On proposed changes, select **Publish**. To throw your changes away, select **Discard draft** or **Discard proposed changes**.
   </Step>
 </Steps>
 
@@ -52,12 +52,10 @@ Only one person can edit a lesson at a time. A banner tells you who holds the lo
 - **You hold the lock.** You edit the lesson. Select **Exit Edit** when you're done.
 - **Someone else is editing.** The lesson is read-only for you. **Lock to Edit** and **Publish** are unavailable.
 - **The editor stepped away.** If the person holding the lock has been away for a short while, you can select **Take over editing**.
-- **A checkpoint holds the lock.** When someone proposes changes to the lesson from its checkpoint, the lesson is read-only for everyone else. The banner names the checkpoint. It goes away when the proposal is published or discarded.
-
-Avatars in the lesson header show who else has the lesson open.
+- **A checkpoint owns the lesson.** The lesson is read-only here. A banner names the checkpoint and links to it. To change the lesson, select **Propose changes** on that checkpoint.
 
 <Frame caption="Someone else holds the lock, so the lesson is read-only for you.">
-  ![A lesson that another person is editing, with a banner naming them and presence avatars in the header](/images/knowledge/knowledge-lesson-locked-by-another.png)
+  ![A lesson that another person is editing, with a banner naming them](/images/knowledge/knowledge-lesson-locked-by-another.png)
 </Frame>
 
 ## Versions
@@ -68,11 +66,11 @@ A new version never affects employees or badges. It doesn't reset anyone's quiz,
 
 ## Requires quiz
 
-**Requires quiz** is on by default. While it's on, the lesson needs at least one quiz question before you can activate it. It's off for a lesson created with **Inspection Only**. While the lesson is a draft, you can turn it back on.
+**Requires quiz** is on by default. While it's on, the lesson needs at least one quiz question before you can activate it. It's off for a lesson created with **Inspection Only**. You can turn it back on while you edit the lesson.
 
 When a checkpoint uses a lesson with **Requires quiz** off, its **To Pass requires** offers only **Inspection Only**, and its **Quiz** tab is hidden.
 
-A quiz has up to 10 questions, each with 2 to 5 answers. The employee must answer every question correctly to pass. Questions and answers appear in a random order on every attempt.
+A quiz has up to 10 questions, each with 2 to 5 answers. Questions appear in a random order on every attempt.
 
 ## Mark a version obsolete
 
