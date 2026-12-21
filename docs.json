@@ -171,6 +171,18 @@
             ]
           },
           {
+            "tab": "Engagement",
+            "groups": [
+              {
+                "group": "Engagement",
+                "pages": [
+                  "engagement/pulse",
+                  "engagement/participation"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "IQ",
             "groups": [
               {
@@ -206,7 +218,9 @@
               {
                 "group": "Configuration",
                 "pages": [
+                  "account/configurations",
                   "account/branding",
+                  "account/sign-in-at-your-company-address",
                   "account/operating-languages",
                   "account/your-language",
                   "account/iq-agent-settings",
@@ -226,8 +240,6 @@
             "pages": [
               "coming-soon/overview",
               "coming-soon/employee-profile-and-header",
-              "coming-soon/engagement-pulse",
-              "coming-soon/engagement-participation",
               "coming-soon/clone-and-copy-responsibilities"
             ]
           }
@@ -333,6 +345,14 @@
     }
   },
   "redirects": [
+    {
+      "source": "/coming-soon/engagement-pulse",
+      "destination": "/engagement/pulse"
+    },
+    {
+      "source": "/coming-soon/engagement-participation",
+      "destination": "/engagement/participation"
+    },
     {
       "source": "/employees/request-an-inspection",
       "destination": "/employees/prepare-on-a-responsibility"
