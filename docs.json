@@ -171,6 +171,18 @@
             ]
           },
           {
+            "tab": "Engagement",
+            "groups": [
+              {
+                "group": "Engagement",
+                "pages": [
+                  "engagement/pulse",
+                  "engagement/participation"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "IQ",
             "groups": [
               {
@@ -206,7 +218,9 @@
               {
                 "group": "Configuration",
                 "pages": [
+                  "account/configurations",
                   "account/branding",
+                  "account/sign-in-at-your-company-address",
                   "account/operating-languages",
                   "account/your-language",
                   "account/iq-agent-settings",
@@ -226,8 +240,6 @@
             "pages": [
               "coming-soon/overview",
               "coming-soon/employee-profile-and-header",
-              "coming-soon/engagement-pulse",
-              "coming-soon/engagement-participation",
               "coming-soon/clone-and-copy-responsibilities"
             ]
           }
