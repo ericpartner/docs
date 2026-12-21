@@ -346,6 +346,14 @@
   },
   "redirects": [
     {
+      "source": "/coming-soon/engagement-pulse",
+      "destination": "/engagement/pulse"
+    },
+    {
+      "source": "/coming-soon/engagement-participation",
+      "destination": "/engagement/participation"
+    },
+    {
       "source": "/employees/request-an-inspection",
       "destination": "/employees/prepare-on-a-responsibility"
     },
