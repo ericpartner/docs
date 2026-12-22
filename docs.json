@@ -239,7 +239,6 @@
             "tab": "Coming soon",
             "pages": [
               "coming-soon/overview",
-              "coming-soon/employee-profile-and-header",
               "coming-soon/clone-and-copy-responsibilities"
             ]
           }
@@ -345,6 +344,10 @@
     }
   },
   "redirects": [
+    {
+      "source": "/coming-soon/employee-profile-and-header",
+      "destination": "/organization/employees"
+    },
     {
       "source": "/coming-soon/engagement-pulse",
       "destination": "/engagement/pulse"

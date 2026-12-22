@@ -7,7 +7,7 @@ Departments let you group Positions into a hierarchy that mirrors your organizat
 
 ## Where to find departments
 
-Go to **Organization → Departments**. The view shows your organization as a tree. Each node is a Department, and Positions (with the employees who hold them) sit inside Departments.
+Go to **Organization → Departments**. The page shows your organization as one tree. Each node is a Department. Click a department to open its full-page form, where you manage its managers and positions.
 
 ## What departments are for
 
@@ -18,46 +18,105 @@ An employee's Responsibilities come from the Position → Role → Responsibilit
 
 ## Header dashboard
 
-In the tree view, a row of count tiles sits above the table.
+A row of count tiles sits above the tree. The tiles count as of the date in the **As of** control.
 
 | Tile | What it counts |
 | --- | --- |
-| **Active** | Departments with Active status in the current list. |
-| **Draft** | Departments with Draft status in the current list. |
-| **Unassigned Positions** | Positions that aren't in any department. Shown in red. |
-| **Not Managed** | Active departments with no manager assigned. Shown in red. |
+| **Active** | Departments with Active status. |
+| **Draft** | Departments with Draft status. |
+| **No Positions** | Departments that have no positions. Shown in red. |
+| **Not Managed** | Active departments with no manager. Shown in red. |
 
-Click **Active**, **Draft**, or **Not Managed** to filter the tree to that group. The tile replaces your other filters. Click it again to return to the default view.
+Click a tile to filter the tree to that group. The tile replaces your other filters. Click it again to return to the default view.
 
 ## The department tree
 
-Departments are nested. A Department can contain Positions (with their assigned employees), sub-departments, or both, with no limit on depth. A typical structure looks like:
+Departments are nested. A Department can contain sub-departments, with no limit on depth. A typical structure looks like:
 
-**Company → Division → Team → Positions**
+**Company → Division → Team**
 
-A Position can belong to only one Department at a time. Positions not placed in any Department appear as unassigned.
+The tree lists departments only. You see and change a department's positions on its form.
 
-<Frame caption="The department tree, with direct and total position counts, the current Department Head and the status of each department.">
-  ![Department tree with Departments, Direct Positions, Positions Incl Sub-Dpts, Department Head and Status columns](/images/organization/departments/departments-tree.png)
+<Frame caption="The department tree, with the current manager, position counts, readiness and status of each department.">
+  ![Department tree with Name, Manager, Direct positions, Incl. sub-departments, Readiness and Status columns](/images/organization/departments/departments-tree-manager-column.png)
 </Frame>
+
+Use **As of** above the tree to see the tree on another date. The **Manager** column, the counts and the tiles all follow that date. Search by name or code in the search box.
+
+| Column | What it shows |
+| --- | --- |
+| **Name** | The department code and name. Click the arrow to expand or collapse sub-departments. |
+| **Manager** | The manager in force on the **As of** date, with the start date ("since …"). |
+| **Direct positions** | Positions in this department. |
+| **Incl. sub-departments** | Positions in this department and all its sub-departments. |
+| **Readiness** | The readiness circle for the department and its sub-departments. Hover it for the percentage. A dash means there is no readiness yet. |
+| **Status** | Draft, Active, Retired or Archived, with a chatter icon and the ⋯ menu. |
+
+In the **Manager** column:
+
+- Click the manager card to open the [manager period drawer](#the-manager-period-drawer).
+- Click the **‹** and **›** handles beside the card to step to the previous or next manager. The **As of** date moves to that period.
+- If an Active department has no manager, you see **Assign manager**. Click it to start an assignment. If you can't edit departments, you see **Not managed** instead.
+
+Click a row to open the department form. Click **Direct positions** or **Incl. sub-departments** to open the form on the **Positions** tab. The **As of** date carries over.
+
+## Open a department
+
+Click a department in the tree to open its form. Use the **Departments** breadcrumb to go back to the tree.
+
+The header shows:
+
+- The status, the code and the name.
+- **Parent department**, when the department has one.
+- **Manager**, with "since" and the start date of the manager in force.
+- **Positions**, as "N direct · M incl. sub-departments".
+- An **As of** control, a chatter icon and the ⋯ menu.
+
+The form has four tabs: **Overview**, **Timeline**, **Managers** and **Positions**. The **Managers** and **Positions** tabs show a count. Changing the **As of** date updates the header and the tabs.
+
+The ⋯ menu offers **Add sub-department**, **Rename**, **Move to…**, **Remove parent**, **Activate**, **Reactivate**, **Retire**, **Archive**, **Unarchive** and **Delete draft**. It shows only the actions that fit the department's status. See [Department lifecycle](#department-lifecycle).
+
+If you can't edit departments, or the department is Archived, the form is read-only. While a department is Retired, **Assign manager** and **Assign position** are disabled with **Reactivate first**.
+
+<Frame caption="The department form header with the Overview tab and its readiness and position tiles.">
+  ![Department form header with status, parent department, manager, positions, the four tabs and the Overview tiles](/images/organization/departments/department-form-overview.png)
+</Frame>
+
+### Overview tab
+
+- **Readiness**, **Direct positions**, **Incl. sub-departments** and **Sub-departments** tiles, as of the date.
+- **Evolution of readiness** shows the last seven periods for the department and its sub-departments. Switch between **7 weeks**, **7 months** and **7 quarters**.
+- **Details** lists **Name**, **Code**, **Status**, **Parent department** and **Created**.
+- **Sub-departments** lists the direct children with their position count and status. It is for information only.
+
+### Timeline tab
+
+The **Department timeline** shows who manages the department and which positions belong to it, over time. It has a **Manager** lane and a **Positions** lane.
+
+Below it, **Assignments** lists every period as a card, newest first with future periods on top. Each group has a **+ Assign** button: **Manager** opens the Assign Department Head dialog and **Positions** opens the Assign position dialog. Position cards have the same row actions as the Positions tab.
 
 ## Department managers
 
-Each department can have a manager, called the Department Head in some screens. You assign one employee for a period of time. Periods can't overlap, but gaps between managers are allowed. The department tree shows the current manager in the **Department Head** column.
+Each department can have a manager. You assign one employee for a period of time. Periods can't overlap, but gaps between managers are allowed. The tree and the form header show the manager in force on the **As of** date.
 
 ### Open the Managers tab
 
-Open a department and select **Managers**. The tab badge shows 1 when the department has a current manager and 0 when it doesn't.
+Open a department and select **Managers**. The tab badge counts the manager periods.
 
-- With no manager and no history, you see **No manager assigned** and an **Assign Manager** button.
-- With past managers but no current one, a banner says **This department currently has no manager.**
-- **Department heads history** lists every past and current manager with **Department Head**, **Effective from**, **Effective to** and **Status**. An open-ended period shows a dash in **Effective to**. The list shows 10 rows per page.
+- The **Department managers** table lists every past, current and future manager with **Manager** (avatar, name and title), **Effective from**, **Effective to**, **Status** and **State**. An open-ended period shows a dash in **Effective to**. The list shows 10 rows per page.
+- **Status** is **Draft**, **In Force** or **Voided**. **State** is **Current**, **Future** or **Lapsed**.
+- With no manager yet, you see a message that the department has no manager yet, with a prompt to assign one.
+- Click the manager's name to open the employee. Click an **Effective from** date to open the [manager period drawer](#the-manager-period-drawer).
+
+<Frame caption="The Managers tab lists every manager period of the department.">
+  ![Managers tab with the Department managers table, Assign manager button and Status and State columns](/images/organization/departments/department-form-managers-tab.png)
+</Frame>
 
 ### Assign a manager
 
 <Steps>
   <Step title="Start the assignment">
-    Click **Assign Manager**. The **Assign Department Head** dialog opens.
+    Click **Assign manager**. The **Assign Department Head** dialog opens.
   </Step>
   <Step title="Choose the employee and dates">
     Search for an **Employee** and set **Effective from**. To end the period on a date, click **Add effective to date** and enter **Effective to**.
@@ -73,20 +132,45 @@ Open a department and select **Managers**. The tab badge shows 1 when the depart
 
 If the dates overlap another manager's period, exIQtive.com tells you which one and suggests the earliest available start or the latest available end. Click **Use** with the suggested date to accept it.
 
-### Replace, relieve, edit or remove
+### Replace, relieve or correct a manager
 
-The current manager's row has **Replace** and **Relieve**. Every row has a chatter icon and a menu with **Edit Details** and **Remove (correction)**.
+Each row has a chatter icon and a ⋯ menu. The current manager's row menu has **Replace** and **Relieve**. Every row has **Correct**.
 
 | Action | What it does |
 | --- | --- |
 | **Replace** | Opens **Replace Department Head**. Choose the **New department head** and **Effective from**. The previous manager's period ends the day before. |
 | **Relieve** | Opens **Relieve Manager**. Enter **Effective to**. The manager stays in place through that date, and the department has no manager after it until you assign one. |
-| **Edit Details** | Opens **Edit Assignment Details**. Change **Effective from**, **Effective to** (or tick **No end date (open-ended)**) and the **Reason**: Relieved, Replaced or Terminated. exIQtive.com re-checks the dates before it saves. |
-| **Remove (correction)** | Opens **Remove Assignment**. This permanently deletes the assignment and its chatter thread. It can't be undone. |
+| **Correct** | Opens **Edit Assignment Details**. Change **Effective from**, **Effective to** (or tick **No end date (open-ended)**) and the **Reason**: Relieved, Replaced or Terminated. exIQtive.com re-checks the dates before it saves. |
 
-You can change managers only while the department is Draft or Active.
+To void a period, open it in the drawer and click **Void**.
 
 When an employee is terminated, any manager assignment that is still running ends on the termination date. exIQtive.com deletes an assignment that hasn't started yet.
+
+### The manager period drawer
+
+Open the drawer by clicking the manager card in the tree, or an **Effective from** date on the **Managers** tab. It shows one manager period: **Department**, **Manager**, **Title**, **Effective from**, **Effective to**, **Status** and **State**. Click the chatter icon for the period's chatter.
+
+<Frame caption="The manager period drawer, with Void, Correct and Relieve at the bottom.">
+  ![Manager period drawer with Department, Manager, Title, Effective from, Effective to, Status and State, and the Void, Correct and Relieve buttons](/images/organization/departments/manager-period-drawer.png)
+</Frame>
+
+The buttons at the bottom depend on the period:
+
+| Period | Buttons |
+| --- | --- |
+| Current or future, In Force | **Void**, **Correct**, **Relieve** |
+| Lapsed, In Force | **Void**, **Correct** |
+| Draft | **Delete**, **Correct** |
+| Voided | None |
+
+If you can't edit departments, you see the details and chatter only.
+
+- **Correct** changes the dates in the drawer. Edit **Effective from** and **Effective to**, then click **Save correction**. **Save correction** stays disabled while the dates overlap another manager period or **Effective to** is before **Effective from**. exIQtive.com tells you which manager the dates overlap.
+- **Relieve** opens the **Relieve Manager** dialog for the period.
+- **Void** opens **Void this manager period?**. Enter a **Reason** and click **Void**. The department has no manager for those dates, neighbouring periods don't change, and the period stays in the history as voided. You can't undo a void.
+- **Delete** (Draft periods) opens **Remove Assignment**. This permanently deletes the assignment and its chatter thread. It can't be undone.
+
+After you save, the tree or the tab reloads. If the period is no longer shown on the date, the drawer closes.
 
 ### Filter by manager
 
@@ -95,6 +179,60 @@ In the **Filter departments** dialog, the **Manager** filter has **No Filter**, 
 ### See which departments an employee manages
 
 Owners, Co-Owners and Administrators see a **Managed Dpts** tab on an employee, after **Time to Readiness**. Its badge counts the departments the employee manages now. The **Your Departments Readiness** card shows the average readiness across them. **Managed departments history** lists each assignment with **Department**, **Status**, **State**, **Effective from** and **Effective to**. When the employee manages nothing, click **Assign as Department Head** to start an assignment.
+
+## Department positions
+
+A position belongs to a department for a period. A position can be in one department at a time, and its periods can't overlap. The **Positions** tab shows the positions in the department on the **As of** date.
+
+### Open the Positions tab
+
+Open a department and select **Positions**. The tab badge counts the positions as of the date.
+
+- The tab is titled **Positions in** followed by the department name. The table lists **Position**, **Occupied by**, **Member since**, **Member through**, **Status** and **State**.
+- **Occupied by** shows the employee and "Since" the date they started in the position. A position with no holder shows **Vacant**.
+- Search by position or holder. Click **Filters** to filter by **Status** (In Force, Voided), **State** (Current, Future, Lapsed), **Vacant** or **Occupied**. Turn on **Show voided** to see voided periods.
+- Positions in sub-departments are listed in their own department.
+- With no positions on the date, you see **No positions in** the department name **on this date**.
+
+<Frame caption="The Positions tab lists the department's positions, who holds them and the row actions.">
+  ![Positions tab with the Positions in Bookkeeping table and the row menu with Correct dates, Remove from department and Void assignment](/images/organization/departments/department-form-positions-tab.png)
+</Frame>
+
+### Add a position to a department
+
+<Steps>
+  <Step title="Open the Positions tab">
+    Open the department and select **Positions**. You can also click **+ Assign** next to **Positions** on the **Timeline** tab.
+  </Step>
+  <Step title="Start the assignment">
+    Click **Assign position**. The **Assign position to department** dialog opens.
+  </Step>
+  <Step title="Set the period">
+    Under **1 · Period**, set **Effective from** and, if the membership ends, **Effective to**. If **Effective from** is in the past, enter a **Reason**.
+  </Step>
+  <Step title="Choose the position">
+    Under **2 · Position**, search for a position. The list shows the positions that can join the department for the whole period. A preview shows the position's department periods.
+  </Step>
+  <Step title="Save">
+    Click **Assign**. The position appears on the tab and the header counts update.
+  </Step>
+</Steps>
+
+If the position already belongs to a department for part of the period, exIQtive.com asks you to change the dates or pick another position.
+
+### Change or end a position's membership
+
+Open the row's ⋯ menu. The menu shows the actions that the period allows.
+
+| Action | What it does |
+| --- | --- |
+| **Correct dates** | Changes **Effective from** and **Effective to** of the period. exIQtive.com blocks dates that overlap the position's other periods. A message confirms **Department period corrected**. |
+| **Remove from department** | Ends the membership on the date you choose. A message confirms **Position removed from department**. |
+| **Void assignment** | Opens **Void this department period?**. Enter a **Reason** and click **Void**. The position has no department for those dates. The period stays in the history as voided, and you can't undo it. A message confirms **Department period voided**. |
+
+To move a position to another department, end its membership here, then assign it in the other department from the day after.
+
+An employee's Responsibilities, Roles and assignments don't change when a position changes department.
 
 ## Department lifecycle
 
@@ -120,21 +258,21 @@ Owners, Co-Owners and Administrators see a **Managed Dpts** tab on an employee, 
     Select a parent Department, or leave it at the top level to create a root Department.
   </Step>
   <Step title="Save">
-    Click **Save**. The Department appears in the tree immediately, ready to receive Positions.
+    Click **Save**. The Department appears in the tree immediately, ready to receive Positions and a manager.
   </Step>
 </Steps>
 
 ## Department actions
 
-Most actions are in the three-dot menu (⋯) on the right side of the Department row.
+Most actions are in the three-dot menu (⋯) on the right side of the Department row in the tree. The same actions are in the ⋯ menu on the department form.
 
 ### Rename
 
 Updates the Department name everywhere it appears. No Positions or assignments are affected.
 
-### Create a sub-department
+### Add a sub-department
 
-There's no dedicated "Add Sub-department" action in the row menu. To nest a new Department, click **+ Add Department** in the header and choose the existing Department as the parent.
+Open the ⋯ menu and select **Add sub-department**. The parent is filled in with the department you chose. You can change it. Available for every department that isn't Archived.
 
 ### Activate
 
@@ -142,7 +280,13 @@ Available in Draft. Makes the Department Active.
 
 ### Retire
 
-Available when Active. Takes the Department out of active use.
+Available when Active. Opens a **Retire** dialog that names the department.
+
+1. Enter the **Retirement date**. The default is today. You can pick an earlier date, and then you must enter a **Reason**.
+2. Read what retiring does. The box lists the manager whose period ends, future manager periods that are voided, positions that leave the department, future assignments that are voided and sub-departments that become top-level.
+3. Click **Retire**.
+
+After the retirement date, the department stops taking assignments.
 
 ### Reactivate
 
@@ -150,7 +294,7 @@ Available when Retired. Returns the Department to Active.
 
 ### Move
 
-Drag a department in the tree.
+Click **Move to…** in the ⋯ menu, choose the new parent in **Move department**, and click **Move**. Click **Remove parent** to make a department top-level. You can also drag a department in the tree.
 
 - Drop it on the middle of another department's row to nest it inside that department.
 - Drop it on the top or bottom edge of a row to reorder it among its siblings.
@@ -170,35 +314,14 @@ Available when Archived. Returns the Department to Retired.
 
 Available in Draft only. Permanently deletes the Department. This can't be undone.
 
-## Add a position to a department
-
-<Steps>
-  <Step title="Find the department">
-    Find the Department in the tree.
-  </Step>
-  <Step title="Add the position">
-    Click **+ Add Position** (or drag an existing Position into the Department), then search for and select the Position.
-  </Step>
-  <Step title="Confirm">
-    Confirm. The Position now appears under that Department.
-  </Step>
-</Steps>
-
-## Move a position between departments
-
-Drag the Position row from its current Department and drop it into the target Department. Its assignments, Roles, and Responsibilities aren't affected.
-
-## Remove a position from a department
-
-Open the Position's row menu inside the Department and select **Remove from Department**. The Position becomes unassigned and appears in the unassigned Positions list.
-
 ## Rules and constraints
 
-- A Position can belong to only one Department at a time.
+- A Position can belong to only one Department at a time. Its department periods can't overlap.
 - Departments can be nested to any depth.
 - You can delete a Department only in Draft.
 - Department membership doesn't affect Responsibility assignment or Readiness calculation.
 - A department has one manager at a time. Manager periods can't overlap.
+- A void can't be undone. A voided period stays in the history.
 
 ## Common questions
 
@@ -209,8 +332,8 @@ Open the Position's row menu inside the Department and select **Remove from Depa
   <Accordion title="What happens to an employee's Readiness data if their Position moves to another Department?">
     Nothing changes. Readiness is calculated from badges and Responsibilities, not from Department membership.
   </Accordion>
-  <Accordion title="What does it mean for a Position to be unassigned?">
-    The Position exists but isn't placed in any Department. It still works normally (employees can be assigned and Responsibilities flow through it), but it doesn't appear in any Department's branch of the tree.
+  <Accordion title="What does it mean for a Position to have no department?">
+    The Position exists but isn't in any Department on that date. It still works normally (employees can be assigned and Responsibilities flow through it), but it doesn't appear on any department's **Positions** tab.
   </Accordion>
   <Accordion title="Can a Department contain both Positions and sub-departments?">
     Yes, in any mix.
