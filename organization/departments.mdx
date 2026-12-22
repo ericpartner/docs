@@ -37,10 +37,6 @@ Departments are nested. A Department can contain sub-departments, with no limit 
 
 The tree lists departments only. You see and change a department's positions on its form.
 
-<Frame caption="The department tree, with the current manager, position counts, readiness and status of each department.">
-  ![Department tree with Name, Manager, Direct positions, Incl. sub-departments, Readiness and Status columns](/images/organization/departments/departments-tree-manager-column.png)
-</Frame>
-
 Use **As of** above the tree to see the tree on another date. The **Manager** column, the counts and the tiles all follow that date. Search by name or code in the search box.
 
 | Column | What it shows |
@@ -72,7 +68,7 @@ The header shows:
 - **Positions**, as "N direct · M incl. sub-departments".
 - An **As of** control, a chatter icon and the ⋯ menu.
 
-The form has four tabs: **Overview**, **Timeline**, **Managers** and **Positions**. The **Managers** and **Positions** tabs show a count. Changing the **As of** date updates the header and the tabs.
+The form has four tabs: **Overview**, **Timeline**, **Managers** and **Positions**. A **Time to Readiness** tab also shows when that feature is on for your account. The **Managers** and **Positions** tabs show a count. Changing the **As of** date updates the header and the tabs.
 
 The ⋯ menu offers **Add sub-department**, **Rename**, **Move to…**, **Remove parent**, **Activate**, **Reactivate**, **Retire**, **Archive**, **Unarchive** and **Delete draft**. It shows only the actions that fit the department's status. See [Department lifecycle](#department-lifecycle).
 
@@ -142,7 +138,7 @@ Each row has a chatter icon and a ⋯ menu. The current manager's row menu has *
 | **Relieve** | Opens **Relieve Manager**. Enter **Effective to**. The manager stays in place through that date, and the department has no manager after it until you assign one. |
 | **Correct** | Opens **Edit Assignment Details**. Change **Effective from**, **Effective to** (or tick **No end date (open-ended)**) and the **Reason**: Relieved, Replaced or Terminated. exIQtive.com re-checks the dates before it saves. |
 
-To void a period, open it in the drawer and click **Void**.
+To void a period, open it in the drawer and click **Void**. The **Void** item in a row's ⋯ menu on the **Managers** tab is different: it opens **Remove Assignment** and permanently deletes the period and its chatter thread. To keep the period in the history, void it from the drawer.
 
 When an employee is terminated, any manager assignment that is still running ends on the termination date. exIQtive.com deletes an assignment that hasn't started yet.
 
