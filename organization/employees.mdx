@@ -1,6 +1,6 @@
 ---
 title: "Employees"
-description: "Add employees, manage their status and portal access, and set their availability in exIQtive.com."
+description: "Add employees, keep their profile, status and portal access up to date, and set their availability in exIQtive.com."
 ---
 
 Every employee in exIQtive.com has two independent things going on at once: their **Employee Status** (where they are in the employment lifecycle) and their **Access Status** (whether they can log in to the portal and see their Readiness). This page explains both, and how to manage employees day to day.
@@ -57,6 +57,10 @@ Each cell shows a card for the assignment on that date, with its state, its peri
 
 The availability icon on the employee's picture follows the As of date too. Hover over it to see the availability, for example **Availability 1 FTE**.
 
+## Gender and hire date in the list
+
+Administrators (Owners, Co-Owners and Administrators) see two more columns in the Employees table, right after **Prepares for**: **Gender** and **Hire date**. The **Gender** heading carries the note "Used only for EU Pay Transparency Directive reporting." **Hire date** shows the date with the employee's tenure below it, for example "4 years, 1 month". A hire date that isn't set shows **Not set**. Both columns are hidden on phones. You can't sort by them.
+
 ## Employee Dashboard tab
 
 Open an employee to see their Readiness on one page. Go to **Organization → Employees**, select an employee, and stay on the **Dashboard** tab. It's the first tab, before **Path to Readiness**.
@@ -80,20 +84,57 @@ To learn how the percentages are scored, see [How Readiness is calculated](/user
 
 If the employee has no current position assignment, the tab shows the same parts faded out, with their current values. A banner above them reads **You have no Position Assignments at this time**. Assign the employee to a position to see their real Readiness. See [Employee/position assignments](/organization/employee-position-assignments).
 
+## Employee header
+
+The header sits above every employee tab. It shows the employee's picture, name, job title and status, and chips for access and mobile number.
+
+<Frame caption="The employee header, with sample data.">
+  <img src="/images/organization/employee-header-status-chips.png" alt="Employee header with the Active, Has access and Mobile confirmed chips, the As of today control and the job details" />
+</Frame>
+
+After the status chips, two chips show whether the employee can sign in and whether you can text them.
+
+| Chip | What it tells you |
+| --- | --- |
+| **Has access** (green) | The employee can sign in to exIQtive.com. |
+| **No access** (orange) | The employee has no access yet. |
+| **Mobile confirmed** (green) | The employee agreed to receive texts. |
+| **Pending reply** (orange) | You sent the consent text and the employee hasn't replied. |
+| **Mobile unconfirmed** (grey) | The employee hasn't been asked yet. |
+| **Mobile declined** (grey, dark outline) | The employee said no. |
+| **No mobile** (grey) | No number is saved. |
+
+The chips only show status. You act on the **Profile** tab.
+
+### Look at job details as of a date
+
+The **As of today** control at the top right of the header lets you pick a date. The control then reads **As of** and the date. Select **Reset to today** to go back. Pick a date and the job title, **Department** and **Job family** change to what they were on that date. The Job family shows the path from family through subfamily to level, then the level's points and band, for example "Communications › Internal Comms › Level 3 · 480 pts · Band C". A family without subfamilies skips the subfamily. If the employee had no primary position that day, each one shows a dash.
+
+The access and mobile chips always show today's status, whatever date you pick.
+
 ## Employee Profile tab
 
 Administrators see a **Profile** tab on each employee. It's the last tab, after **Managed Dpts**. Use it to keep the employee's identity, directory visibility and mobile number up to date.
 
-The **Identity** card shows the employee's photo, **First name**, **Last name** and **Email**. The email is read-only here.
+The **Identity** card shows the employee's photo, **First name**, **Last name**, **Gender**, **Email**, **Hire date** and **Tenure**. On LastMilestone accounts it also shows **Driver ID**.
 
-- **Change the name.** Edit **First name** or **Last name**. **Discard** and **Save** appear once you change something. **Save** stays off while a name is blank. A toast confirms **Profile saved**.
+- **Change the name.** Edit **First name** or **Last name**. **Save** stays off while a name is blank.
 - **Change the photo.** Select **Change photo**. The new photo saves straight away.
-- **Change the email.** Owners and Co-Owners see **Change email**. A Co-Owner can't change the email of an Owner or another Co-Owner.
-- **Set the Driver ID.** **Driver ID** shows only when the Amazon DSP module is on. Each Driver ID can belong to one employee.
+- **Gender.** Choose **Male** or **Female**. It's optional. exIQtive.com uses it only for EU Pay Transparency Directive reporting.
+- **Email.** The sign-in email is read-only here. Owners and Co-Owners see **Change email**. A Co-Owner can't change the email of an Owner or another Co-Owner. An employee without access has no sign-in email to change yet.
+- **Hire date.** Select the date the employee started. It's optional. Select **Clear** to remove it. The date saves when you select **Save**, with the rest of the tab.
+- **Tenure.** exIQtive.com works out Tenure from the Hire date, as of today, in years and months. It's read-only and empty until you set a Hire date.
+- **Driver ID.** **Driver ID** shows only on LastMilestone accounts. Each Driver ID can belong to one employee.
+
+**Save** and **Discard changes** appear at the bottom of the tab once you change a field. This includes the **Mobile number**. **Discard changes** puts every field back as it was. A toast confirms **Profile saved**.
 
 The **Visibility** card sits below the **Identity** card. It has one switch, **Show in Directories**, which is on by default. Turn it off to hide the employee from the Employee Directory and the Responsibilities Directory for people who aren't Owners, Co-Owners or Administrators. **Discard** and **Save** appear once you change the switch. A toast confirms **Visibility saved**. Only Owners, Co-Owners and Administrators see the card and can change the switch. Hiding an employee doesn't remove them from the organization chart, Readiness or position assignments.
 
-The **Mobile number** card holds the number your organization texts notifications and questions to. exIQtive.com texts only after the employee confirms the number by replying to a consent text. Pick the country, enter the number and select **Save**. Once a number is saved, a **Consent** row shows its status.
+The **Mobile number** card holds the number your organization texts notifications and questions to. exIQtive.com texts only after the employee confirms the number by replying to a consent text. Pick the country, enter the number and select **Save**. Changing the number sets its consent back to **Unconfirmed**. Once a number is saved, a **Consent** row shows its status.
+
+<Frame caption="The Mobile number card, with sample data.">
+  <img src="/images/organization/employee-profile-mobile-number-card.png" alt="Mobile number card with a Romanian number and the Consent status Confirmed" />
+</Frame>
 
 | Consent status | What it means | Action |
 | --- | --- | --- |
@@ -102,7 +143,7 @@ The **Mobile number** card holds the number your organization texts notification
 | **Confirmed** | The employee agreed. | None |
 | **Declined** | The employee declined. | **Send consent text** |
 
-Save your changes to the number before you send the consent text.
+Saving a number never sends a text. Save your changes to the number before you send the consent text.
 
 ## Employee Status and Access Status
 
@@ -145,7 +186,7 @@ Access Status tells you whether an employee can log in to the portal and see the
     Go to **Organization → Employees**.
   </Step>
   <Step title="Add the employee">
-    Click **+ Add Employee** and enter the employee's first and last name.
+    Click **+ Add Employee** and enter the employee's first and last name. You can also enter a **Title** and a **Gender**.
 
     <Frame>
       ![The Add employee dialog with First Name and Last Name](/images/organization/employees/add-employee.png)
@@ -155,6 +196,8 @@ Access Status tells you whether an employee can log in to the portal and see the
     Click **Save as Draft**.
   </Step>
 </Steps>
+
+**Gender** offers **Male** and **Female**, with the hint "For statistical purposes only." It's optional. On FairPayIQ accounts it's required: the field reads **Gender \***, the hint adds "Required." and you can't save without it.
 
 The employee is created in **Draft** status with no access. From there you can activate them, give them access, and assign them to a position, in whatever order suits your workflow.
 
@@ -240,6 +283,7 @@ The **Import options** bar above the table has two switches. Both are on each ti
 - With **Create draft positions from titles** on, each title creates a Draft position. With **Create draft assignments** also on, the employee is assigned to it as Primary. With both off, the title doesn't create a position. To assign an employee yourself, see [Employee/position assignments](/organization/employee-position-assignments).
 - Mobile numbers are saved when IQ can read them. exIQtive.com sends no text messages.
 - Email is saved when the file has one.
+- Gender is saved when the file has a **Gender** column. IQ reads values such as Male, M, Female and F, in English or Romanian, in any case. It leaves any other value blank. On FairPayIQ accounts, rows without a gender are skipped, and the other rows import. On other accounts, gender is optional.
 - The import is all or nothing. If it fails, no employees are created. You see an error, your edits are kept, and you can select **Retry import**.
 
 When the import finishes, the result shows **N imported**, plus **N skipped** when rows were skipped. It also shows **N draft positions created**, **N draft assignments created** and **N mobile numbers imported** when there are any, then an **Imported** tile and a tile for each reason rows were skipped and a **Skipped rows** table listing the first name, last name and reason. Select **Close** to return to the Employees list, which refreshes to show the new employees.
