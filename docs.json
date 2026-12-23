@@ -43,6 +43,7 @@
                   "employees/join-and-sign-in",
                   "employees/your-stuff",
                   "employees/prepare-on-a-responsibility",
+                  "employees/request-an-inspection",
                   "get-started/mobile"
                 ]
               }
@@ -355,10 +356,6 @@
     {
       "source": "/coming-soon/engagement-participation",
       "destination": "/engagement/participation"
-    },
-    {
-      "source": "/employees/request-an-inspection",
-      "destination": "/employees/prepare-on-a-responsibility"
     },
     {
       "source": "/concepts/personas",
