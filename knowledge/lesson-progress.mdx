@@ -32,6 +32,8 @@ Any version of the lesson counts. Keeping knowledge current is the job of [badge
 ## How quiz attempts work
 
 - **Retry as often as needed.** After a failed attempt, the employee can try again right away, with no limit.
+- **A failed attempt shows the score only.** The employee sees **Quiz not passed** and a score such as "You scored 1 of 2." No question is marked right or wrong.
+- **A retake repeats the whole quiz.** The employee selects **Retake quiz**, or **Back to lesson** to review first. Every attempt shows the questions and the answers in a new order, and every answer must be correct to pass.
 - **A pass is final.** Once the quiz is passed, the employee can't take it again, so a later attempt can never undo a pass. Only an administrator's reset reopens it.
 - **Every attempt is kept.** Each attempt records the version taken, the questions and answers as they were shown, the answers chosen and the score.
 
@@ -43,7 +45,22 @@ Any version of the lesson counts. Keeping knowledge current is the job of [badge
 | **Quiz and Inspection** | No confirmation. The drawer moves on to the inspection step. The checkpoint passes when the Coach records the inspection. |
 | Quiz already passed | The drawer shows the quiz step as done, with the pass date. |
 
-After a failed attempt, the employee sees that the attempt failed and can try again right away.
+After a failed attempt, the employee sees only the score, with **Retake quiz** and **Back to lesson**.
+
+### After three failed attempts
+
+When an employee fails the quiz of a lesson for the third time, exIQtive.com tells the people who can help:
+
+| Lesson taken | Who is notified |
+| --- | --- |
+| For a checkpoint | Every Coach of the checkpoint's responsibility, or the Default coach when it has none |
+| In a course, with no checkpoint | The administrator who assigned the course |
+
+Each person gets an email that links to the employee's **Knowledge** tab. A chatter entry on the employee records who was notified.
+
+- **Only the third failure alerts.** A fourth or fifth failure doesn't send another message.
+- **The count restarts** after the employee passes the quiz or an administrator resets it.
+- **Earlier attempts don't count.** Only attempts made after this feature went live count toward the three.
 
 ## See an employee's lesson progress
 
