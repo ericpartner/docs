@@ -122,7 +122,7 @@ The **Identity** card shows the employee's photo, **First name**, **Last name**,
 - **Change the photo.** Select **Change photo**. The new photo saves straight away.
 - **Gender.** Choose **Male** or **Female**. It's optional. exIQtive.com uses it only for EU Pay Transparency Directive reporting.
 - **Email.** The sign-in email is read-only here. Owners and Co-Owners see **Change email**. A Co-Owner can't change the email of an Owner or another Co-Owner. An employee without access has no sign-in email to change yet.
-- **Hire date.** Select the date the employee started. It's optional. Select **Clear** to remove it. The date saves when you select **Save**, with the rest of the tab.
+- **Hire date.** Select the date the employee started. It's optional while the employee is a Draft, but the **Activate** action needs one. See [Employee actions](#employee-actions). Select **Clear** to remove it. The date saves when you select **Save**, with the rest of the tab.
 - **Tenure.** exIQtive.com works out Tenure from the Hire date, as of today, in years and months. It's read-only and empty until you set a Hire date.
 - **Driver ID.** **Driver ID** shows only on LastMilestone accounts. Each Driver ID can belong to one employee.
 
@@ -199,7 +199,7 @@ Access Status tells you whether an employee can log in to the portal and see the
 
 **Gender** offers **Male** and **Female**, with the hint "For statistical purposes only." It's optional. On FairPayIQ accounts it's required: the field reads **Gender \***, the hint adds "Required." and you can't save without it.
 
-The employee is created in **Draft** status with no access. From there you can activate them, give them access, and assign them to a position, in whatever order suits your workflow.
+The employee is created in **Draft** status with no access. From there you can activate them (this needs a saved Hire date), give them access, and assign them to a position, in whatever order suits your workflow.
 
 To add many employees at once, see [Import employees with IQ](#import-employees-with-iq).
 
@@ -341,7 +341,7 @@ The menu shows only the actions that apply to the employee's current status and 
 | --- | --- | --- |
 | **View as** | You're an Owner, Co-Owner or Administrator | Shows exIQtive.com as the employee sees it. For employees you can't view as, **Preview as** appears instead. See [View as](/account/view-as). |
 | **Delete** | Draft only | Permanently removes the employee. Once activated, use Terminate instead. |
-| **Activate** | Draft only | Makes the employee Active so they can be assigned to positions. |
+| **Activate** | Draft only | Makes the employee Active so they can be assigned to positions. The employee needs a Hire date. Without a saved Hire date, exIQtive.com doesn't activate the employee and shows an error. Save the date on the **Profile** tab first. |
 | **Terminate** | Active only | Marks the employee Terminated, removes them from their position assignments, and automatically suspends their portal access. |
 | **Reactivate** | Terminated only | Returns the employee to Active. Doesn't restore position assignments or portal access; do those separately. |
 | **Archive** | Terminated only | Moves the employee to long-term storage. All history is preserved. |
