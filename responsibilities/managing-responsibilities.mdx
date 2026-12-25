@@ -30,9 +30,9 @@ Each responsibility has a status that controls whether it affects employees and 
 
 | Status | What it means | Available actions |
 | --- | --- | --- |
-| **Draft** | Newly created. Not visible to employees and not in active use. Use it to set up a responsibility before it goes live. | Rename, Attach to a Role, Delete, Activate |
-| **Active** | Live and in use. Employees whose position carries this responsibility receive it, and inspections, badges, and Readiness all apply. | Rename, Attach to a Role, Retire |
-| **Retired** | Removed from active use and no longer assigned to employees. All historical data is preserved. | Rename, Reactivate |
+| **Draft** | Newly created. Not visible to employees and not in active use. Use it to set up a responsibility before it goes live. | Rename, Attach to a Role, Delete, Activate, Clone |
+| **Active** | Live and in use. Employees whose position carries this responsibility receive it, and inspections, badges, and Readiness all apply. | Rename, Attach to a Role, Retire, Clone |
+| **Retired** | Removed from active use and no longer assigned to employees. All historical data is preserved. | Rename, Reactivate, Archive, Clone |
 | **Archived** | Long-term storage. The responsibility is fully retired and its name is freed for reuse. All history is preserved. | Unarchive (returns to Retired) |
 
 <Tip>
@@ -84,6 +84,30 @@ Updates the name everywhere it appears in your account: all roles, positions, an
 ### Attach to a role
 
 Available from the menu on the responsibility's own page, not from the catalog rows. Connects the responsibility to a role. This is how employees eventually receive it: the responsibility travels through the role to any positions the role is attached to, and from there to the employees assigned to those positions.
+
+### Clone
+
+Copies a responsibility, with all its checkpoints, into a new Draft responsibility. Use it when positions at different levels share most of the same work, so you adjust a copy instead of rebuilding it.
+
+**Clone** is available on Draft, Active and Retired responsibilities, and not on Archived ones. Only Owners, Co-Owners and Administrators see it. It is in the three-dot menu (⋯) on the responsibility's row and in the menu on the responsibility's own page.
+
+<Steps>
+  <Step title="Choose Clone">
+    Open the menu and click **Clone**. The **Clone responsibility** dialog names the source and shows its code, its checkpoints and how many have a video lesson.
+  </Step>
+  <Step title="Name the copy">
+    **Name** is required and starts as the source name followed by "(copy)". Change it if you like. If another responsibility already uses the name, you see an error under the field and the dialog stays open.
+  </Step>
+  <Step title="Clone">
+    Click **Clone**. IQ clones the responsibility in the background, so you can keep working. A message says **IQ is cloning** the responsibility and points you to IQ tasks.
+  </Step>
+</Steps>
+
+The clone is a new Draft responsibility with the same context. It also holds every Draft, Active and Retired checkpoint, each as a Draft at the same level and in the same order, with its own copy of the lesson (video or article, quiz and inspection protocol). Editing the copy never changes the original.
+
+These are not copied: Archived checkpoints, role attachments, badge holders, inspections, badge requests, version history, chatter, followers and QR codes. Attach the clone to the roles it is for.
+
+Follow the clone in [IQ tasks](/readiness/tasks). The **Clone responsibility** row shows **Cloning**, with a line such as "Copying checkpoint 3 of 12" and a percentage. When it finishes, the row shows **Completed** and "Cloned as a Draft", with an **Open** button for the new Draft. The clone is all or nothing: if IQ can't clone it, the row shows **Failed** and "IQ could not clone it. Nothing was created." Click **Try again** to start over, or **Dismiss** to clear the row.
 
 ### Retire
 
