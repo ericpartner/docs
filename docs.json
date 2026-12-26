@@ -43,6 +43,7 @@
                   "employees/join-and-sign-in",
                   "employees/your-stuff",
                   "employees/prepare-on-a-responsibility",
+                  "employees/request-an-inspection",
                   "get-started/mobile"
                 ]
               }
@@ -238,8 +239,7 @@
           {
             "tab": "Coming soon",
             "pages": [
-              "coming-soon/overview",
-              "coming-soon/clone-and-copy-responsibilities"
+              "coming-soon/overview"
             ]
           }
         ]
@@ -345,6 +345,10 @@
   },
   "redirects": [
     {
+      "source": "/coming-soon/clone-and-copy-responsibilities",
+      "destination": "/checkpoints/overview"
+    },
+    {
       "source": "/coming-soon/employee-profile-and-header",
       "destination": "/organization/employees"
     },
@@ -355,10 +359,6 @@
     {
       "source": "/coming-soon/engagement-participation",
       "destination": "/engagement/participation"
-    },
-    {
-      "source": "/employees/request-an-inspection",
-      "destination": "/employees/prepare-on-a-responsibility"
     },
     {
       "source": "/concepts/personas",
