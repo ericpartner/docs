@@ -247,7 +247,7 @@
       {
         "product": "The exIQtive method",
         "icon": "diagram-project",
-        "description": "The method: Clarify, Certify, Pay fairly, Engage, Synchronize",
+        "description": "The method: Clarify, Certify, Pay fairly, Engage, Ritualize",
         "tabs": [
           {
             "tab": "The exIQtive method",
@@ -344,6 +344,10 @@
     }
   },
   "redirects": [
+    {
+      "source": "/coming-soon/ai-connectors",
+      "destination": "/account/ai-connectors"
+    },
     {
       "source": "/coming-soon/clone-and-copy-responsibilities",
       "destination": "/checkpoints/overview"
