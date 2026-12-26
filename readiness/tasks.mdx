@@ -12,7 +12,7 @@ Three task types are available:
 | --- | --- |
 | **Upload video** | Uploads a video for a checkpoint. |
 | **Task** | A simple to-do. The employee marks it done. |
-| **Register QR code** | Enters a QR code for a checkpoint's video. |
+| **Register QR code** | Enters a QR code for a checkpoint's video. When your account uses QR codes on lessons, this task reads **Link QR code** and links a QR code to a lesson. |
 
 A task is **To Do**, **Completed**, or **Canceled**. Canceled tasks look different from Completed ones, so a cancellation is never mistaken for success.
 
@@ -35,6 +35,13 @@ Complete a task from its row:
 - **Upload video:** select **Upload**, then choose your video. Most video formats work, and MP4 is recommended. The video can be up to 5 minutes long and up to 30 GB. After the upload, exIQtive.com processes the video and checks that it fits the checkpoint. If it fits, the task becomes Completed. If it doesn't, you're asked to upload a different video. See [Video file requirements](/checkpoints/editing-a-checkpoint#video-file-requirements).
 - **Task:** select **Mark Done**. The task completes right away, with no confirmation.
 - **Register QR code:** select **Register**, type the QR code, and submit. The code is required. On the mobile app, you scan the code with the camera instead.
+- **Link QR code:** select the task to open its drawer. The drawer shows the lesson and its responsibility. Type or paste the code printed under the QR code in **QR code on the sticker**, then select **Link to lesson**. If the lesson already has a code, the drawer warns that the old sticker stops working. Select **Replace code** to continue, or **Keep current code** to leave it. If another lesson uses the code, the field turns red and names that lesson. Enter a different code. Only the person the task is assigned to can link the code.
+
+### Link QR code on your phone
+
+Open the task from **Your Tasks**. It shows the lesson. Select **Scan the sticker**, point the camera at the sticker, and the code links to the lesson. A message confirms **QR code linked to** the lesson's name. If the camera isn't available, select **Type the code instead**.
+
+If the lesson already has a code, you see it and choose **Replace code** or **Keep current code**. If another lesson uses the code, select **Scan again** or **Back to Your Tasks**.
 
 Employees can't edit or cancel tasks. Only an administrator can cancel a task.
 
@@ -44,7 +51,7 @@ Employees can't edit or cancel tasks. Only an administrator can cancel a task.
 
 - Tasks are listed newest first, 10 per page.
 - Filter by **status**, **assignee**, **task type**, **responsibility**, and **deadline** (before or after a date). Filters combine, and search by summary also applies.
-- Select **Cancel** on an open task to cancel it. You confirm first, and the prompt shows the task, the assignee, and the checkpoint. Canceling can't be undone.
+- Select **Cancel** on an open task to cancel it. For a **Link QR code** task, open the task and select **Cancel task**. You confirm first, and the prompt shows the task, the assignee, and the checkpoint. Canceling can't be undone.
 - If a task is assigned to you, its completion action also appears on the row, next to **Cancel**.
 
 ## When tasks are canceled automatically

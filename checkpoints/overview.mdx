@@ -83,6 +83,41 @@ Discarding a draft checkpoint can't be undone.
 
 You can move a checkpoint to a different responsibility while keeping its full history, status, and existing inspection records. Open the checkpoint's menu and select **Move to Responsibility**.
 
+### Copy a checkpoint to another responsibility
+
+**Copy to responsibility** copies one checkpoint, with its lesson, into a different responsibility. Use it when the same checkpoint applies to more than one responsibility, then adjust the copy. The copy has its own lesson, so editing the copy never changes the original.
+
+You can copy a Draft, Active or Retired checkpoint. You can't copy an Archived checkpoint, or one that is waiting for a video upload. Owners, Co-Owners and Administrators can copy between any responsibilities in the account. Architects can copy between responsibilities where they hold the Architect badge.
+
+<Steps>
+  <Step title="Open the dialog">
+    In the responsibility's checklist, open the checkpoint's row menu and select **Copy to responsibility**.
+  </Step>
+  <Step title="Pick the responsibility">
+    In **Copy to another responsibility**, search for the responsibility under **Copy to responsibility**. The list shows Draft and Active responsibilities, without the one the checkpoint is already in.
+  </Step>
+  <Step title="Copy">
+    Select **Copy**. A message says **IQ is copying the checkpoint to** the responsibility you picked. You can keep working.
+  </Step>
+</Steps>
+
+| Copied | Not copied |
+| --- | --- |
+| The criteria, the level, the **To Pass requires** setting and the employee prep note | Version history and open proposed changes |
+| The lesson: video or article, quiz and inspection protocol, as a new lesson with "(copy)" after its title | Inspections, badges and quiz attempts |
+| | The QR code, chatter and followers |
+
+The copy is always a **Draft**, at the bottom of the same level. Employees don't see it until you activate it. The chatter of both checkpoints records the copy.
+
+If the responsibility already has a live checkpoint with the same criteria, the dialog warns you. You can still copy it, but change the criteria of the copy before you activate it.
+
+Follow the copy in **IQ tasks**. The **Copy checkpoint** row shows **Copying**, with the current step and a percentage. The new Draft shows the same progress, and you can edit its criteria while you wait. **Activate** is available once the copy is done.
+
+- When the copy finishes, the row shows **Completed** and "Copied as a Draft". Select **Open checkpoint** to go to the new Draft.
+- If IQ can't copy the video, the row shows **Failed** and the Draft keeps the criteria only. Select **Try again** on the row or on the Draft, or select **Upload a video** on the Draft to add one yourself.
+
+To copy a whole responsibility with all its checkpoints, see [Clone](/responsibilities/managing-responsibilities#clone).
+
 ### Change a checkpoint's level or order
 
 In a responsibility's checklist, drag and drop checkpoints to reorder them within their Readiness level. To move a checkpoint to a different level (for example, from Apprentice to Proficient), use the level selector on the checkpoint header.
