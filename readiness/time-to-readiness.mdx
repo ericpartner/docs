@@ -22,6 +22,7 @@ A tracker only measures. It never changes anyone's readiness score.
 - **Readiness > Time to Readiness** lists every tracker in your account.
 - **Readiness > Employees** has a **Time to Readiness** column that shows each employee's tracker at a glance.
 - An employee's page has a **Time to Readiness** tab with that employee's trackers. The tab shows a count of running trackers, and the header shows a status badge for the most urgent one.
+- A position, role, responsibility or department page has a **Time to Readiness** tab, the last one on the page. See [Time to Readiness on positions, roles, responsibilities and departments](#time-to-readiness-on-positions-roles-responsibilities-and-departments).
 
 <Frame caption="An employee's Time to Readiness tab, with sample data">
   ![Employee page with the Time to Readiness tab open, listing a running, an achieved and a stopped tracker](/images/readiness/ttr-employee-tab.png)
@@ -49,7 +50,7 @@ Pick the type that fits why you're tracking:
 
 ## Create a tracker
 
-1. Go to **Readiness > Time to Readiness** and click **New tracker**. To track one employee, you can also start from their **Time to Readiness** tab, where the employee is already filled in.
+1. Go to **Readiness > Time to Readiness** and click **New tracker**. You can also start from the **Time to Readiness** tab of an employee, position, role, responsibility or department. What you track is then already filled in.
 2. In **Track**, choose what to track: **Employee**, **Employee position assignment**, **Position**, **Department**, **Role** or **Responsibility**. Then pick the one you want.
 3. Choose a **Type** and set the **Target readiness**, between 1% and 150%. It starts at 80%.
 4. Set the **Begin** date and the length of the **Normal period**, **Overtime period** and **Delinquency period** in days. exIQtive.com calculates the **Deadline**, **Overtime ends** and **Delinquency ends** dates and draws the expected path.
@@ -137,6 +138,27 @@ The **Time to Readiness** column shows each employee's tracker badge. From the c
 To see only some employees, open the filter and use the **Tracking** group: **Not tracked**, **Draft**, **Running** or **Finished**.
 
 When you look at a past date with **As of**, the column shows the tracker as it stood on that day, without buttons.
+
+## Time to Readiness on positions, roles, responsibilities and departments
+
+Open a position, role, responsibility or department and select its **Time to Readiness** tab. The tab lists only the trackers on that item. A tracker on an employee is on that employee's page. Trackers on an employee position assignment are only in **Readiness > Time to Readiness**.
+
+The number on the tab counts the running trackers that have begun. The most urgent tracker sets its color:
+
+- **Amber**: a tracker is **Behind**.
+- **Red**: a tracker is **Overdue** or **Delinquent**.
+- **Gray**, or purple while the tab is open: no running tracker is behind, overdue or delinquent.
+
+There is no number when nothing is running.
+
+Click **New tracker** to track the item you're on. It is already filled in and you can't change it. Click a row to open the tracker, or use the row menu to start, edit or delete a draft, or to stop a running tracker.
+
+### Departments
+
+- A department's tracker measures the readiness of the department and its sub-departments together. It uses the same readiness as the **Readiness** tile on the department's **Overview** tab when **As of** is today. The tracker updates each night, so the two can differ during the day.
+- Trackers on a sub-department are on that sub-department's own tab.
+- The **As of** date doesn't change this tab.
+- You can't create a tracker while the department is Retired. **New tracker** is disabled with **Reactivate first**, or hidden when the department has no trackers, finished ones included. When the department is Archived, you can only read the list.
 
 ## Emails
 
