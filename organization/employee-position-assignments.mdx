@@ -37,13 +37,14 @@ Promotion is a **manual, two-step process** handled by an Owner, Co-Owner or Adm
 
 ## Before you can assign someone
 
-All five of these must be true before a Primary assignment can happen:
+All of these must be true before a Primary assignment can happen:
 
-1. The position's occupancy slot is free. Only one employee can hold a position as Primary at a time.
-2. The employee isn't an External Helper (0 FTE).
-3. The employee has enough available FTE to match the position's vacancy.
-4. The position is vacant. Only positions with available capacity appear in the list.
-5. The position has at least one active Role attached. A position without an active Role isn't ready for use, and exIQtive.com won't let you assign anyone to it.
+1. The position is Active. Draft and Retired positions can't take anyone.
+2. The position is vacant for the whole period. Only one employee can hold a position as Primary at a time.
+3. The employee isn't an External Helper (0 FTE).
+4. The employee's free FTE equals the position's vacant FTE for the whole period.
+
+A position marked **Invalid** can still take a Primary assignment. The employee gets no responsibilities from it until the position has an active Role with an active Responsibility, or an active Responsibility attached directly. A **Preparing for** assignment is stricter: the position must be valid.
 
 ## Assign an employee to a Primary Position
 
@@ -58,7 +59,7 @@ All five of these must be true before a Primary assignment can happen:
     Under **1 · Period**, set **Effective from** and, if you need one, an end date. The list of positions is worked out for that whole period.
   </Step>
   <Step title="Choose a position">
-    Under **2 · Position**, pick a position. Positions that can't take the employee for the period are greyed out with a label that says why, such as **Occupied** or **FTE doesn't fit**.
+    Under **2 · Position**, pick a position. Positions that can take the employee come first. The others are greyed out with a label that says why: **Draft**, **Retired**, **Occupied** or **FTE doesn't fit**. Archived positions aren't listed.
   </Step>
   <Step title="Confirm">
     Click **Assign**.
@@ -69,18 +70,20 @@ You can also start from the position. On **Organization → Positions**, click *
 
 ## How FTE availability and capacity work
 
-Every employee has an availability, and every position has a capacity, both measured in FTE (Full-Time Equivalent). When you assign an employee, their FTE fills the position's capacity.
+Every employee has an availability, and every position has a capacity, both measured in FTE (Full-Time Equivalent). When you assign an employee, they fill the position.
 
 - **Full-time employee** = 1.0 FTE
 - **Part-time employee** = 0.5 FTE
 - **External Helper** = 0 FTE (can't occupy positions)
 
-The key rule: you can only assign an employee when their **Employee Vacancy ≤ Position Vacancy**.
+The key rule: you can only assign an employee when their **Employee Vacancy = Position Vacancy** for the whole period.
 
 - **Employee Vacancy** = Employee Availability − Current Allocation
 - **Position Vacancy** = Position Capacity − Current Allocation
 
-So a full-time employee (1.0 FTE vacancy) only fits a full-time position (1.0 FTE vacancy). A part-time employee (0.5 FTE vacancy) fits either a part-time or a full-time position.
+Draft and In Force Primary assignments that overlap the period count as allocated.
+
+So a full-time employee (1.0 FTE vacancy) only fits a full-time position (1.0 FTE vacancy), and a part-time employee (0.5 FTE vacancy) only fits a part-time position (0.5 FTE vacancy). Two employees can't share one position.
 
 ### Possible allocations at a glance
 
@@ -88,8 +91,8 @@ So a full-time employee (1.0 FTE vacancy) only fits a full-time position (1.0 FT
 | --- | --- | --- | --- |
 | 1.0 FTE | 1.0 FTE | Yes | 0 FTE — fully filled |
 | 0.5 FTE | 0.5 FTE | Yes | 0 FTE — fully filled |
-| 0.5 FTE | 1.0 FTE | Yes | 0.5 FTE — room for another employee |
-| 1.0 FTE | 0.5 FTE | No | Employee vacancy is too large to fit |
+| 0.5 FTE | 1.0 FTE | No | The employee doesn't fill the position |
+| 1.0 FTE | 0.5 FTE | No | The employee has more FTE than the position |
 | 0 FTE (External) | Any | No | External Helpers can't occupy positions |
 
 ## See an employee's assignments on the Timeline tab
@@ -130,13 +133,13 @@ Click **Assign to Primary** on the **Occupies** lane or **Assign to prepare** on
 
 <AccordionGroup>
   <Accordion title="Why doesn't a position appear in the assignment list?">
-    First, check that it's Active; Draft and Retired positions aren't eligible. Second, check that it has enough vacancy for the employee's available FTE (a full-time employee won't fit a part-time position). Third, and easy to miss: the position needs at least one active Role attached. If the position is Active but still missing or greyed out, open it and make sure a Role is attached and active.
+    Archived positions aren't listed. Every other position is, so clear your search first. If the position is greyed out, its label says why. **Draft** means you need to activate the position first. **Retired** positions can't take anyone. **Occupied** means there's no vacancy in the period. **FTE doesn't fit** means the position's vacant FTE is different from the employee's free FTE.
   </Accordion>
   <Accordion title="A position is Active but I still can't assign anyone to it. Why?">
-    Active status isn't enough on its own. The position must also be *ready*, which means it has at least one active Role attached. Roles give the position its responsibilities. Open the position, go to the Roles tab, and activate a Role (or attach one if none exist). Then you can assign employees normally.
+    Someone else may occupy it for part of the period you chose, or the FTE may not match. The label on the greyed-out position tells you which. Change the period, or change the employee's availability or the position's capacity so that they're equal. For a **Preparing for** assignment, also check that the position is valid: it needs an active Role with an active Responsibility, or an active Responsibility attached directly.
   </Accordion>
   <Accordion title="Can a part-time employee fill a full-time position?">
-    Yes, partially. A 0.5 FTE employee in a 1.0 FTE position leaves 0.5 FTE of vacancy, which another employee can fill. The position shows as partially occupied until then.
+    No. The employee's free FTE must equal the position's vacant FTE. A 0.5 FTE employee fits a 0.5 FTE position. The picker shows **FTE doesn't fit** on a 1.0 FTE position.
   </Accordion>
   <Accordion title="What happens to an employee's responsibilities when they're relieved from a position?">
     They immediately lose the responsibilities that came through that position. Their badge history is preserved, but those responsibilities no longer appear in their active view or count toward their Readiness score.
@@ -145,7 +148,7 @@ Click **Assign to Primary** on the **Occupies** lane or **Assign to prepare** on
     **Primary** means the employee occupies the position: they receive its responsibilities and those count toward their Readiness. **Preparing for** also gives the employee the position's responsibilities so they can develop toward it; these count toward Readiness based on the track's importance weight.
   </Accordion>
   <Accordion title="Can two employees share the same Primary Position?">
-    Only if both are part-time and their combined FTE doesn't exceed the position's capacity. Two 0.5 FTE employees can share a 1.0 FTE position. A full-time employee takes the whole position.
+    No. One employee fills the whole position. To have two part-time employees do the same job, create two 0.5 FTE positions.
   </Accordion>
   <Accordion title="Can an employee prepare for the position they already hold as Primary?">
     No. An employee can't have a Preparing for assignment on a position they already hold as Primary.

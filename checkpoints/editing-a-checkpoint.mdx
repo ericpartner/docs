@@ -22,22 +22,32 @@ Only one person can hold the edit lock at a time. If someone else is already edi
 
 ## Choosing how the checkpoint starts
 
-When you create a checkpoint, you pick one of four starting points:
+When you create a checkpoint, the **Choose the learning content** dialog asks what the employee learns from. Pick an option and select **Next**.
 
 <AccordionGroup>
-  <Accordion title="Upload a Video" icon="video">
+  <Accordion title="Use an existing lesson" icon="book-open">
+    Attach a lesson that already exists in Knowledge. The list shows only lessons that aren't attached to a checkpoint yet. See [Lessons and checkpoints](/knowledge/lessons-and-checkpoints).
+  </Accordion>
+  <Accordion title="Upload a video" icon="video">
     Upload a video of up to 5 minutes. The editor opens once it finishes processing. Owners, Co-Owners and Administrators can upload longer videos. See [Video file requirements](#video-file-requirements).
   </Accordion>
-  <Accordion title="Start a knowledge article" icon="file-text">
-    Write the microlearning directly in the built-in editor in exIQtive.com. See [Editing an article](/checkpoints/editing-an-article) for the writing and formatting tools.
+  <Accordion title="Start an article" icon="file-text">
+    Write the lesson directly in the built-in editor in exIQtive.com. See [Editing an article](/checkpoints/editing-an-article) for the writing and formatting tools.
   </Accordion>
   <Accordion title="No learning content needed" icon="clipboard-check">
-    Skip microlearning and go straight to the inspection criteria. This option includes a note field for prep instructions to the employee. To add a video or an article later, [change the checkpoint type](#change-the-checkpoint-type).
+    Skip the lesson and go straight to the inspection criteria. This option includes a note field for prep instructions to the employee. To add a video or an article later, [change the checkpoint type](#change-the-checkpoint-type).
   </Accordion>
-  <Accordion title="Task an Employee to Upload a Video" icon="user-plus">
+  <Accordion title="Task an employee to upload a video" icon="user-plus">
     Assign the video upload to an employee instead of doing it yourself. The checkpoint waits in a pending-upload state, with reminders, until they deliver it.
   </Accordion>
+  <Accordion title="Decide the type later" icon="clock">
+    Save the checkpoint as a placeholder with its criteria only. It has no lesson, and you can't activate it until you [change the checkpoint type](#change-the-checkpoint-type).
+  </Accordion>
 </AccordionGroup>
+
+If Knowledge is off for your account, the dialog is called **Create a checkpoint**. The lesson, video and article options are locked. Choose **No learning content needed** or **Decide the type later**, then select **Create**. See [When Knowledge is off](/knowledge/when-knowledge-is-off).
+
+When you propose changes to an Active checkpoint, a dialog asks how to start. **Copy content from the active checkpoint** is selected for you. You can also upload a video, task an employee to upload one, start an article, or start from scratch as an inspector only.
 
 ## Change the checkpoint type
 
@@ -129,7 +139,7 @@ The same size and length limits apply. See [Video file requirements](#video-file
 
 ## Video length limit
 
-Checkpoint videos can be up to 5 minutes long. When you choose how the checkpoint starts, **Upload a Video** shows the limit as **max 5 minutes; longer for administrators**.
+Checkpoint videos can be up to 5 minutes long. When you choose how the checkpoint starts, **Upload a video** shows the limit as **max 5 minutes; longer for administrators**.
 
 | Who uploads | Limit | What happens with a longer video |
 | --- | --- | --- |
@@ -147,10 +157,10 @@ The checkbox starts unticked every time you open the dialog. exIQtive.com checks
 
 ## The three tabs: Video/Article, Quiz, Inspection
 
-Inside the editor, content is organized into up to three tabs. A mode setting on the checkpoint controls which tabs apply: **Both** (quiz and inspection), **Skip inspection**, or **Skip quiz**.
+Inside the editor, content is organized into up to three tabs. The **To Pass requires** setting controls which of them an employee has to pass: **Quiz and Inspection**, **Quiz Only** or **Inspection Only**. A tab that isn't used shows **Skipped**. If the lesson has **Requires quiz** switched off, there's no Quiz tab.
 
-- **Video/Article**: the microlearning itself. For a video, this is also where you generate and manage an AI-suggested breakdown (chapters or steps) from the footage once it's ready.
-- **Quiz**: the multiple-choice questions an employee answers after completing the microlearning. See [Quizzes for checkpoints](/checkpoints/quizzes).
+- **Video/Article**: the lesson itself. For a video, this is also where you generate and manage an AI-suggested breakdown (chapters or steps) from the footage once it's ready.
+- **Quiz**: the multiple-choice questions an employee answers after completing the lesson. See [Quizzes for checkpoints](/checkpoints/quizzes).
 - **Inspection**: the criteria a Coach checks off while observing the employee do the work.
 
 Each tab shows a validity indicator, so you can see at a glance whether it has what it needs before you activate or publish.
