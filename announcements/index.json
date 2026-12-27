@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "notification-bell",
+    "date": "2026-12-27",
+    "audience": "for-you",
+    "area": "Notifications",
+    "title": "See your notifications in the bell",
+    "body": "A bell at the top of the page now shows your notifications. The number tells you how many you haven't seen. Select a notification to go straight to what it is about.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/account/email-notifications#the-notification-bell"
+    },
+    "mdp": "MDP-772"
+  },
+  {
+    "slug": "clone-and-copy",
+    "date": "2026-12-25",
+    "audience": "administration",
+    "area": "Readiness",
+    "title": "Clone a responsibility or copy a checkpoint",
+    "body": "Stop building the same content twice. Clone a responsibility with its checkpoints and lessons, or copy one checkpoint into another responsibility. The copy starts as a Draft, and changing it never changes the original.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/responsibilities/managing-responsibilities#clone"
+    },
+    "mdp": "MDP-796"
+  },
+  {
+    "slug": "chatter-page-reply-by-email",
+    "date": "2026-12-22",
+    "audience": "for-you",
+    "area": "Chatter",
+    "title": "Catch up on comments on one page, and reply by email",
+    "body": "The Chatter page lists the comments that mention you and the comments on what you follow. When you get an email about a mention or a reply, answer the email and your reply is posted in the discussion.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/organization/chatter#the-chatter-page"
+    },
+    "image": "https://guide.exiqtive.com/images/announcements/chatter-page.png",
+    "mdp": "MDP-710"
+  },
+  {
+    "slug": "request-a-badge",
+    "date": "2026-12-21",
+    "audience": "for-you",
+    "area": "Your Stuff",
+    "title": "Request your next badge when your learning is done",
+    "body": "In Your Responsibilities, finish your own learning and quizzes for the next level. Then select the request button, such as Request Proficient badge, and pick who answers. You can follow your request, cancel it, or ask again after a decline.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/employees/request-an-inspection"
+    },
+    "mdp": "MDP-766"
+  },
+  {
+    "slug": "scan-qr-code",
+    "date": "2026-12-21",
+    "audience": "for-you",
+    "area": "Phone",
+    "title": "Scan a QR code to open its lesson",
+    "body": "Open exIQtive.com in your phone's browser and select Read QR code on Home. Point the camera at the code, and the lesson linked to it opens.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/get-started/mobile"
+    },
+    "mdp": "MDP-784"
+  },
+  {
+    "slug": "connect-claude",
+    "date": "2026-12-20",
+    "audience": "administration",
+    "area": "Settings",
+    "title": "Ask Claude about your readiness and organization data",
+    "body": "Owners and Co-Owners can connect an AI assistant such as Claude. Copy the server address from Settings, AI connectors, and add it in your assistant. The connection is read-only and can't see pay data. Each person sees only what they can already see in exIQtive.com.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/account/ai-connectors"
+    },
+    "image": "https://guide.exiqtive.com/images/announcements/connect-claude.png",
+    "mdp": "MDP-695"
+  },
+  {
+    "slug": "knowledge-lessons",
+    "date": "2026-12-18",
+    "audience": "administration",
+    "area": "Knowledge",
+    "title": "Keep your lessons and quizzes in one place",
+    "body": "Knowledge is a new page in the side menu. When the Knowledge module is on for your account, it lists every lesson: a video or an article that can carry a quiz. Each lesson has its own code and versions you control.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/knowledge/overview"
+    },
+    "mdp": "MDP-625"
+  },
+  {
+    "slug": "cloud-storage-import",
+    "date": "2026-12-14",
+    "audience": "administration",
+    "area": "Readiness",
+    "title": "Import training files from your cloud storage",
+    "body": "Pick a video, PDF or Word file from OneDrive, SharePoint or Google Drive while you build a checkpoint. You no longer need to download it first. Owners and Co-Owners choose which services are allowed.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/checkpoints/importing-from-cloud-storage"
+    },
+    "image": "https://guide.exiqtive.com/images/announcements/cloud-storage-import.png",
+    "mdp": "MDP-758"
+  },
+  {
+    "slug": "time-to-readiness",
+    "date": "2026-12-08",
+    "audience": "administration",
+    "area": "Readiness",
+    "title": "Track how fast people get ready",
+    "body": "Set a target readiness and a deadline for an employee, position, department, role or responsibility. Every night, the tracker shows who is ahead, on time or behind.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/readiness/time-to-readiness"
+    },
+    "image": "https://guide.exiqtive.com/images/announcements/time-to-readiness.png",
+    "mdp": "MDP-302"
+  },
+  {
+    "slug": "your-stuff-on-your-phone",
+    "date": "2026-12-06",
+    "audience": "for-you",
+    "area": "Phone",
+    "title": "Your responsibilities and badges on your phone",
+    "body": "Sign in from your phone's browser to see your responsibilities, badges and requests. There is nothing to install. Coaches can also see who is ready for a badge.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/get-started/mobile"
+    },
+    "mdp": "MDP-684"
+  },
+  {
+    "slug": "import-employees-with-iq",
+    "date": "2026-11-23",
+    "audience": "administration",
+    "area": "Organization",
+    "title": "Import your employees from Excel or CSV with IQ",
+    "body": "Upload your list as it is, without a template. IQ finds the people in it and shows them in a table for you to check. Nothing is saved until you select Import.",
+    "brands": [
+      "exiqtive"
+    ],
+    "links": {
+      "exiqtive": "https://guide.exiqtive.com/organization/employees#import-employees-with-iq"
+    },
+    "mdp": "MDP-637"
+  }
+]
