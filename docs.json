@@ -321,6 +321,7 @@
               },
               {
                 "group": "Marketing kit",
+                "icon": "megaphone",
                 "pages": [
                   "partners/brand-rules",
                   "partners/marketing-content"
