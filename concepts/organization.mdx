@@ -40,13 +40,17 @@ A Position is a specific job in your organization, such as *HR Manager*, *Team L
 
 ### Position validity
 
-A position is **valid** when every role attached to it is valid (each has at least one active responsibility). You can't assign an employee to an invalid position; fix it first by making sure every attached role has at least one active responsibility.
+A Draft or Active position is **valid** when it can give an employee at least one responsibility. That takes one of these:
+
+- An active role is attached, and that role has at least one active responsibility
+- An active responsibility is attached directly to the position
 
 | Status | Meaning |
 | --- | --- |
-| Valid | All attached roles have at least one active responsibility; employees can be assigned |
-| Invalid (no active roles) | No active roles are attached; attach at least one to make the position assignable |
-| Invalid (invalid role attached) | At least one attached role has no active responsibilities; fix the role to make the position assignable |
+| Valid | At least one active responsibility reaches the position, through a role or directly |
+| Invalid | No active responsibility reaches the position |
+
+You can assign a Primary employee to an invalid Active position, but they get no responsibilities from it until you fix it. You can't assign anyone as **Preparing for** an invalid position.
 
 ### Position rules
 
@@ -60,7 +64,7 @@ A position is **valid** when every role attached to it is valid (each has at lea
 
 ## Assignment to position
 
-When you assign an employee to a position, you give the assignment an **Effective On** date (when it starts) and, when you later relieve them, an **Effective By** date (when it ends). The Effective By date must be later than the Effective On date. You can't assign an employee to an invalid position.
+When you assign an employee to a position, you give the assignment an **Effective On** date (when it starts) and, when you later relieve them, an **Effective By** date (when it ends). The Effective By date must be later than the Effective On date. The position must be Active.
 
 ## Commitment
 
@@ -81,7 +85,7 @@ We sometimes use **Hat** as a synonym for Role, as in "wearing the Customer Serv
 
 ### Role validity
 
-A role is valid when it has at least one active responsibility attached. A role with no active responsibilities is invalid, and any position it's attached to becomes invalid too, so you can't assign employees to that position until the role is fixed.
+A role is valid when it has at least one active responsibility attached. An active role with no active responsibilities is invalid. A position that has no other active responsibility becomes invalid too.
 
 ### Role rules
 
@@ -126,12 +130,12 @@ Every responsibility assignment has an importance level that controls how much i
 
 FTE is how exIQtive.com measures an employee's availability and a position's capacity. 1.0 FTE is a full-time employee (typically 40 hours per week); 0.5 FTE is part-time (20 hours per week).
 
-When you assign an employee to a position, their FTE availability fills the position's FTE capacity:
+exIQtive.com compares the FTE an employee still has free with the FTE that's vacant in the position:
 
 - **Employee vacancy** = Employee availability − Current allocation
 - **Position vacancy** = Position capacity − Current allocation
 
-You can assign an employee to a position only when their vacancy is less than or equal to the position's vacancy. For example, a full-time employee (1.0 FTE) can't be assigned to a part-time position (0.5 FTE); their availability is too large to fit.
+You can assign an employee to a position only when the two are equal for the whole period. For example, a full-time employee (1.0 FTE) can't be assigned to a part-time position (0.5 FTE), and a part-time employee can't be assigned to a full-time position.
 
 ## Common questions
 
@@ -145,11 +149,11 @@ You can assign an employee to a position only when their vacancy is less than or
   <Accordion title="Can the same responsibility appear in more than one role?">
     Yes, responsibilities are reusable. If "Health and Safety Compliance" belongs in three roles, attach it to all three. If an employee gets the same responsibility through multiple roles on the same position, they receive it once per role; each role generates its own independent assignment.
   </Accordion>
-  <Accordion title="What happens if I assign a part-time employee to a full-time position?">
-    They can be assigned: their 0.5 FTE fills half of the position's 1.0 FTE capacity. The remaining 0.5 FTE of vacancy can be filled by another employee, and exIQtive.com shows it so you know the position isn't fully covered.
+  <Accordion title="Can I assign a part-time employee to a full-time position?">
+    No. The employee's free FTE must equal the position's vacant FTE, and two employees can't share a position. Use a 0.5 FTE position for a part-time employee.
   </Accordion>
   <Accordion title="Why does my position show as invalid?">
-    At least one of its attached roles has no active responsibilities. Find that role and either attach an active responsibility to it or detach it from the position. Once every attached role has at least one active responsibility, the position is valid and you can assign employees again.
+    No active responsibility reaches it. Attach an active role that has at least one active responsibility, or attach an active responsibility directly to the position. The position is then valid, and its employees get those responsibilities.
   </Accordion>
 </AccordionGroup>
 

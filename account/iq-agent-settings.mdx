@@ -1,12 +1,12 @@
 ---
 title: "IQ agent settings"
-description: "Add your company websites so IQ learns about your organization."
+description: "Add your company websites so IQ learns about your organization, and set how many roles and responsibilities IQ suggests from a job description."
 icon: "sparkles"
 ---
 
-The IQ agent settings help IQ understand your company. Today you can add your company websites.
+The IQ agent settings help IQ understand your company. You can add your company websites and set limits for job description imports.
 
-Go to **Settings → Configuration → IQ**.
+Go to **Settings → Configurations** and select the **IQ Agent settings** tile.
 
 <Info>
   Only Owners and Co-Owners can open Settings.
@@ -15,6 +15,8 @@ Go to **Settings → Configuration → IQ**.
 ## Company websites
 
 Add the public websites of your company. IQ scans them and stores what it finds as account context. IQ then uses that context when it makes suggestions.
+
+Type the address and select **Add**. You can edit a saved website in place, or select **Remove** to delete it. Select **Scan now** to have IQ read your websites again. The button reads **Scanning…** while IQ works, and it's unavailable until you add a website.
 
 IQ suggests and a person decides. Nothing IQ writes from your websites takes effect as a decision. You can read and edit your account context at any time.
 
@@ -31,11 +33,20 @@ Under each website, a short note shows what IQ is doing with it:
 
 | Note | What it means |
 | --- | --- |
-| **IQ is reading this website.** | The scan is running. |
+| **IQ is reading this website.** | The scan is running. You can't edit or remove the website until it finishes. |
 | **IQ could not read this website.** | IQ couldn't open the site. This isn't an error on your side. Check the address, or add a different page. |
 | **Last scanned** and a date | IQ read the website on that date. |
 
-The status is up to date when you open the tab. Reopen it to see a newer status.
+The status updates by itself when a scan ends.
+
+## Job description import
+
+When IQ reads a job description, it suggests roles for the position and responsibilities for each role. Set how many it suggests at most:
+
+| Setting | Range | Default |
+| --- | --- | --- |
+| **Roles per position** | 3 to 5 | 5 |
+| **Responsibilities per role** | 5 to 20 | 7 |
 
 ## Related
 
