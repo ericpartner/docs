@@ -320,7 +320,10 @@
               },
               {
                 "group": "Marketing kit",
-                "pages": []
+                "pages": [
+                  "partners/brand-rules",
+                  "partners/marketing-content"
+                ]
               }
             ]
           }
