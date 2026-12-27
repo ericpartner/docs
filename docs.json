@@ -44,7 +44,8 @@
                   "employees/your-stuff",
                   "employees/prepare-on-a-responsibility",
                   "employees/request-an-inspection",
-                  "get-started/mobile"
+                  "get-started/mobile",
+                  "get-started/whats-new"
                 ]
               }
             ]
@@ -178,7 +179,8 @@
                 "group": "Engagement",
                 "pages": [
                   "engagement/pulse",
-                  "engagement/participation"
+                  "engagement/participation",
+                  "engagement/analytics"
                 ]
               }
             ]
