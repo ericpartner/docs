@@ -315,7 +315,16 @@
                 "icon": "presentation",
                 "pages": [
                   "partners/demo-accounts",
+                  "partners/commissions",
                   "partners/ai-agent"
+                ]
+              },
+              {
+                "group": "Marketing kit",
+                "icon": "megaphone",
+                "pages": [
+                  "partners/brand-rules",
+                  "partners/marketing-content"
                 ]
               }
             ]
