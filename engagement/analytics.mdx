@@ -31,7 +31,7 @@ Go to **Engagement → Analytics**. Two filters apply to the whole page:
 
 | Tile | What it tells you |
 | --- | --- |
-| **Participation rate** | How many of the people who were asked have answered. |
+| **Participation rate** | How many of the people who were asked have answered. Expired questions don't count. |
 | **Engagement index** | The share of favorable answers about general engagement over the last 4 periods. |
 | **Active surveys and pulses** | How many Pulses are running or paused. It always describes today, so on a past date it says "Today only". |
 | **Groups hidden (too few answers)** | How many groups are hidden because too few people answered. |
@@ -40,7 +40,9 @@ Go to **Engagement → Analytics**. Two filters apply to the whole page:
 
 - **Participation rate** shows the rate for each of the last 8 periods.
 - **Answered or not** splits the questions sent into **Answered**, **Skipped**, **Not answered yet** and **Expired**.
-- **Participation by department** compares the departments that have enough people.
+- **Participation by department** compares the departments where enough questions were sent.
+
+Participation includes only Pulses that are running or paused now, even when you pick a past date.
 
 To see who hasn't answered and send a reminder, use the [Participation](/engagement/participation) tab.
 
@@ -54,15 +56,15 @@ To see who hasn't answered and send a reminder, use the [Participation](/engagem
 ## Insights
 
 - **Biggest movers** lists up to five **Rises** and five **Falls**. It compares the last 4 periods with the 4 periods before them, in points.
-- **Groups hidden** lists the groups hidden by the minimum group rule.
+- **Groups hidden** shows how many groups are hidden because they have too few answers. It doesn't name them.
 
 ## Why some results are hidden
 
-A result shows only when enough people answered. The minimum is 5 people, or more if a Pulse sets a higher anonymity threshold. Below it, a cell says "Fewer than 5 responses", with your own minimum in place of 5, and a period on a chart is left as a gap marked "Not enough answers".
+A result shows only when there are enough answers. The minimum is 5, or more if a Pulse sets a higher anonymity threshold. Below it, a cell says "Fewer than 5 responses", and a period on a chart is left as a gap marked "Not enough answers".
 
 This protects the people in small teams. To see more results, look at a larger department or encourage more people to answer.
 
-If nobody has answered for the date and department you chose, the page says **No analytics yet**.
+If nobody was asked a question for the date and department you chose, and no Pulse is running or paused, the page says **No analytics yet**.
 
 ## Where it fits
 
