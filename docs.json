@@ -315,6 +315,7 @@
                 "icon": "presentation",
                 "pages": [
                   "partners/demo-accounts",
+                  "partners/commissions",
                   "partners/ai-agent"
                 ]
               },
