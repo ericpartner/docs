@@ -317,6 +317,10 @@
                   "partners/demo-accounts",
                   "partners/ai-agent"
                 ]
+              },
+              {
+                "group": "Marketing kit",
+                "pages": []
               }
             ]
           }
