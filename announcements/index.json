@@ -34,7 +34,7 @@
     "date": "2026-12-22",
     "audience": "for-you",
     "area": "Chatter",
-    "title": "All your comments on one page, with replies by email",
+    "title": "Catch up on comments on one page, and reply by email",
     "body": "The Chatter page lists the comments that mention you and the comments on what you follow. When you get an email about a mention or a reply, answer the email and your reply is posted in the discussion.",
     "brands": [
       "exiqtive"
@@ -50,8 +50,8 @@
     "date": "2026-12-21",
     "audience": "for-you",
     "area": "Your Stuff",
-    "title": "Request your next badge when you feel ready",
-    "body": "In Your Responsibilities, select the Request badge button for your next level and pick who answers. You can follow your request, cancel it, or ask again after a decline.",
+    "title": "Request your next badge when your learning is done",
+    "body": "In Your Responsibilities, finish your own learning and quizzes for the next level. Then select the request button, such as Request Proficient badge, and pick who answers. You can follow your request, cancel it, or ask again after a decline.",
     "brands": [
       "exiqtive"
     ],
@@ -81,7 +81,7 @@
     "audience": "administration",
     "area": "Settings",
     "title": "Ask Claude about your readiness and organization data",
-    "body": "Owners and Co-Owners can connect an AI assistant such as Claude in Settings, AI connectors. The connection is read-only and can't see pay data. Each person sees only what they can already see in exIQtive.com.",
+    "body": "Owners and Co-Owners can connect an AI assistant such as Claude. Copy the server address from Settings, AI connectors, and add it in your assistant. The connection is read-only and can't see pay data. Each person sees only what they can already see in exIQtive.com.",
     "brands": [
       "exiqtive"
     ],
@@ -97,7 +97,7 @@
     "audience": "administration",
     "area": "Knowledge",
     "title": "Keep your lessons and quizzes in one place",
-    "body": "Knowledge is a new page in the side menu, after Readiness. It lists every lesson, a video or an article that can carry a quiz. Each lesson has its own code and versions you control.",
+    "body": "Knowledge is a new page in the side menu. When the Knowledge module is on for your account, it lists every lesson: a video or an article that can carry a quiz. Each lesson has its own code and versions you control.",
     "brands": [
       "exiqtive"
     ],
@@ -144,7 +144,7 @@
     "audience": "for-you",
     "area": "Phone",
     "title": "Your responsibilities and badges on your phone",
-    "body": "Sign in from your phone's browser to see your responsibilities, badges and requests. There is nothing to install. Coaches can also see who is ready to inspect.",
+    "body": "Sign in from your phone's browser to see your responsibilities, badges and requests. There is nothing to install. Coaches can also see who is ready for a badge.",
     "brands": [
       "exiqtive"
     ],
@@ -166,7 +166,6 @@
     "links": {
       "exiqtive": "https://guide.exiqtive.com/organization/employees#import-employees-with-iq"
     },
-    "image": "https://guide.exiqtive.com/images/announcements/import-employees.png",
     "mdp": "MDP-637"
   }
 ]
