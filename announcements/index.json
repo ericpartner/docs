@@ -1,20 +1,5 @@
 [
   {
-    "slug": "notification-bell",
-    "date": "2026-12-27",
-    "audience": "for-you",
-    "area": "Notifications",
-    "title": "See your notifications in the bell",
-    "body": "A bell at the top of the page now shows your notifications. The number tells you how many you haven't seen. Select a notification to go straight to what it is about.",
-    "brands": [
-      "exiqtive"
-    ],
-    "links": {
-      "exiqtive": "https://guide.exiqtive.com/account/email-notifications#the-notification-bell"
-    },
-    "mdp": "MDP-772"
-  },
-  {
     "slug": "clone-and-copy",
     "date": "2026-12-25",
     "audience": "administration",
