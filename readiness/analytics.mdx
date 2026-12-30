@@ -1,0 +1,67 @@
+---
+title: "Readiness Analytics"
+sidebarTitle: "Readiness Analytics"
+description: "See who is ready, how long readiness takes, and which positions have too few ready people, for the whole company or one department."
+icon: "chart-line"
+keywords:
+  - "readiness"
+  - "analytics"
+  - "time to readiness"
+  - "badges issued"
+  - "coverage"
+  - "coverage risk"
+---
+
+The **Analytics** tab under **Readiness** turns badges and readiness into charts. Use it to see how many people are ready for their position, how long it takes to get there, and where you depend on one or two people.
+
+## Who sees it
+
+Owners, Co-Owners and administrators see the **Analytics** tab. Employees don't see it.
+
+## Choose a date and a department
+
+Go to **Readiness → Analytics**. Two filters apply to the page:
+
+- **As of** shows readiness as it stood on a past date. It starts at today. Pick today or a past date. The page can't load a future date.
+- **Department** starts at **All departments**. Pick one to see only its results.
+
+<Frame caption="Readiness Analytics for all departments, with sample data.">
+  ![The Readiness Analytics tab with four tiles, the readiness heatmap, Time to Readiness, Badges issued and Coverage risk](/images/readiness/analytics.png)
+</Frame>
+
+## Read the tiles
+
+| Tile | What it tells you |
+| --- | --- |
+| **Ready for current position** | The share of employees whose readiness for their primary position is 100%. |
+| **Average Time to Readiness** | How many days it took, on average, for people who reached their target in the last 90 days. See [Time to Readiness](/readiness/time-to-readiness). |
+| **Badges issued, last 90 days** | How many badges were issued, upgrades included. |
+| **Positions below coverage** | How many active positions don't have enough published checkpoints to certify people. |
+
+A position has enough coverage when it has at least three active roles, each with at least three active responsibilities, and each of those has at least three published checkpoints. Checkpoints that only inspectors see don't count.
+
+On a past date, the last tile becomes **Coverage** and shows a percentage for the whole account, even when you pick a department.
+
+## Ready for current position
+
+The heatmap shows the share of employees at 100% readiness for each department and Level, from Level 1 to Level 4. The color tells you the range: **Under 70%**, **70 to 79%**, **80 to 89%**, or **90% and above**. A blank cell means nobody holds a position at that Level in that department. Positions without a Level don't appear in a Level column.
+
+## Time to Readiness and badges
+
+- **Time to Readiness** compares the average number of days by department over the last 90 days. The slowest department comes first.
+- **Badges issued** shows how many badges were issued in each of the last 6 months.
+
+## Coverage risk
+
+**Coverage risk** lists positions where few of the people who hold them are ready. If one of those people leaves, you may have nobody ready to do the work.
+
+- **High** means nobody or only one person is ready.
+- **Medium** means two people are ready.
+
+The list shows up to 20 positions, with **High** first. A position that nobody holds isn't listed. The list describes today only, so on a past date it says "Available for today only".
+
+If a tile has no value, it shows a dash. If there is nothing to show for today, the page says "There is no readiness data for this date." On a past date, you see dashes instead.
+
+## Where it fits
+
+This is part of [Certify](/concepts/certify), the step of the exIQtive method where you prove that people are ready for their responsibilities. To see how the percentage is worked out, read [How readiness is calculated](/user-guide/readiness/how-readiness-is-calculated).

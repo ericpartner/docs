@@ -1,12 +1,12 @@
 ---
 title: "Operating languages"
-description: "Choose the languages your account uses besides English, and retire or reactivate them."
+description: "Choose the languages your account uses and its default language, and retire or reactivate languages."
 icon: "languages"
 ---
 
-Use **Languages** to decide which languages your account uses besides English. English is the language exIQtive.com is written in, so everyone can always use it. It isn't in the list and you don't add it.
+Use **Languages** to decide which languages your account uses and which one people see first. English is the language exIQtive.com is written in, so it's always first in the list and always active. You can't retire it.
 
-Each person then chooses their own language on their profile. See [Your language](/account/your-language).
+Each person can then choose their own language on their profile. See [Your language](/account/your-language).
 
 Go to **Settings → Configurations** and select the **Languages** tile.
 
@@ -21,9 +21,21 @@ The page is titled **Languages used in this account**. Active languages are in u
 | Column | What it shows |
 | --- | --- |
 | **Language** | The language name. A **Default** badge or a **Dubbing** badge can appear next to it. |
+| **UI translation** | Whether the screens of exIQtive.com are available in that language. |
 | **Status** | **Active** or **Retired**. |
 
-The list is paginated, eight languages per page.
+**UI translation** shows one of these values:
+
+| Value | What it means |
+| --- | --- |
+| **Source language** | English, the language the screens are written in. |
+| **Live** | The screens are translated. If some texts still wait for a review, their number appears next to it. |
+| **Hidden until reviewed** | A translation exists, but people don't see it until it's reviewed. |
+| **Not available** | The screens aren't translated into this language. |
+
+Select the chatter icon on a row to see the account's activity history, language changes included. See [Chatter](/organization/chatter).
+
+The list is paginated, 10 languages per page.
 
 ### Find a language
 
@@ -32,6 +44,14 @@ The list is paginated, eight languages per page.
 - The filters you apply appear as chips in the filter bar.
 
 If nothing matches, the page shows **No languages found** and suggests that you change the filters or clear your search.
+
+## Choose the default language
+
+The **Default language** card sets the language people see until they choose their own. It starts as English.
+
+Open the list on the card and pick a language. The list has only the active languages whose screens are translated. You can also open a language's actions menu (⋯) and select **Set as default**. The page confirms with **Default language saved**.
+
+The sign-in page stays in English, because exIQtive.com doesn't know your account until you sign in.
 
 ## Add a language
 
@@ -56,23 +76,25 @@ If the language can't be added, a message appears:
 | --- | --- |
 | **Language already added in operating languages** | The account already has this language. |
 | **This language is not available and cannot be added** | The language can't be added. |
-| **English is the source language and cannot be added as an operating language** | English is never added. |
+| **English is the source language and cannot be added as an operating language** | English is always in the list, so you never add it. |
 | **Something went wrong. Please try again.** | Any other problem. Try again. |
 
 ## Retire or reactivate a language
 
-Each row except the default language has an actions menu (⋯).
+Each row except the default language has an actions menu (⋯). English has only **Set as default**, and only while another language is the default.
 
-- On an **Active** language, select **Retire**. The language becomes **Retired** and is kept as read-only history.
+- On an **Active** language, select **Retire**. The language becomes **Retired** and is kept as read-only history. People who had chosen it see English instead.
 - On a **Retired** language, select **Reactivate**. The language becomes **Active** again.
+
+To retire the default language, choose another default first.
 
 If the change can't be saved, the page shows **Failed to update the language. Please try again.**
 
 ## Common questions
 
 <AccordionGroup>
-  <Accordion title="Why isn't English in the list?">
-    English is the language exIQtive.com is written in. Everyone can always use it, so you never add it. The list shows only the languages your account uses besides English.
+  <Accordion title="Why can't I retire English?">
+    English is the language exIQtive.com is written in. It's what people see when a text isn't translated, so it's always active.
   </Accordion>
 
   <Accordion title="Why can't I find a language when I add one?">
