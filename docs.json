@@ -75,6 +75,7 @@
                   "organization/understanding-your-organization",
                   "concepts/organization",
                   "organization/organizational-tree",
+                  "organization/analytics",
                   "organization/chatter"
                 ]
               },
@@ -138,6 +139,7 @@
                   "user-guide/readiness/how-readiness-is-calculated",
                   "user-guide/readiness/badge-ladder",
                   "readiness/time-to-readiness",
+                  "readiness/analytics",
                   "readiness/communicating-readiness",
                   "readiness/tasks"
                 ]
