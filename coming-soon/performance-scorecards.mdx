@@ -11,7 +11,7 @@ This feature is not available in your account yet. What you see here comes from 
 
 A scorecard puts the few KPIs that matter for a team or the whole company in one place. For each period it shows what you aimed for, what happened, and one score that sums it up.
 
-Scorecards are for administrators, who set them up, and for reporters, the employees who report the actual result of a KPI. You set them up on a computer.
+Scorecards are for administrators, who set them up, and for reporters, the employees who report the actual result of a KPI. Employees measured by a scorecard can see it in **Your Stuff**.
 
 ## What changes in Performance
 
@@ -48,12 +48,12 @@ In each period, every KPI has three targets, one reporter and an importance. You
 
 | Result | Score |
 | --- | --- |
-| Below **Threshold** | 0 |
+| Worse than **Threshold** | 0 |
 | At **Threshold** | 0.5 |
 | At **Goal** | 1.0 |
 | At **Stretch** | 1.5 |
 
-Results between two targets score proportionally. The KPI scores, weighted by importance, add up to the scorecard's score.
+Results between two targets score proportionally. The scorecard's score is the average of the KPI scores, weighted by importance.
 
 <Frame caption="A scorecard in one quarter, with sample data.">
   ![Corporate Scorecard for one quarter, with progress through the period, tiles for KPIs at goal, below goal, below threshold, not reported and overdue, and a table of KPIs with importance, actual, score, targets and reporter](/images/coming-soon/performance-scorecard-in-period.png)
@@ -63,7 +63,7 @@ Results between two targets score proportionally. The KPI scores, weighted by im
 
 - **Report a result.** The KPI's reporter, or an administrator, enters the actual and can add a note.
 - **Correct a result.** A correction is added to the history. The earlier value stays visible.
-- **Close the period.** An administrator closes the scorecard after the period ends, and its score is final. An actual that's still missing counts as zero.
+- **Close the period.** An administrator closes the scorecard once every actual is reported or the time to report has passed. The score is then frozen, and an actual that's still missing counts as zero. An administrator can still correct a value or a target, with a reason.
 
 ## Where it fits
 
