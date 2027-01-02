@@ -130,15 +130,32 @@ If the dates overlap another manager's period, exIQtive.com tells you which one 
 
 ### Replace, relieve or correct a manager
 
-Each row has a chatter icon and a ⋯ menu. The current manager's row menu has **Replace** and **Relieve**. Every row has **Correct**.
+Each row has a chatter icon and a ⋯ menu. The actions in the menu depend on the period:
+
+| Period | Actions |
+| --- | --- |
+| Current | **Replace**, **Correct**, **Relieve**, **Void** |
+| Future or lapsed | **Correct**, **Void** |
+| Draft | **Correct**, **Delete** |
+| Voided | None |
+
+Here is what each action does:
 
 | Action | What it does |
 | --- | --- |
 | **Replace** | Opens **Replace Department Head**. Choose the **New department head** and **Effective from**. The previous manager's period ends the day before. |
 | **Relieve** | Opens **Relieve Manager**. Enter **Effective to**. The manager stays in place through that date, and the department has no manager after it until you assign one. |
 | **Correct** | Opens **Edit Assignment Details**. Change **Effective from**, **Effective to** (or tick **No end date (open-ended)**) and the **Reason**: Relieved, Replaced or Terminated. exIQtive.com re-checks the dates before it saves. |
+| **Void** | Opens **Void this manager period?**. Enter a **Reason** and click **Void**. The period stays in the history as voided. |
+| **Delete** | Opens **Remove Assignment**. Permanently deletes a draft period and its chatter thread. |
 
-To void a period, open it in the drawer and click **Void**. The **Void** item in a row's ⋯ menu on the **Managers** tab is different: it opens **Remove Assignment** and permanently deletes the period and its chatter thread. To keep the period in the history, void it from the drawer.
+Void a period that should never have been recorded, for example one added to the wrong department. The department has no manager for those dates, and the periods around it don't change. A message confirms **Manager period voided**. You can't undo a void.
+
+<Frame caption="Voiding a manager period needs a reason, with sample data.">
+  ![Void this manager period dialog with a required Reason field, a note that the period stays in the history as voided, and the Cancel and Void buttons](/images/organization/departments/void-manager-period-dialog.png)
+</Frame>
+
+You can also void, correct or relieve a period from its drawer.
 
 When an employee is terminated, any manager assignment that is still running ends on the termination date. exIQtive.com deletes an assignment that hasn't started yet.
 
@@ -174,7 +191,7 @@ In the **Filter departments** dialog, the **Manager** filter has **No Filter**, 
 
 ### See which departments an employee manages
 
-Owners, Co-Owners and Administrators see a **Managed Dpts** tab on an employee, after **Time to Readiness**. Its badge counts the departments the employee manages now. The **Your Departments Readiness** card shows the average readiness across them. **Managed departments history** lists each assignment with **Department**, **Status**, **State**, **Effective from** and **Effective to**. When the employee manages nothing, click **Assign as Department Head** to start an assignment.
+Owners, Co-Owners and Administrators see a **Managed Dpts** tab on an employee, after **Time to Readiness**. Its badge counts the departments the employee manages now. The **Your Departments Readiness** card shows the average readiness across them. **Managed departments history** lists each assignment with **Department**, **Status**, **State**, **Effective from** and **Effective to**. When the employee manages nothing, click **Assign as Department Head** to start an assignment. Each row's ⋯ menu has the same actions as the department's **Managers** tab.
 
 ## Department positions
 

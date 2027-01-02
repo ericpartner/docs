@@ -99,12 +99,16 @@ After the status chips, two chips show whether the employee can sign in and whet
 | Chip | What it tells you |
 | --- | --- |
 | **Has access** (green) | The employee can sign in to exIQtive.com. |
-| **No access** (orange) | The employee has no access yet. |
+| **Invited** (blue) | You invited the employee and they haven't signed up yet. |
+| **Suspended** (red) | The employee's access is suspended. |
+| **No access** (orange) | The employee can't sign in, for example because you haven't given them access yet. |
 | **Mobile confirmed** (green) | The employee agreed to receive texts. |
 | **Pending reply** (orange) | You sent the consent text and the employee hasn't replied. |
 | **Mobile unconfirmed** (grey) | The employee hasn't been asked yet. |
 | **Mobile declined** (grey, dark outline) | The employee said no. |
 | **No mobile** (grey) | No number is saved. |
+
+For an invited employee, a second badge after **Invited** shows how far the invitation got, such as **Delivered**, **Link expired** or **Bounced**. Point at it to read what it means. See [Follow an invitation](/account/account-users#follow-an-invitation).
 
 The chips only show status. You act on the **Profile** tab.
 
@@ -180,6 +184,16 @@ Access Status tells you whether an employee can log in to the portal and see the
 | Green | Signed up. The employee can log in. |
 | Red | Access suspended. The employee is temporarily blocked from logging in. |
 | Black | Email blocked by the system administrator across all accounts. |
+
+### See who hasn't accepted an invitation
+
+Owners, Co-Owners and Administrators see the stage of each open invitation in the Employees list. For an employee who was invited and hasn't signed up, a second badge appears under their status instead of the dot, for example **Delivered** or **Link expired**. A red dot on the badge means the invitation needs your attention.
+
+<Frame caption="Point at the badge to read what the stage means and what to do.">
+  <img src="/images/account/invite-status-badge-tooltip.png" alt="Stalled badge with a red dot and its tooltip, which says both reminders were sent, the link has expired, and to resend or cancel" style={{ maxWidth: "380px" }} />
+</Frame>
+
+To list only these employees, open **Filters** and choose **Invited** under **Access**. The stages are the same as in **Settings → Users**. See [Follow an invitation](/account/account-users#follow-an-invitation).
 
 ## Add a new employee
 
