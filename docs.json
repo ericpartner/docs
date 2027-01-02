@@ -242,7 +242,8 @@
           {
             "tab": "Coming soon",
             "pages": [
-              "coming-soon/overview"
+              "coming-soon/overview",
+              "coming-soon/performance-scorecards"
             ]
           }
         ]

@@ -117,8 +117,9 @@ Open **IQ tasks** to follow the upload. The row is labeled **Checkpoint video**,
 | **Uploading** | The file is on its way. The row shows how much of the file is sent. | **View** or **Stop**. |
 | **Paused** | The upload stopped before it finished, for example because you closed the page. The row says **choose the same file to resume**. | **Resume** |
 | **Processing** | The file is uploaded and exIQtive.com is converting it. This continues even if you close your browser. | **View** |
-| **Ready** | The video is processed. | **Review** |
-| **Failed** | The video couldn't be processed. The row gives the reason. | **Try again** or **Dismiss** |
+| **Needs credits** | Your account doesn't have enough IQ credits to continue. The row says how many it needs. | **Get credits**, or **Continue** once you have enough. Or **Dismiss**. |
+| **Ready** | The video is processed. | **Review** or **Dismiss** |
+| **Failed** | The video couldn't be processed. The row gives the reason. | **View** or **Dismiss** |
 
 <Frame caption="Two Checkpoint video rows in IQ tasks, with sample data: one uploading, one paused.">
   <img
@@ -129,11 +130,18 @@ Open **IQ tasks** to follow the upload. The row is labeled **Checkpoint video**,
 
 - **Resume** asks you to pick the file again. Choose the same file. If you pick a different one, you see **That's a different file**, followed by a prompt to choose your original file to resume.
 - **Stop** cancels the upload and removes the row.
-- **Try again** clears the failed task and reopens the upload window for the checkpoint.
+- **View** on a failed upload opens the checkpoint, where you can upload the video again.
+- **Dismiss** removes the row from IQ tasks. It doesn't change the checkpoint.
 - When the video finishes, a toast reads **Checkpoint video is ready**. If it fails, a toast reads **Checkpoint video upload failed**. Only the person who started the upload gets these toasts.
 - If a transfer drops, exIQtive.com retries it a few times on its own before it pauses the upload.
 - A checkpoint can have one upload running at a time.
 - You see only your own uploads, and only you can stop or resume them.
+
+If a video lesson has no video yet, it shows **No video yet**. Select **Upload video** to add one. You don't see the button when you can't edit the lesson.
+
+<Frame caption="A video lesson before its first upload.">
+  ![Empty lesson with the text No video yet, Upload a video to build this lesson, and an Upload video button](/images/checkpoints/lesson-no-video-yet.png)
+</Frame>
 
 The same size and length limits apply. See [Video file requirements](#video-file-requirements) and [Video length limit](#video-length-limit).
 

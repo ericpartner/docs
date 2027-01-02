@@ -15,6 +15,7 @@ A lesson shows the furthest state the employee has reached:
 | State | What it means |
 | --- | --- |
 | **Seen** | The employee opened the lesson's video or article. |
+| **Marked as read** | The employee confirmed that they finished a lesson without a quiz. |
 | **Quiz seen** | The quiz questions were shown, but the employee hasn't submitted an attempt. |
 | **Quiz failed** | The latest attempt had at least one wrong answer. |
 | **Quiz passed** | The latest attempt answered every question correctly. |
@@ -25,7 +26,9 @@ Seeing a lesson counts once. The date it was first seen never changes, even afte
 ## When a lesson is completed
 
 - A lesson **with a quiz** is completed when the quiz is **Passed**.
-- A lesson **without a quiz** is completed when it's **Seen**. There's no separate step to mark it read.
+- A lesson **without a quiz** is completed when the employee selects **Mark as read**. Opening the lesson only makes it **Seen**.
+
+A lesson without a quiz that an employee had already seen before **Mark as read** was added stays completed.
 
 Any version of the lesson counts. Keeping knowledge current is the job of [badges](/user-guide/readiness/badge-ladder).
 
@@ -78,7 +81,11 @@ Administrators and the employee's Coaches see lesson progress on the employee:
   </Step>
 </Steps>
 
-The table lists every lesson the employee has seen or started, newest activity first. Lessons they haven't seen aren't listed.
+The tab has two lists.
+
+**Required for the job** comes first. It lists the lessons that the employee's responsibilities require and that they haven't completed yet, with the best one to learn next at the top. It shows the **Code**, **Lesson**, **Responsibility**, **Level** and **State** of each lesson, and it's read-only. When every required lesson is completed, you see **Nothing left to learn**. If the list can't load, select **Retry**.
+
+**Opened lessons** lists every lesson the employee has seen or started, newest activity first. Lessons they haven't seen aren't listed.
 
 | Column | What it shows |
 | --- | --- |
@@ -91,7 +98,7 @@ Hover over the info icon next to **Quiz reset** to see who reset the quiz, when 
 
 ### Review quiz attempts
 
-Select a row with at least one quiz attempt to open it. Rows in **Seen** or **Quiz seen** have no attempts and can't be opened.
+Select a row with at least one quiz attempt to open it. Rows in **Seen**, **Marked as read** or **Quiz seen** have no attempts and can't be opened.
 
 - **Latest attempt** shows the outcome, the version taken, the score (for example, *3 of 5 correct*) and each question as it was shown. The employee's wrong answers and the correct answers they missed are marked. After a reset, it shows the last attempt before the reset.
 - **All attempts** lists every attempt, most recent first, with its version, outcome and score. Select an attempt to see it in full.
@@ -128,10 +135,24 @@ Only account administrators can reset a quiz, one employee and one lesson at a t
 
 ## Your Knowledge (for employees)
 
-Employees see their own lesson progress in **Your Stuff → As Employee → Your Knowledge**, the last tab. It has the same columns, states, search and **State** filter.
+Employees see their own lesson progress in **Your Stuff → As Employee → Your Knowledge**, the last tab. It has two lists: the lessons your job still requires, and the lessons you've already opened.
 
-- Select a row with attempts to review them, read-only.
-- Select **Open lesson** on a row that comes from one of your courses.
+### Required for your job
+
+**Required for your job** shows the lessons your responsibilities require that you haven't completed yet. Start with the first one: it's the best one to learn next. Select **Open** to go to the checkpoint that uses the lesson.
+
+<Frame caption="Required for your job, with sample data. The best lesson to learn next is first.">
+  ![Required for your job list with the columns Code, Lesson, Responsibility, Level and State, and an Open button on each row](/images/knowledge/required-for-your-job.png)
+</Frame>
+
+Lessons for lower badge levels come first. Within a level, lessons for your more important responsibilities come first. When you've completed them all, you see **You're up to date: every lesson your job requires is done.**
+
+### Lessons you've opened
+
+The second list has the same columns, states, search and **State** filter that administrators see.
+
+- Select **Open lesson** on any row to go back to the lesson. A course lesson opens in the course. Other lessons open read-only.
+- Select a row with attempts to review them, read-only. After a failed quiz you see only the score. Select **Open lesson** to review the lesson, then retake the quiz.
 - Employees can't reset a quiz.
 
 See [Your Stuff](/employees/your-stuff).
